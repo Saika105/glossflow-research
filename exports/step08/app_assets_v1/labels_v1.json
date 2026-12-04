@@ -1,0 +1,1252 @@
+[
+ {
+  "index": 0,
+  "label": "TV",
+  "gloss": "TV"
+ },
+ {
+  "index": 1,
+  "label": "after",
+  "gloss": "AFTER"
+ },
+ {
+  "index": 2,
+  "label": "airplane",
+  "gloss": "AIRPLANE"
+ },
+ {
+  "index": 3,
+  "label": "all",
+  "gloss": "ALL"
+ },
+ {
+  "index": 4,
+  "label": "alligator",
+  "gloss": "ALLIGATOR"
+ },
+ {
+  "index": 5,
+  "label": "animal",
+  "gloss": "ANIMAL"
+ },
+ {
+  "index": 6,
+  "label": "another",
+  "gloss": "ANOTHER"
+ },
+ {
+  "index": 7,
+  "label": "any",
+  "gloss": "ANY"
+ },
+ {
+  "index": 8,
+  "label": "apple",
+  "gloss": "APPLE"
+ },
+ {
+  "index": 9,
+  "label": "arm",
+  "gloss": "ARM"
+ },
+ {
+  "index": 10,
+  "label": "aunt",
+  "gloss": "AUNT"
+ },
+ {
+  "index": 11,
+  "label": "awake",
+  "gloss": "AWAKE"
+ },
+ {
+  "index": 12,
+  "label": "backyard",
+  "gloss": "BACKYARD"
+ },
+ {
+  "index": 13,
+  "label": "bad",
+  "gloss": "BAD"
+ },
+ {
+  "index": 14,
+  "label": "balloon",
+  "gloss": "BALLOON"
+ },
+ {
+  "index": 15,
+  "label": "bath",
+  "gloss": "BATH"
+ },
+ {
+  "index": 16,
+  "label": "because",
+  "gloss": "BECAUSE"
+ },
+ {
+  "index": 17,
+  "label": "bed",
+  "gloss": "BED"
+ },
+ {
+  "index": 18,
+  "label": "bedroom",
+  "gloss": "BEDROOM"
+ },
+ {
+  "index": 19,
+  "label": "bee",
+  "gloss": "BEE"
+ },
+ {
+  "index": 20,
+  "label": "before",
+  "gloss": "BEFORE"
+ },
+ {
+  "index": 21,
+  "label": "beside",
+  "gloss": "BESIDE"
+ },
+ {
+  "index": 22,
+  "label": "better",
+  "gloss": "BETTER"
+ },
+ {
+  "index": 23,
+  "label": "bird",
+  "gloss": "BIRD"
+ },
+ {
+  "index": 24,
+  "label": "black",
+  "gloss": "BLACK"
+ },
+ {
+  "index": 25,
+  "label": "blow",
+  "gloss": "BLOW"
+ },
+ {
+  "index": 26,
+  "label": "blue",
+  "gloss": "BLUE"
+ },
+ {
+  "index": 27,
+  "label": "boat",
+  "gloss": "BOAT"
+ },
+ {
+  "index": 28,
+  "label": "book",
+  "gloss": "BOOK"
+ },
+ {
+  "index": 29,
+  "label": "boy",
+  "gloss": "BOY"
+ },
+ {
+  "index": 30,
+  "label": "brother",
+  "gloss": "BROTHER"
+ },
+ {
+  "index": 31,
+  "label": "brown",
+  "gloss": "BROWN"
+ },
+ {
+  "index": 32,
+  "label": "bug",
+  "gloss": "BUG"
+ },
+ {
+  "index": 33,
+  "label": "bye",
+  "gloss": "BYE"
+ },
+ {
+  "index": 34,
+  "label": "callonphone",
+  "gloss": "CALL-ON-PHONE"
+ },
+ {
+  "index": 35,
+  "label": "can",
+  "gloss": "CAN"
+ },
+ {
+  "index": 36,
+  "label": "car",
+  "gloss": "CAR"
+ },
+ {
+  "index": 37,
+  "label": "carrot",
+  "gloss": "CARROT"
+ },
+ {
+  "index": 38,
+  "label": "cat",
+  "gloss": "CAT"
+ },
+ {
+  "index": 39,
+  "label": "cereal",
+  "gloss": "CEREAL"
+ },
+ {
+  "index": 40,
+  "label": "chair",
+  "gloss": "CHAIR"
+ },
+ {
+  "index": 41,
+  "label": "cheek",
+  "gloss": "CHEEK"
+ },
+ {
+  "index": 42,
+  "label": "child",
+  "gloss": "CHILD"
+ },
+ {
+  "index": 43,
+  "label": "chin",
+  "gloss": "CHIN"
+ },
+ {
+  "index": 44,
+  "label": "chocolate",
+  "gloss": "CHOCOLATE"
+ },
+ {
+  "index": 45,
+  "label": "clean",
+  "gloss": "CLEAN"
+ },
+ {
+  "index": 46,
+  "label": "close",
+  "gloss": "CLOSE"
+ },
+ {
+  "index": 47,
+  "label": "closet",
+  "gloss": "CLOSET"
+ },
+ {
+  "index": 48,
+  "label": "cloud",
+  "gloss": "CLOUD"
+ },
+ {
+  "index": 49,
+  "label": "clown",
+  "gloss": "CLOWN"
+ },
+ {
+  "index": 50,
+  "label": "cow",
+  "gloss": "COW"
+ },
+ {
+  "index": 51,
+  "label": "cowboy",
+  "gloss": "COWBOY"
+ },
+ {
+  "index": 52,
+  "label": "cry",
+  "gloss": "CRY"
+ },
+ {
+  "index": 53,
+  "label": "cut",
+  "gloss": "CUT"
+ },
+ {
+  "index": 54,
+  "label": "cute",
+  "gloss": "CUTE"
+ },
+ {
+  "index": 55,
+  "label": "dad",
+  "gloss": "DAD"
+ },
+ {
+  "index": 56,
+  "label": "dance",
+  "gloss": "DANCE"
+ },
+ {
+  "index": 57,
+  "label": "dirty",
+  "gloss": "DIRTY"
+ },
+ {
+  "index": 58,
+  "label": "dog",
+  "gloss": "DOG"
+ },
+ {
+  "index": 59,
+  "label": "doll",
+  "gloss": "DOLL"
+ },
+ {
+  "index": 60,
+  "label": "donkey",
+  "gloss": "DONKEY"
+ },
+ {
+  "index": 61,
+  "label": "down",
+  "gloss": "DOWN"
+ },
+ {
+  "index": 62,
+  "label": "drawer",
+  "gloss": "DRAWER"
+ },
+ {
+  "index": 63,
+  "label": "drink",
+  "gloss": "DRINK"
+ },
+ {
+  "index": 64,
+  "label": "drop",
+  "gloss": "DROP"
+ },
+ {
+  "index": 65,
+  "label": "dry",
+  "gloss": "DRY"
+ },
+ {
+  "index": 66,
+  "label": "dryer",
+  "gloss": "DRYER"
+ },
+ {
+  "index": 67,
+  "label": "duck",
+  "gloss": "DUCK"
+ },
+ {
+  "index": 68,
+  "label": "ear",
+  "gloss": "EAR"
+ },
+ {
+  "index": 69,
+  "label": "elephant",
+  "gloss": "ELEPHANT"
+ },
+ {
+  "index": 70,
+  "label": "empty",
+  "gloss": "EMPTY"
+ },
+ {
+  "index": 71,
+  "label": "every",
+  "gloss": "EVERY"
+ },
+ {
+  "index": 72,
+  "label": "eye",
+  "gloss": "EYE"
+ },
+ {
+  "index": 73,
+  "label": "face",
+  "gloss": "FACE"
+ },
+ {
+  "index": 74,
+  "label": "fall",
+  "gloss": "FALL"
+ },
+ {
+  "index": 75,
+  "label": "farm",
+  "gloss": "FARM"
+ },
+ {
+  "index": 76,
+  "label": "fast",
+  "gloss": "FAST"
+ },
+ {
+  "index": 77,
+  "label": "feet",
+  "gloss": "FEET"
+ },
+ {
+  "index": 78,
+  "label": "find",
+  "gloss": "FIND"
+ },
+ {
+  "index": 79,
+  "label": "fine",
+  "gloss": "FINE"
+ },
+ {
+  "index": 80,
+  "label": "finger",
+  "gloss": "FINGER"
+ },
+ {
+  "index": 81,
+  "label": "finish",
+  "gloss": "FINISH"
+ },
+ {
+  "index": 82,
+  "label": "fireman",
+  "gloss": "FIREMAN"
+ },
+ {
+  "index": 83,
+  "label": "first",
+  "gloss": "FIRST"
+ },
+ {
+  "index": 84,
+  "label": "fish",
+  "gloss": "FISH"
+ },
+ {
+  "index": 85,
+  "label": "flag",
+  "gloss": "FLAG"
+ },
+ {
+  "index": 86,
+  "label": "flower",
+  "gloss": "FLOWER"
+ },
+ {
+  "index": 87,
+  "label": "food",
+  "gloss": "FOOD"
+ },
+ {
+  "index": 88,
+  "label": "for",
+  "gloss": "FOR"
+ },
+ {
+  "index": 89,
+  "label": "frenchfries",
+  "gloss": "FRENCH-FRIES"
+ },
+ {
+  "index": 90,
+  "label": "frog",
+  "gloss": "FROG"
+ },
+ {
+  "index": 91,
+  "label": "garbage",
+  "gloss": "GARBAGE"
+ },
+ {
+  "index": 92,
+  "label": "gift",
+  "gloss": "GIFT"
+ },
+ {
+  "index": 93,
+  "label": "giraffe",
+  "gloss": "GIRAFFE"
+ },
+ {
+  "index": 94,
+  "label": "girl",
+  "gloss": "GIRL"
+ },
+ {
+  "index": 95,
+  "label": "give",
+  "gloss": "GIVE"
+ },
+ {
+  "index": 96,
+  "label": "glasswindow",
+  "gloss": "GLASS-WINDOW"
+ },
+ {
+  "index": 97,
+  "label": "go",
+  "gloss": "GO"
+ },
+ {
+  "index": 98,
+  "label": "goose",
+  "gloss": "GOOSE"
+ },
+ {
+  "index": 99,
+  "label": "grandma",
+  "gloss": "GRANDMA"
+ },
+ {
+  "index": 100,
+  "label": "grandpa",
+  "gloss": "GRANDPA"
+ },
+ {
+  "index": 101,
+  "label": "grass",
+  "gloss": "GRASS"
+ },
+ {
+  "index": 102,
+  "label": "green",
+  "gloss": "GREEN"
+ },
+ {
+  "index": 103,
+  "label": "gum",
+  "gloss": "GUM"
+ },
+ {
+  "index": 104,
+  "label": "hair",
+  "gloss": "HAIR"
+ },
+ {
+  "index": 105,
+  "label": "happy",
+  "gloss": "HAPPY"
+ },
+ {
+  "index": 106,
+  "label": "hat",
+  "gloss": "HAT"
+ },
+ {
+  "index": 107,
+  "label": "hate",
+  "gloss": "HATE"
+ },
+ {
+  "index": 108,
+  "label": "have",
+  "gloss": "HAVE"
+ },
+ {
+  "index": 109,
+  "label": "haveto",
+  "gloss": "HAVE-TO"
+ },
+ {
+  "index": 110,
+  "label": "head",
+  "gloss": "HEAD"
+ },
+ {
+  "index": 111,
+  "label": "hear",
+  "gloss": "HEAR"
+ },
+ {
+  "index": 112,
+  "label": "helicopter",
+  "gloss": "HELICOPTER"
+ },
+ {
+  "index": 113,
+  "label": "hello",
+  "gloss": "HELLO"
+ },
+ {
+  "index": 114,
+  "label": "hen",
+  "gloss": "HEN"
+ },
+ {
+  "index": 115,
+  "label": "hesheit",
+  "gloss": "HE-SHE-IT"
+ },
+ {
+  "index": 116,
+  "label": "hide",
+  "gloss": "HIDE"
+ },
+ {
+  "index": 117,
+  "label": "high",
+  "gloss": "HIGH"
+ },
+ {
+  "index": 118,
+  "label": "home",
+  "gloss": "HOME"
+ },
+ {
+  "index": 119,
+  "label": "horse",
+  "gloss": "HORSE"
+ },
+ {
+  "index": 120,
+  "label": "hot",
+  "gloss": "HOT"
+ },
+ {
+  "index": 121,
+  "label": "hungry",
+  "gloss": "HUNGRY"
+ },
+ {
+  "index": 122,
+  "label": "icecream",
+  "gloss": "ICE-CREAM"
+ },
+ {
+  "index": 123,
+  "label": "if",
+  "gloss": "IF"
+ },
+ {
+  "index": 124,
+  "label": "into",
+  "gloss": "INTO"
+ },
+ {
+  "index": 125,
+  "label": "jacket",
+  "gloss": "JACKET"
+ },
+ {
+  "index": 126,
+  "label": "jeans",
+  "gloss": "JEANS"
+ },
+ {
+  "index": 127,
+  "label": "jump",
+  "gloss": "JUMP"
+ },
+ {
+  "index": 128,
+  "label": "kiss",
+  "gloss": "KISS"
+ },
+ {
+  "index": 129,
+  "label": "kitty",
+  "gloss": "KITTY"
+ },
+ {
+  "index": 130,
+  "label": "lamp",
+  "gloss": "LAMP"
+ },
+ {
+  "index": 131,
+  "label": "later",
+  "gloss": "LATER"
+ },
+ {
+  "index": 132,
+  "label": "like",
+  "gloss": "LIKE"
+ },
+ {
+  "index": 133,
+  "label": "lion",
+  "gloss": "LION"
+ },
+ {
+  "index": 134,
+  "label": "lips",
+  "gloss": "LIPS"
+ },
+ {
+  "index": 135,
+  "label": "listen",
+  "gloss": "LISTEN"
+ },
+ {
+  "index": 136,
+  "label": "look",
+  "gloss": "LOOK"
+ },
+ {
+  "index": 137,
+  "label": "loud",
+  "gloss": "LOUD"
+ },
+ {
+  "index": 138,
+  "label": "mad",
+  "gloss": "MAD"
+ },
+ {
+  "index": 139,
+  "label": "make",
+  "gloss": "MAKE"
+ },
+ {
+  "index": 140,
+  "label": "man",
+  "gloss": "MAN"
+ },
+ {
+  "index": 141,
+  "label": "many",
+  "gloss": "MANY"
+ },
+ {
+  "index": 142,
+  "label": "milk",
+  "gloss": "MILK"
+ },
+ {
+  "index": 143,
+  "label": "minemy",
+  "gloss": "MY"
+ },
+ {
+  "index": 144,
+  "label": "mitten",
+  "gloss": "MITTEN"
+ },
+ {
+  "index": 145,
+  "label": "mom",
+  "gloss": "MOM"
+ },
+ {
+  "index": 146,
+  "label": "moon",
+  "gloss": "MOON"
+ },
+ {
+  "index": 147,
+  "label": "morning",
+  "gloss": "MORNING"
+ },
+ {
+  "index": 148,
+  "label": "mouse",
+  "gloss": "MOUSE"
+ },
+ {
+  "index": 149,
+  "label": "mouth",
+  "gloss": "MOUTH"
+ },
+ {
+  "index": 150,
+  "label": "nap",
+  "gloss": "NAP"
+ },
+ {
+  "index": 151,
+  "label": "napkin",
+  "gloss": "NAPKIN"
+ },
+ {
+  "index": 152,
+  "label": "night",
+  "gloss": "NIGHT"
+ },
+ {
+  "index": 153,
+  "label": "no",
+  "gloss": "NO"
+ },
+ {
+  "index": 154,
+  "label": "noisy",
+  "gloss": "NOISY"
+ },
+ {
+  "index": 155,
+  "label": "nose",
+  "gloss": "NOSE"
+ },
+ {
+  "index": 156,
+  "label": "not",
+  "gloss": "NOT"
+ },
+ {
+  "index": 157,
+  "label": "now",
+  "gloss": "NOW"
+ },
+ {
+  "index": 158,
+  "label": "nuts",
+  "gloss": "NUTS"
+ },
+ {
+  "index": 159,
+  "label": "old",
+  "gloss": "OLD"
+ },
+ {
+  "index": 160,
+  "label": "on",
+  "gloss": "ON"
+ },
+ {
+  "index": 161,
+  "label": "open",
+  "gloss": "OPEN"
+ },
+ {
+  "index": 162,
+  "label": "orange",
+  "gloss": "ORANGE"
+ },
+ {
+  "index": 163,
+  "label": "outside",
+  "gloss": "OUTSIDE"
+ },
+ {
+  "index": 164,
+  "label": "owie",
+  "gloss": "OWIE"
+ },
+ {
+  "index": 165,
+  "label": "owl",
+  "gloss": "OWL"
+ },
+ {
+  "index": 166,
+  "label": "pajamas",
+  "gloss": "PAJAMAS"
+ },
+ {
+  "index": 167,
+  "label": "pen",
+  "gloss": "PEN"
+ },
+ {
+  "index": 168,
+  "label": "pencil",
+  "gloss": "PENCIL"
+ },
+ {
+  "index": 169,
+  "label": "penny",
+  "gloss": "PENNY"
+ },
+ {
+  "index": 170,
+  "label": "person",
+  "gloss": "PERSON"
+ },
+ {
+  "index": 171,
+  "label": "pig",
+  "gloss": "PIG"
+ },
+ {
+  "index": 172,
+  "label": "pizza",
+  "gloss": "PIZZA"
+ },
+ {
+  "index": 173,
+  "label": "please",
+  "gloss": "PLEASE"
+ },
+ {
+  "index": 174,
+  "label": "police",
+  "gloss": "POLICE"
+ },
+ {
+  "index": 175,
+  "label": "pool",
+  "gloss": "POOL"
+ },
+ {
+  "index": 176,
+  "label": "potty",
+  "gloss": "POTTY"
+ },
+ {
+  "index": 177,
+  "label": "pretend",
+  "gloss": "PRETEND"
+ },
+ {
+  "index": 178,
+  "label": "pretty",
+  "gloss": "PRETTY"
+ },
+ {
+  "index": 179,
+  "label": "puppy",
+  "gloss": "PUPPY"
+ },
+ {
+  "index": 180,
+  "label": "puzzle",
+  "gloss": "PUZZLE"
+ },
+ {
+  "index": 181,
+  "label": "quiet",
+  "gloss": "QUIET"
+ },
+ {
+  "index": 182,
+  "label": "radio",
+  "gloss": "RADIO"
+ },
+ {
+  "index": 183,
+  "label": "rain",
+  "gloss": "RAIN"
+ },
+ {
+  "index": 184,
+  "label": "read",
+  "gloss": "READ"
+ },
+ {
+  "index": 185,
+  "label": "red",
+  "gloss": "RED"
+ },
+ {
+  "index": 186,
+  "label": "refrigerator",
+  "gloss": "REFRIGERATOR"
+ },
+ {
+  "index": 187,
+  "label": "ride",
+  "gloss": "RIDE"
+ },
+ {
+  "index": 188,
+  "label": "room",
+  "gloss": "ROOM"
+ },
+ {
+  "index": 189,
+  "label": "sad",
+  "gloss": "SAD"
+ },
+ {
+  "index": 190,
+  "label": "same",
+  "gloss": "SAME"
+ },
+ {
+  "index": 191,
+  "label": "say",
+  "gloss": "SAY"
+ },
+ {
+  "index": 192,
+  "label": "scissors",
+  "gloss": "SCISSORS"
+ },
+ {
+  "index": 193,
+  "label": "see",
+  "gloss": "SEE"
+ },
+ {
+  "index": 194,
+  "label": "shhh",
+  "gloss": "SHHH"
+ },
+ {
+  "index": 195,
+  "label": "shirt",
+  "gloss": "SHIRT"
+ },
+ {
+  "index": 196,
+  "label": "shoe",
+  "gloss": "SHOE"
+ },
+ {
+  "index": 197,
+  "label": "shower",
+  "gloss": "SHOWER"
+ },
+ {
+  "index": 198,
+  "label": "sick",
+  "gloss": "SICK"
+ },
+ {
+  "index": 199,
+  "label": "sleep",
+  "gloss": "SLEEP"
+ },
+ {
+  "index": 200,
+  "label": "sleepy",
+  "gloss": "SLEEPY"
+ },
+ {
+  "index": 201,
+  "label": "smile",
+  "gloss": "SMILE"
+ },
+ {
+  "index": 202,
+  "label": "snack",
+  "gloss": "SNACK"
+ },
+ {
+  "index": 203,
+  "label": "snow",
+  "gloss": "SNOW"
+ },
+ {
+  "index": 204,
+  "label": "stairs",
+  "gloss": "STAIRS"
+ },
+ {
+  "index": 205,
+  "label": "stay",
+  "gloss": "STAY"
+ },
+ {
+  "index": 206,
+  "label": "sticky",
+  "gloss": "STICKY"
+ },
+ {
+  "index": 207,
+  "label": "store",
+  "gloss": "STORE"
+ },
+ {
+  "index": 208,
+  "label": "story",
+  "gloss": "STORY"
+ },
+ {
+  "index": 209,
+  "label": "stuck",
+  "gloss": "STUCK"
+ },
+ {
+  "index": 210,
+  "label": "sun",
+  "gloss": "SUN"
+ },
+ {
+  "index": 211,
+  "label": "table",
+  "gloss": "TABLE"
+ },
+ {
+  "index": 212,
+  "label": "talk",
+  "gloss": "TALK"
+ },
+ {
+  "index": 213,
+  "label": "taste",
+  "gloss": "TASTE"
+ },
+ {
+  "index": 214,
+  "label": "thankyou",
+  "gloss": "THANK-YOU"
+ },
+ {
+  "index": 215,
+  "label": "that",
+  "gloss": "THAT"
+ },
+ {
+  "index": 216,
+  "label": "there",
+  "gloss": "THERE"
+ },
+ {
+  "index": 217,
+  "label": "think",
+  "gloss": "THINK"
+ },
+ {
+  "index": 218,
+  "label": "thirsty",
+  "gloss": "THIRSTY"
+ },
+ {
+  "index": 219,
+  "label": "tiger",
+  "gloss": "TIGER"
+ },
+ {
+  "index": 220,
+  "label": "time",
+  "gloss": "TIME"
+ },
+ {
+  "index": 221,
+  "label": "tomorrow",
+  "gloss": "TOMORROW"
+ },
+ {
+  "index": 222,
+  "label": "tongue",
+  "gloss": "TONGUE"
+ },
+ {
+  "index": 223,
+  "label": "tooth",
+  "gloss": "TOOTH"
+ },
+ {
+  "index": 224,
+  "label": "toothbrush",
+  "gloss": "TOOTHBRUSH"
+ },
+ {
+  "index": 225,
+  "label": "touch",
+  "gloss": "TOUCH"
+ },
+ {
+  "index": 226,
+  "label": "toy",
+  "gloss": "TOY"
+ },
+ {
+  "index": 227,
+  "label": "tree",
+  "gloss": "TREE"
+ },
+ {
+  "index": 228,
+  "label": "uncle",
+  "gloss": "UNCLE"
+ },
+ {
+  "index": 229,
+  "label": "underwear",
+  "gloss": "UNDERWEAR"
+ },
+ {
+  "index": 230,
+  "label": "up",
+  "gloss": "UP"
+ },
+ {
+  "index": 231,
+  "label": "vacuum",
+  "gloss": "VACUUM"
+ },
+ {
+  "index": 232,
+  "label": "wait",
+  "gloss": "WAIT"
+ },
+ {
+  "index": 233,
+  "label": "wake",
+  "gloss": "WAKE"
+ },
+ {
+  "index": 234,
+  "label": "water",
+  "gloss": "WATER"
+ },
+ {
+  "index": 235,
+  "label": "wet",
+  "gloss": "WET"
+ },
+ {
+  "index": 236,
+  "label": "weus",
+  "gloss": "WE"
+ },
+ {
+  "index": 237,
+  "label": "where",
+  "gloss": "WHERE"
+ },
+ {
+  "index": 238,
+  "label": "white",
+  "gloss": "WHITE"
+ },
+ {
+  "index": 239,
+  "label": "who",
+  "gloss": "WHO"
+ },
+ {
+  "index": 240,
+  "label": "why",
+  "gloss": "WHY"
+ },
+ {
+  "index": 241,
+  "label": "will",
+  "gloss": "WILL"
+ },
+ {
+  "index": 242,
+  "label": "wolf",
+  "gloss": "WOLF"
+ },
+ {
+  "index": 243,
+  "label": "yellow",
+  "gloss": "YELLOW"
+ },
+ {
+  "index": 244,
+  "label": "yes",
+  "gloss": "YES"
+ },
+ {
+  "index": 245,
+  "label": "yesterday",
+  "gloss": "YESTERDAY"
+ },
+ {
+  "index": 246,
+  "label": "yourself",
+  "gloss": "YOURSELF"
+ },
+ {
+  "index": 247,
+  "label": "yucky",
+  "gloss": "YUCKY"
+ },
+ {
+  "index": 248,
+  "label": "zebra",
+  "gloss": "ZEBRA"
+ },
+ {
+  "index": 249,
+  "label": "zipper",
+  "gloss": "ZIPPER"
+ }
+]

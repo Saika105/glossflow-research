@@ -1,0 +1,60 @@
+{"id": "E0000_oracle", "set": "everyday_test_rec_oracle", "ids": [2, 0, 19827, 3980, 1064, 159, 479, 2], "hyp": "many trees fell down ."}
+{"id": "E0004_oracle", "set": "everyday_test_rec_oracle", "ids": [2, 0, 13724, 27785, 10, 4758, 27785, 2], "hyp": "look ! a cat !"}
+{"id": "E0005_oracle", "set": "everyday_test_rec_oracle", "ids": [2, 0, 39563, 13, 5, 9366, 479, 2], "hyp": "thanks for the pizza ."}
+{"id": "E0006_oracle", "set": "everyday_test_rec_oracle", "ids": [2, 0, 1250, 3122, 32, 7723, 479, 70, 3122, 32, 3122, 479, 2], "hyp": "all animals are birds . all animals are animals ."}
+{"id": "E0007_oracle", "set": "everyday_test_rec_oracle", "ids": [2, 0, 6025, 15162, 16, 5718, 479, 2], "hyp": "that apple is yellow ."}
+{"id": "E0008_oracle", "set": "everyday_test_rec_oracle", "ids": [2, 0, 1694, 70, 33, 479, 2], "hyp": "we all have ."}
+{"id": "E0009_oracle", "set": "everyday_test_rec_oracle", "ids": [2, 0, 8155, 26, 24, 17487, 2], "hyp": "who said it ?"}
+{"id": "E0010_oracle", "set": "everyday_test_rec_oracle", "ids": [2, 0, 2362, 2156, 117, 2156, 117, 27785, 2], "hyp": "no , no , no !"}
+{"id": "E0011_oracle", "set": "everyday_test_rec_oracle", "ids": [2, 0, 1694, 33, 117, 86, 13, 14, 479, 2], "hyp": "we have no time for that ."}
+{"id": "E0012_oracle", "set": "everyday_test_rec_oracle", "ids": [2, 0, 19295, 32, 3122, 479, 2], "hyp": "cats are animals ."}
+{"id": "E0014_oracle", "set": "everyday_test_rec_oracle", "ids": [2, 0, 8310, 4161, 2156, 2540, 479, 2], "hyp": "now listen , please ."}
+{"id": "E0015_oracle", "set": "everyday_test_rec_oracle", "ids": [2, 0, 8877, 18, 23, 5, 1400, 479, 2], "hyp": "she's at the store ."}
+{"id": "E0017_oracle", "set": "everyday_test_rec_oracle", "ids": [2, 0, 700, 35793, 45, 7, 33, 1317, 24, 2350, 479, 2], "hyp": "he pretended not to have heard it yesterday ."}
+{"id": "E0018_oracle", "set": "everyday_test_rec_oracle", "ids": [2, 0, 4783, 2549, 16, 3841, 122, 479, 2], "hyp": "my hair is dry now ."}
+{"id": "E0019_oracle", "set": "everyday_test_rec_oracle", "ids": [2, 0, 1694, 64, 75, 224, 24, 357, 479, 2], "hyp": "we can't say it better ."}
+{"id": "E0021_oracle", "set": "everyday_test_rec_oracle", "ids": [2, 0, 9226, 14214, 16, 2272, 479, 2], "hyp": "this flower is green ."}
+{"id": "E0022_oracle", "set": "everyday_test_rec_oracle", "ids": [2, 0, 1694, 9010, 13, 123, 70, 363, 479, 2], "hyp": "we waited for him all night ."}
+{"id": "E0024_oracle", "set": "everyday_test_rec_oracle", "ids": [2, 0, 354, 5, 5803, 2131, 17487, 2], "hyp": "is the milk hot ?"}
+{"id": "E0027_oracle", "set": "everyday_test_rec_oracle", "ids": [2, 0, 4783, 5253, 3829, 20150, 479, 2], "hyp": "my horse likes apples ."}
+{"id": "E0028_oracle", "set": "everyday_test_rec_oracle", "ids": [2, 0, 8155, 581, 2382, 14, 62, 17487, 2], "hyp": "who'll clean that up ?"}
+{"id": "E0000_r0_top1", "set": "everyday_test_rec_top1", "ids": [2, 0, 627, 3907, 21, 4889, 159, 479, 2], "hyp": "the tree was stuck down ."}
+{"id": "E0004_r0_top1", "set": "everyday_test_rec_top1", "ids": [2, 0, 13724, 27785, 10, 449, 18308, 27785, 2], "hyp": "look ! a kitty !"}
+{"id": "E0005_r0_top1", "set": "everyday_test_rec_top1", "ids": [2, 0, 31653, 47, 13, 147, 479, 2], "hyp": "thank you for where ."}
+{"id": "E0006_r0_top1", "set": "everyday_test_rec_top1", "ids": [2, 0, 627, 249, 32, 70, 3539, 479, 2], "hyp": "the police are all fish ."}
+{"id": "E0007_r0_top1", "set": "everyday_test_rec_top1", "ids": [2, 0, 6025, 20185, 25, 114, 24, 58, 10, 6675, 479, 2], "hyp": "that smiled as if it were a smile ."}
+{"id": "E0008_r0_top1", "set": "everyday_test_rec_top1", "ids": [2, 0, 1694, 2220, 75, 576, 5, 3701, 479, 2], "hyp": "we haven't given the arms ."}
+{"id": "E0009_r0_top1", "set": "everyday_test_rec_top1", "ids": [2, 0, 8155, 34, 5, 33129, 223, 5, 23223, 17487, 2], "hyp": "who has the carrot under the chin ?"}
+{"id": "E0010_r0_top1", "set": "everyday_test_rec_top1", "ids": [2, 0, 2362, 2156, 117, 2156, 117, 27785, 2], "hyp": "no , no , no !"}
+{"id": "E0011_r0_top1", "set": "everyday_test_rec_top1", "ids": [2, 0, 1694, 56, 117, 86, 13, 14, 479, 2], "hyp": "we had no time for that ."}
+{"id": "E0012_r0_top1", "set": "everyday_test_rec_top1", "ids": [2, 0, 19295, 32, 3122, 479, 2], "hyp": "cats are animals ."}
+{"id": "E0014_r0_top1", "set": "everyday_test_rec_top1", "ids": [2, 0, 37111, 2549, 122, 479, 2], "hyp": "please hair now ."}
+{"id": "E0015_r0_top1", "set": "everyday_test_rec_top1", "ids": [2, 0, 8585, 18, 10, 13495, 30241, 11, 5, 1400, 479, 2], "hyp": "there's a toothbrush in the store ."}
+{"id": "E0017_r0_top1", "set": "everyday_test_rec_top1", "ids": [2, 0, 8877, 5844, 75, 1317, 69, 19495, 2350, 479, 2], "hyp": "she hadn't heard her doll yesterday ."}
+{"id": "E0018_r0_top1", "set": "everyday_test_rec_top1", "ids": [2, 0, 4783, 465, 16, 3841, 122, 479, 2], "hyp": "my find is dry now ."}
+{"id": "E0019_r0_top1", "set": "everyday_test_rec_top1", "ids": [2, 0, 1694, 1395, 224, 89, 21, 10, 15702, 358, 479, 2], "hyp": "we cannot say there was a vacuum every ."}
+{"id": "E0021_r0_top1", "set": "everyday_test_rec_top1", "ids": [2, 0, 9226, 14214, 16, 2272, 479, 2], "hyp": "this flower is green ."}
+{"id": "E0022_r0_top1", "set": "everyday_test_rec_top1", "ids": [2, 0, 1694, 214, 70, 2445, 11, 5, 11824, 479, 2], "hyp": "we're all waiting in the bath ."}
+{"id": "E0024_r0_top1", "set": "everyday_test_rec_top1", "ids": [2, 0, 354, 42, 7758, 17487, 2], "hyp": "is this mad ?"}
+{"id": "E0027_r0_top1", "set": "everyday_test_rec_top1", "ids": [2, 0, 627, 15162, 16, 1372, 479, 2], "hyp": "the apple is happy ."}
+{"id": "E0028_r0_top1", "set": "everyday_test_rec_top1", "ids": [2, 0, 8155, 581, 2382, 14, 62, 17487, 2], "hyp": "who'll clean that up ?"}
+{"id": "E0000_r0_lm", "set": "everyday_test_rec_lm", "ids": [2, 0, 8877, 1064, 159, 31, 5, 3907, 479, 2], "hyp": "she fell down from the tree ."}
+{"id": "E0004_r0_lm", "set": "everyday_test_rec_lm", "ids": [2, 0, 13724, 27785, 10, 4758, 27785, 2], "hyp": "look ! a cat !"}
+{"id": "E0005_r0_lm", "set": "everyday_test_rec_lm", "ids": [2, 0, 39563, 13, 5, 9366, 479, 2], "hyp": "thanks for the pizza ."}
+{"id": "E0006_r0_lm", "set": "everyday_test_rec_lm", "ids": [2, 0, 1250, 604, 32, 3539, 5, 276, 479, 2], "hyp": "all men are fish the same ."}
+{"id": "E0007_r0_lm", "set": "everyday_test_rec_lm", "ids": [2, 0, 6025, 18, 5, 276, 15162, 479, 2], "hyp": "that's the same apple ."}
+{"id": "E0008_r0_lm", "set": "everyday_test_rec_lm", "ids": [2, 0, 1694, 2220, 75, 576, 11, 479, 2], "hyp": "we haven't given in ."}
+{"id": "E0009_r0_lm", "set": "everyday_test_rec_lm", "ids": [2, 0, 8155, 26, 24, 17487, 2], "hyp": "who said it ?"}
+{"id": "E0010_r0_lm", "set": "everyday_test_rec_lm", "ids": [2, 0, 2362, 2156, 117, 2156, 117, 27785, 2], "hyp": "no , no , no !"}
+{"id": "E0011_r0_lm", "set": "everyday_test_rec_lm", "ids": [2, 0, 1694, 33, 117, 86, 13, 14, 479, 2], "hyp": "we have no time for that ."}
+{"id": "E0012_r0_lm", "set": "everyday_test_rec_lm", "ids": [2, 0, 19295, 32, 3122, 479, 2], "hyp": "cats are animals ."}
+{"id": "E0014_r0_lm", "set": "everyday_test_rec_lm", "ids": [2, 0, 37111, 2549, 122, 479, 2], "hyp": "please hair now ."}
+{"id": "E0015_r0_lm", "set": "everyday_test_rec_lm", "ids": [2, 0, 627, 1400, 16, 1367, 479, 2], "hyp": "the store is closed ."}
+{"id": "E0017_r0_lm", "set": "everyday_test_rec_lm", "ids": [2, 0, 8877, 5844, 75, 1317, 69, 19495, 2350, 479, 2], "hyp": "she hadn't heard her doll yesterday ."}
+{"id": "E0018_r0_lm", "set": "everyday_test_rec_lm", "ids": [2, 0, 4783, 465, 16, 3841, 122, 479, 2], "hyp": "my find is dry now ."}
+{"id": "E0019_r0_lm", "set": "everyday_test_rec_lm", "ids": [2, 0, 1694, 64, 75, 224, 52, 214, 11, 3267, 122, 479, 2], "hyp": "we can't say we're in bed now ."}
+{"id": "E0021_r0_lm", "set": "everyday_test_rec_lm", "ids": [2, 0, 9226, 14214, 16, 2272, 479, 2], "hyp": "this flower is green ."}
+{"id": "E0022_r0_lm", "set": "everyday_test_rec_lm", "ids": [2, 0, 1694, 214, 70, 11, 3267, 2445, 13, 3267, 479, 2], "hyp": "we're all in bed waiting for bed ."}
+{"id": "E0024_r0_lm", "set": "everyday_test_rec_lm", "ids": [2, 0, 354, 24, 2131, 17487, 2], "hyp": "is it hot ?"}
+{"id": "E0027_r0_lm", "set": "everyday_test_rec_lm", "ids": [2, 0, 4783, 5253, 3829, 20150, 479, 2], "hyp": "my horse likes apples ."}
+{"id": "E0028_r0_lm", "set": "everyday_test_rec_lm", "ids": [2, 0, 8155, 581, 2382, 14, 62, 17487, 2], "hyp": "who'll clean that up ?"}

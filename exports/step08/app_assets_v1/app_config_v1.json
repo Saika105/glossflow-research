@@ -1,0 +1,22 @@
+{
+ "version": "v1",
+ "lm": {
+  "file": "lm_bigram_v1.json",
+  "order": 2,
+  "k": 10,
+  "lambda": 1.0
+ },
+ "bart": {
+  "dir": "bart",
+  "num_beams": 4,
+  "max_new_tokens": 96,
+  "max_source_len": 96,
+  "lowercase_gloss": true
+ },
+ "recognizer": {
+  "file": "recognizer/sign_rec_all_v1.onnx",
+  "seq_len": 64,
+  "n_points": 95,
+  "topk": 10
+ }
+}

@@ -5,7 +5,7 @@ CSE4465 Natural Language Processing, Section 2, Fall 2026, University of Liberal
 Course teacher: Raihan Kibria
 Team: Saika Mehnaz Khan, Jeem, Mayesha *(add full names and IDs)*
 
-**Live app:** https://glossflow.vercel.app/ · **Code:** GitHub `glossflow` (public) · **Notebooks and results:** GitHub `glossflow-research` (private, see section 14)
+**Live app:** https://glossflow.vercel.app/ · **Code:** GitHub `glossflow` (public) · **Notebooks and results:** GitHub `glossflow-research` (see section 14)
 
 ---
 
@@ -14,6 +14,7 @@ Team: Saika Mehnaz Khan, Jeem, Mayesha *(add full names and IDs)*
 > Every number comes from our own measured result files; the file it comes from is named next to it.
 > Boxes marked **🎞 Slide** say what to put on the slide for that section, and which figure to use.
 > Section 13 lists every figure and table in one place, with its file path and where to use it.
+> The figures from the notebooks are shown inside the report (Figures 1–6, Appendix A); they load from `results/figures/`.
 
 ---
 
@@ -189,6 +190,10 @@ problem and version.
 - Order (2-gram), number of candidates (k = 10) and λ = 1.0 were all chosen on the **dev** set; the test set
   was used once at the end.
 
+![Figure 6. Dev sign error rate for each number of candidates k and LM weight λ (Step 7)](results/figures/step07_fig1_lm_tuning_v2.png)
+*Figure 6. Dev sign error rate for each number of candidates k and LM weight λ (Step 7)* — `results/figures/step07_fig1_lm_tuning_v2.png`
+
+
 **How the recogniser mistakes were made realistic:** for every sign of a test sentence, a **real clip** of that
 sign from one of the 3 unseen test signers was picked, and the recogniser's real output was used. Each test
 sentence was done with 3 random draws (270 × 3 = 810 sentences).
@@ -254,6 +259,13 @@ Everything runs **inside the user's browser**: no server, no account, no data up
 > Optional: `step04_fig2_by_length_v2.png`. Training curves `step04_fig3_training_curves_v2.png` go in the
 > appendix (no overfitting).
 
+![Figure 1. BLEU-4 on formal ASLG-PC12 vs everyday sentences, per system (Step 4)](results/figures/step04_fig1_domain_gap_v2.png)
+*Figure 1. BLEU-4 on formal ASLG-PC12 vs everyday sentences, per system (Step 4)* — `results/figures/step04_fig1_domain_gap_v2.png`
+
+![Figure 2. Everyday BLEU-4 by number of signs (Step 4)](results/figures/step04_fig2_by_length_v2.png)
+*Figure 2. Everyday BLEU-4 by number of signs (Step 4)* — `results/figures/step04_fig2_by_length_v2.png`
+
+
 ### 8.2 Closing the gap with everyday data (Step 5)
 **Table 2: BLEU-4, mean ± std over 3 seeds** — `results/tables/step05_table1_v1.md`
 
@@ -277,6 +289,10 @@ Everything runs **inside the user's browser**: no server, no account, no data up
 > **Figure (key result):** `step05_fig1_everyday_v1.png` (everyday BLEU-4, normal vs shuffled sign order, per
 > system). Appendix: `step05_fig2_dev_curves_v1.png`. Paired tests: `step05_table2_paired_v1.md`.
 
+![Figure 3. Everyday BLEU-4 with signs in English order vs shuffled order, per system (Step 5)](results/figures/step05_fig1_everyday_v1.png)
+*Figure 3. Everyday BLEU-4 with signs in English order vs shuffled order, per system (Step 5)* — `results/figures/step05_fig1_everyday_v1.png`
+
+
 ### 8.3 The sign recogniser (Step 6)
 **Table 3: 3 unseen test signers, 13,088 clips** — `results/tables/step06_table1_accuracy_v1.md` + Step 6 log, Table 1b
 
@@ -292,6 +308,10 @@ Everything runs **inside the user's browser**: no server, no account, no data up
 
 > **Figure:** `step06_fig2_per_sign_v1.png` (accuracy per sign; shows strong and weak signs).
 > Appendix: `step06_fig1_training_v1.png` (training curves; overfitting to training signers after about epoch 15).
+
+![Figure 4. Recogniser accuracy per sign on the 3 unseen test signers (Step 6)](results/figures/step06_fig2_per_sign_v1.png)
+*Figure 4. Recogniser accuracy per sign on the 3 unseen test signers (Step 6)* — `results/figures/step06_fig2_per_sign_v1.png`
+
 
 ### 8.4 Robustness to recogniser mistakes: our main NLP contribution (Step 7)
 **Table 4: signs** — `results/tables/step07_table1_signs_v2.md`
@@ -330,6 +350,10 @@ Everything runs **inside the user's browser**: no server, no account, no data up
 > **Figures (key results):** `step07_fig2_translation_v2.png` (BLEU/chrF for correct signs vs recogniser vs
 > recogniser + LM) and **Table 6**, the examples, which audiences understand best. Method/appendix:
 > `step07_fig1_lm_tuning_v2.png`.
+
+![Figure 5. BLEU-4 / chrF with correct signs, recogniser top-1, and top-10 + n-gram LM (Step 7)](results/figures/step07_fig2_translation_v2.png)
+*Figure 5. BLEU-4 / chrF with correct signs, recogniser top-1, and top-10 + n-gram LM (Step 7)* — `results/figures/step07_fig2_translation_v2.png`
+
 
 ### 8.5 The model in the browser (Step 8.2)
 `results/tables/step08_table1_bart_web_v1.md`, 1,890 test sentences:
@@ -473,11 +497,11 @@ LM (step07_fig2, Table 6) → Demo (Jeem's video + live) → Conclusion → Sugg
 
 ---
 
-## 14. Private research repository (`glossflow-research`)
+## 14. Research repository (`glossflow-research`)
 Suggested layout, so the paths in this report work as links on GitHub:
 ```
-glossflow-research/            (private)
-├── GlossFlow_Report_v1.md     ← this file
+glossflow-research/            (public)
+├── GlossFlow_Report_v4.md     ← this file
 ├── Proposal_Presentation.md
 ├── steps/                     ← Step01_… to Step08_… logs
 ├── notebooks/                 ← Step02_… to Step08_2_….ipynb
@@ -492,6 +516,49 @@ glossflow-research/            (private)
 **Never upload:** the HF token, `.env` files, model weights (`*.onnx`, `*.safetensors`), the Kaggle or ASLG
 data, or raw test logs. GitHub's web upload takes files up to 25 MB; if Jeem's video is larger, compress it or
 keep it in Google Drive and put the link in `media/README.md`.
+
+---
+
+## 15. How this project connects to NLP (CSE4465 topics)
+Our main task, turning glosses into English, is **machine translation**: a sequence-to-sequence **natural language
+generation** task. Almost every part of the course appears in the project, and each row below is something we
+actually built or measured, not only mentioned.
+
+| Course topic | Where it is in our project | Step |
+|---|---|---|
+| **Regular expressions, text normalisation** | Cleaning ASLG-PC12 (line breaks, spaces, invisible BOM character), removing gloss prefixes (`X-`, `DESC-`), normalising English the same way for training and scoring | 2, 4 |
+| **Tokenization** | BART's subword (BPE) tokenizer; glosses lowercased because upper-case words split into many pieces; the browser tokenizer checked to give identical tokens (1,890/1,890) | 4, 8 |
+| **Lemmatization, part-of-speech tagging, dependency parsing** | spaCy turns everyday English into glosses: base forms (*drinks → DRINK*), dropping words with no sign (*the, is*), removing dummy subjects ("**It** is raining") | 3 |
+| **Word sense disambiguation** | The labelling found that 24% of rule-made glosses were wrong, mostly word-sense errors ("puzzled" → PUZZLE the toy, "Were there any glasses on the table?" → the GLASS-WINDOW sign) | 3 |
+| **n-gram language models** | A Kneser-Ney 1-, 2- and 3-gram model of sign sequences, written from scratch | 7 |
+| **Smoothing** | Kneser-Ney discounting; the discount estimated from our own counts with Ney's formula D = n1/(n1+2·n2) instead of the default 0.75 | 7 |
+| **Perplexity** | Used to compare LM orders: 251 (no model) → 32.2 (2-gram) | 7 |
+| **Decoding / dynamic programming (Viterbi)** | Exact Viterbi search over the recogniser's top-10 candidates; also greedy vs beam-search decoding for BART | 7, 8 |
+| **Text classification** | The sign recogniser is a 250-class classifier, evaluated with accuracy, macro precision/recall/F1 and a confusion matrix | 6 |
+| **Sequence learning, Transformers, attention** | Transformer trained from scratch (baseline), BART encoder-decoder, self-attention in the recogniser | 4, 6 |
+| **Pretrained language models, fine-tuning** | BART-base fine-tuned; pretraining gave +8.8 BLEU-4 over the scratch model | 4, 5 |
+| **Large language models, few-shot prompting** | Qwen2.5-1.5B-Instruct with 8 examples in the prompt, as a baseline | 4, 5 |
+| **Data augmentation for low-resource translation** | Rule-made everyday pairs; shuffled sign order; noisy training glosses | 5, 7 |
+| **Evaluation of generated text** | BLEU-1–4, chrF, ROUGE-L, METEOR; paired bootstrap significance tests | 4–8 |
+| **Speech processing** | Text-to-speech output of the final sentence | 8 |
+| **Ethics in NLP** | Consent of the signers, honest limits (glosses lose facial grammar), privacy (nothing leaves the device), non-commercial licence | all |
+
+> **🎞 Slide:** this table, shortened to the 6–8 rows the teacher will recognise most (tokenization,
+> lemmatization/POS, n-gram LM + smoothing + perplexity, Viterbi, Transformers/BART, LLM few-shot, evaluation
+> metrics). This slide answers "why is this an NLP project?" directly.
+
+---
+
+## Appendix A: Training curves (overfitting checks)
+
+![Figure A1. Step 4: (a) dev BLEU per epoch, (b) training loss; one line per seed](results/figures/step04_fig3_training_curves_v2.png)
+*Figure A1. Step 4: (a) dev BLEU per epoch, (b) training loss; one line per seed* — `results/figures/step04_fig3_training_curves_v2.png`
+
+![Figure A2. Step 5: (a) ASLG dev BLEU, (b) everyday dev BLEU per epoch](results/figures/step05_fig2_dev_curves_v1.png)
+*Figure A2. Step 5: (a) ASLG dev BLEU, (b) everyday dev BLEU per epoch* — `results/figures/step05_fig2_dev_curves_v1.png`
+
+![Figure A3. Step 6: recogniser training loss and validation accuracy per epoch](results/figures/step06_fig1_training_v1.png)
+*Figure A3. Step 6: recogniser training loss and validation accuracy per epoch* — `results/figures/step06_fig1_training_v1.png`
 
 ---
 

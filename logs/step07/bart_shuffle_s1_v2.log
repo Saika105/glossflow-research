@@ -1,0 +1,33 @@
+[15:32:50] === bart_shuffle_s1_v2  | system=bart_shuffle seed=1 | gpu={'cuda': True, 'name': 'Tesla T4', 'total_gb': 15.64, 'free_gb': 15.53, 'capability': '7.5', 'bf16_native': False, 'bf16_reported_by_torch': True}
+[15:32:52] training data: {'aslg_pairs': 76085, 'extra_pairs': 0}
+[15:32:54] evaluation only, model from /kaggle/input/notebooks/saikamkhan/step-5-closing-the-domain-gap-with-everyday-trai/sign-nlp-project/checkpoints/step05/bart_mix_shuffle_s1_v1/best_checkpoint
+[15:32:54] training already finished, loading best_checkpoint
+[15:32:55]   everyday_test_rec_oracle: 0 done, 270 to go
+[15:32:56]     64/270  0.016s/item  eta 0.1 min
+[15:32:57]     270/270  0.009s/item  eta 0.0 min
+[15:33:27]   everyday_test_rec_oracle: {'n': 270, 'bleu1': 78.19, 'bleu2': 68.7, 'bleu3': 62.1, 'bleu4': 57.37, 'chrf': 73.64, 'rougeL': 74.57, 'meteor': 76.36, 'exact_match': 38.89, 'empty_outputs': 0}
+[15:33:27]   everyday_test_rec_top1: 0 done, 810 to go
+[15:33:27]     64/810  0.007s/item  eta 0.1 min
+[15:33:31]     704/810  0.006s/item  eta 0.0 min
+[15:33:32]     810/810  0.006s/item  eta 0.0 min
+[15:34:53]   everyday_test_rec_top1: {'n': 810, 'bleu1': 49.87, 'bleu2': 34.2, 'bleu3': 25.62, 'bleu4': 20.47, 'chrf': 41.01, 'rougeL': 44.5, 'meteor': 44.63, 'exact_match': 8.27, 'empty_outputs': 0}
+[15:34:53]   everyday_test_rec_lm: 0 done, 810 to go
+[15:34:53]     64/810  0.008s/item  eta 0.1 min
+[15:34:57]     704/810  0.006s/item  eta 0.0 min
+[15:34:58]     810/810  0.006s/item  eta 0.0 min
+[15:36:18]   everyday_test_rec_lm: {'n': 810, 'bleu1': 59.3, 'bleu2': 44.97, 'bleu3': 36.22, 'bleu4': 30.28, 'chrf': 49.63, 'rougeL': 53.49, 'meteor': 53.58, 'exact_match': 13.95, 'empty_outputs': 0}
+[15:36:18]   everyday_dev_rec_oracle: 0 done, 300 to go
+[15:36:19]     64/300  0.008s/item  eta 0.0 min
+[15:36:20]     300/300  0.006s/item  eta 0.0 min
+[15:36:48]   everyday_dev_rec_oracle: {'n': 300, 'bleu1': 77.24, 'bleu2': 67.34, 'bleu3': 60.11, 'bleu4': 54.42, 'chrf': 71.43, 'rougeL': 73.85, 'meteor': 75.16, 'exact_match': 38.33, 'empty_outputs': 0}
+[15:36:48]   everyday_dev_rec_top1: 0 done, 900 to go
+[15:36:49]     64/900  0.008s/item  eta 0.1 min
+[15:36:53]     704/900  0.006s/item  eta 0.0 min
+[15:36:54]     900/900  0.006s/item  eta 0.0 min
+[15:38:24]   everyday_dev_rec_top1: {'n': 900, 'bleu1': 48.88, 'bleu2': 33.58, 'bleu3': 24.87, 'bleu4': 19.05, 'chrf': 41.36, 'rougeL': 43.05, 'meteor': 45.21, 'exact_match': 9.0, 'empty_outputs': 0}
+[15:38:24]   everyday_dev_rec_lm: 0 done, 900 to go
+[15:38:25]     64/900  0.008s/item  eta 0.1 min
+[15:38:28]     704/900  0.006s/item  eta 0.0 min
+[15:38:30]     900/900  0.006s/item  eta 0.0 min
+[15:39:58]   everyday_dev_rec_lm: {'n': 900, 'bleu1': 57.42, 'bleu2': 43.03, 'bleu3': 34.38, 'bleu4': 28.26, 'chrf': 48.2, 'rougeL': 51.52, 'meteor': 53.21, 'exact_match': 15.44, 'empty_outputs': 0}
+[15:39:58] === bart_shuffle_s1_v2 finished -> bart_shuffle_s1_v2.json

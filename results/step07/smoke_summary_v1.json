@@ -1,0 +1,89 @@
+{
+ "ok": true,
+ "minutes": 2.8,
+ "recognizer": {
+  "val": {
+   "clips": 9108,
+   "top1": 65.16,
+   "top5": 82.82
+  },
+  "test": {
+   "clips": 13088,
+   "top1": 65.69,
+   "top5": 82.89
+  },
+  "step6_reported_test_top1": 65.69,
+  "reproduced": true
+ },
+ "test_lattices": {
+  "lattices": 810,
+  "sign_error_rate_top1": 35.64,
+  "correct_sign_in_top_k": {
+   "1": 64.36,
+   "3": 78.91,
+   "5": 81.84,
+   "10": 85.81
+  },
+  "sentences_fully_right_top1": 23.46
+ },
+ "noisy_training_pool": {
+  "pairs": 13870,
+  "copies": 5,
+  "sign_error_rate": 39.46
+ },
+ "perplexity": {
+  "1-gram": {
+   "train": 54.99,
+   "dev": 57.64,
+   "test": 62.78
+  },
+  "2-gram": {
+   "train": 20.88,
+   "dev": 32.63,
+   "test": 32.29
+  },
+  "3-gram": {
+   "train": 10.88,
+   "dev": 30.64,
+   "test": 30.96
+  },
+  "uniform (no LM)": {
+   "train": 251,
+   "dev": 251,
+   "test": 251
+  }
+ },
+ "lm_chosen_on_dev": {
+  "order": 2,
+  "k": 10,
+  "lambda": 1.0,
+  "dev_ser": 27.432
+ },
+ "test_sign_error_rate": {
+  "ser_top1_mean": 35.65,
+  "ser_lm_mean": 25.1,
+  "sentences_right_top1_mean": 23.46,
+  "sentences_right_lm_mean": 36.05
+ },
+ "bart_noise_timing": {
+  "seconds_per_step": 0.113,
+  "steps_per_epoch": 2812,
+  "max_epochs": 6,
+  "steps_full_run_max": 16872,
+  "precision": {
+   "fp16": true,
+   "bf16": false
+  },
+  "estimated_train_hours_max": 0.53
+ },
+ "bart_noise_training_data": {
+  "aslg_pairs": 76085,
+  "pool_pairs_used": 2774,
+  "pool_dev_heldout": 300,
+  "copies": 5,
+  "shuffled_copies": 4,
+  "extra_pairs": 13870,
+  "noisy_glosses": true,
+  "extra_share": 0.154
+ }
+}

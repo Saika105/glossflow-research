@@ -1,0 +1,33 @@
+[15:47:15] === bart_noise_v1_s1_v2  | system=bart_noise_v1 seed=1 | gpu={'cuda': True, 'name': 'Tesla T4', 'total_gb': 15.64, 'free_gb': 15.53, 'capability': '7.5', 'bf16_native': False, 'bf16_reported_by_torch': True}
+[15:47:17] training data: {'aslg_pairs': 76085, 'extra_pairs': 0}
+[15:47:19] evaluation only, model from /kaggle/input/notebooks/saikamkhan/step-7-robustness-to-sign-recognizer-mistakes-v/sign-nlp-project/checkpoints/step07/bart_noise_s1_v1/best_checkpoint
+[15:47:19] training already finished, loading best_checkpoint
+[15:47:20]   everyday_test_rec_oracle: 0 done, 270 to go
+[15:47:21]     64/270  0.015s/item  eta 0.1 min
+[15:47:22]     270/270  0.008s/item  eta 0.0 min
+[15:47:51]   everyday_test_rec_oracle: {'n': 270, 'bleu1': 72.48, 'bleu2': 62.86, 'bleu3': 56.73, 'bleu4': 52.37, 'chrf': 66.47, 'rougeL': 70.02, 'meteor': 70.4, 'exact_match': 34.07, 'empty_outputs': 0}
+[15:47:51]   everyday_test_rec_top1: 0 done, 810 to go
+[15:47:53]     64/810  0.032s/item  eta 0.4 min
+[15:47:57]     704/810  0.008s/item  eta 0.0 min
+[15:47:58]     810/810  0.008s/item  eta 0.0 min
+[15:49:15]   everyday_test_rec_top1: {'n': 810, 'bleu1': 51.03, 'bleu2': 36.43, 'bleu3': 28.78, 'bleu4': 23.8, 'chrf': 40.65, 'rougeL': 45.37, 'meteor': 44.29, 'exact_match': 10.37, 'empty_outputs': 0}
+[15:49:15]   everyday_test_rec_lm: 0 done, 810 to go
+[15:49:16]     64/810  0.007s/item  eta 0.1 min
+[15:49:19]     704/810  0.006s/item  eta 0.0 min
+[15:49:20]     810/810  0.006s/item  eta 0.0 min
+[15:50:39]   everyday_test_rec_lm: {'n': 810, 'bleu1': 56.55, 'bleu2': 43.45, 'bleu3': 35.94, 'bleu4': 30.8, 'chrf': 47.11, 'rougeL': 51.56, 'meteor': 50.98, 'exact_match': 14.07, 'empty_outputs': 0}
+[15:50:39]   everyday_dev_rec_oracle: 0 done, 300 to go
+[15:50:39]     64/300  0.007s/item  eta 0.0 min
+[15:50:41]     300/300  0.006s/item  eta 0.0 min
+[15:51:08]   everyday_dev_rec_oracle: {'n': 300, 'bleu1': 70.3, 'bleu2': 59.21, 'bleu3': 51.96, 'bleu4': 46.59, 'chrf': 62.29, 'rougeL': 66.46, 'meteor': 67.69, 'exact_match': 33.0, 'empty_outputs': 0}
+[15:51:08]   everyday_dev_rec_top1: 0 done, 900 to go
+[15:51:08]     64/900  0.008s/item  eta 0.1 min
+[15:51:12]     704/900  0.006s/item  eta 0.0 min
+[15:51:13]     900/900  0.006s/item  eta 0.0 min
+[15:52:39]   everyday_dev_rec_top1: {'n': 900, 'bleu1': 56.69, 'bleu2': 42.29, 'bleu3': 34.23, 'bleu4': 28.72, 'chrf': 46.4, 'rougeL': 50.42, 'meteor': 50.8, 'exact_match': 16.78, 'empty_outputs': 0}
+[15:52:39]   everyday_dev_rec_lm: 0 done, 900 to go
+[15:52:40]     64/900  0.007s/item  eta 0.1 min
+[15:52:43]     704/900  0.006s/item  eta 0.0 min
+[15:52:45]     900/900  0.006s/item  eta 0.0 min
+[15:54:10]   everyday_dev_rec_lm: {'n': 900, 'bleu1': 56.97, 'bleu2': 43.33, 'bleu3': 35.6, 'bleu4': 30.24, 'chrf': 46.8, 'rougeL': 50.89, 'meteor': 51.03, 'exact_match': 17.89, 'empty_outputs': 0}
+[15:54:10] === bart_noise_v1_s1_v2 finished -> bart_noise_v1_s1_v2.json

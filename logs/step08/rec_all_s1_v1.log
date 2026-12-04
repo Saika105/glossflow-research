@@ -1,0 +1,67 @@
+[19:53:38] === rec_all_s1_v1 | seed=1 | gpu={'cuda': True, 'name': 'Tesla T4', 'total_gb': 15.64, 'free_gb': 15.53, 'capability': '7.5', 'bf16_native': False, 'bf16_reported_by_torch': True} | precision={'fp16': True, 'bf16': False}
+[19:53:55] data: train 94,477 | val 0 | test 0 | empty clips skipped 0
+[19:53:56] model SignNet 2.46M params | 370 steps/epoch | up to 60 epochs
+[19:54:25] timing: {'seconds_per_step': 0.07, 'full_steps_per_epoch': 370, 'estimated_train_hours_max': 0.43}
+[19:54:25] epoch 1/60 loss 4.901 | final mode, no validation | 27s + 0s
+[19:54:51] epoch 2/60 loss 3.287 | final mode, no validation | 26s + 0s
+[19:55:18] epoch 3/60 loss 2.662 | final mode, no validation | 26s + 0s
+[19:55:45] epoch 4/60 loss 2.385 | final mode, no validation | 27s + 0s
+[19:56:12] epoch 5/60 loss 2.188 | final mode, no validation | 28s + 0s
+[19:56:40] epoch 6/60 loss 2.052 | final mode, no validation | 27s + 0s
+[19:57:07] epoch 7/60 loss 1.955 | final mode, no validation | 27s + 0s
+[19:57:34] epoch 8/60 loss 1.874 | final mode, no validation | 27s + 0s
+[19:58:02] epoch 9/60 loss 1.812 | final mode, no validation | 27s + 0s
+[19:58:29] epoch 10/60 loss 1.754 | final mode, no validation | 27s + 0s
+[19:58:57] epoch 11/60 loss 1.706 | final mode, no validation | 27s + 0s
+[19:59:24] epoch 12/60 loss 1.664 | final mode, no validation | 27s + 0s
+[19:59:52] epoch 13/60 loss 1.628 | final mode, no validation | 27s + 0s
+[20:00:19] epoch 14/60 loss 1.589 | final mode, no validation | 27s + 0s
+[20:00:47] epoch 15/60 loss 1.562 | final mode, no validation | 27s + 0s
+[20:01:14] epoch 16/60 loss 1.531 | final mode, no validation | 27s + 0s
+[20:01:42] epoch 17/60 loss 1.502 | final mode, no validation | 27s + 0s
+[20:02:09] epoch 18/60 loss 1.479 | final mode, no validation | 27s + 0s
+[20:02:36] epoch 19/60 loss 1.450 | final mode, no validation | 27s + 0s
+[20:03:04] epoch 20/60 loss 1.426 | final mode, no validation | 27s + 0s
+[20:03:31] epoch 21/60 loss 1.405 | final mode, no validation | 27s + 0s
+[20:03:59] epoch 22/60 loss 1.381 | final mode, no validation | 27s + 0s
+[20:04:26] epoch 23/60 loss 1.361 | final mode, no validation | 27s + 0s
+[20:04:53] epoch 24/60 loss 1.338 | final mode, no validation | 27s + 0s
+[20:05:21] epoch 25/60 loss 1.319 | final mode, no validation | 27s + 0s
+[20:05:48] epoch 26/60 loss 1.299 | final mode, no validation | 27s + 0s
+[20:06:16] epoch 27/60 loss 1.282 | final mode, no validation | 27s + 0s
+[20:06:43] epoch 28/60 loss 1.266 | final mode, no validation | 27s + 0s
+[20:07:11] epoch 29/60 loss 1.246 | final mode, no validation | 27s + 0s
+[20:07:38] epoch 30/60 loss 1.228 | final mode, no validation | 27s + 0s
+[20:08:06] epoch 31/60 loss 1.213 | final mode, no validation | 27s + 0s
+[20:08:33] epoch 32/60 loss 1.199 | final mode, no validation | 27s + 0s
+[20:09:00] epoch 33/60 loss 1.184 | final mode, no validation | 27s + 0s
+[20:09:28] epoch 34/60 loss 1.168 | final mode, no validation | 27s + 0s
+[20:09:55] epoch 35/60 loss 1.155 | final mode, no validation | 27s + 0s
+[20:10:23] epoch 36/60 loss 1.140 | final mode, no validation | 27s + 0s
+[20:10:50] epoch 37/60 loss 1.130 | final mode, no validation | 27s + 0s
+[20:11:18] epoch 38/60 loss 1.116 | final mode, no validation | 27s + 0s
+[20:11:45] epoch 39/60 loss 1.105 | final mode, no validation | 27s + 0s
+[20:12:13] epoch 40/60 loss 1.094 | final mode, no validation | 27s + 0s
+[20:12:40] epoch 41/60 loss 1.085 | final mode, no validation | 27s + 0s
+[20:13:07] epoch 42/60 loss 1.074 | final mode, no validation | 27s + 0s
+[20:13:35] epoch 43/60 loss 1.065 | final mode, no validation | 27s + 0s
+[20:14:02] epoch 44/60 loss 1.056 | final mode, no validation | 27s + 0s
+[20:14:30] epoch 45/60 loss 1.050 | final mode, no validation | 27s + 0s
+[20:14:57] epoch 46/60 loss 1.042 | final mode, no validation | 27s + 0s
+[20:15:25] epoch 47/60 loss 1.036 | final mode, no validation | 27s + 0s
+[20:15:52] epoch 48/60 loss 1.029 | final mode, no validation | 27s + 0s
+[20:16:20] epoch 49/60 loss 1.024 | final mode, no validation | 27s + 0s
+[20:16:47] epoch 50/60 loss 1.020 | final mode, no validation | 27s + 0s
+[20:17:14] epoch 51/60 loss 1.017 | final mode, no validation | 27s + 0s
+[20:17:42] epoch 52/60 loss 1.012 | final mode, no validation | 27s + 0s
+[20:18:09] epoch 53/60 loss 1.009 | final mode, no validation | 27s + 0s
+[20:18:37] epoch 54/60 loss 1.007 | final mode, no validation | 27s + 0s
+[20:19:04] epoch 55/60 loss 1.004 | final mode, no validation | 27s + 0s
+[20:19:32] epoch 56/60 loss 1.003 | final mode, no validation | 27s + 0s
+[20:19:59] epoch 57/60 loss 1.002 | final mode, no validation | 27s + 0s
+[20:20:27] epoch 58/60 loss 1.000 | final mode, no validation | 27s + 0s
+[20:20:54] epoch 59/60 loss 1.002 | final mode, no validation | 27s + 0s
+[20:21:21] epoch 60/60 loss 0.999 | final mode, no validation | 27s + 0s
+[20:21:21] FINAL mode: kept the weights after epoch 60 (no validation or test signers)
+[20:21:27] ONNX: {'items': 256, 'max_abs_logit_diff': 5.7220458984375e-06, 'same_top1_share': 1.0, 'exporter': 'torchscript', 'file': 'checkpoints/step08/rec_all_s1_v1/sign_rec_rec_all_s1_v1.onnx', 'sha256': '3a681ff214b3307b025da97543e65610bfc421137f5c75edb2b8ce9388958e58', 'mb': 9.88, 'clips': 'training clips (parity check only)'}
+[20:21:29] === rec_all_s1_v1 finished -> rec_all_s1_v1.json

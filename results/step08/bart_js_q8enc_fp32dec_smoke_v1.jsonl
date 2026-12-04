@@ -1,0 +1,60 @@
+{"id":"E0000_oracle","set":"everyday_test_rec_oracle","ids":[2,0,19827,3980,1064,159,479,2],"in_ids":[0,19827,3907,1136,159,2],"ms":149.29206900000008,"hyp":"many trees fell down ."}
+{"id":"E0004_oracle","set":"everyday_test_rec_oracle","ids":[2,0,13724,27785,10,4758,27785,2],"in_ids":[0,8729,356,5103,2],"ms":156.10665199999994,"hyp":"look ! a cat !"}
+{"id":"E0005_oracle","set":"everyday_test_rec_oracle","ids":[2,0,39563,13,5,9366,479,2],"in_ids":[0,31653,12,6968,13,9366,2],"ms":131.06127000000015,"hyp":"thanks for the pizza ."}
+{"id":"E0006_oracle","set":"everyday_test_rec_oracle","ids":[2,0,1250,3122,32,7723,479,70,3122,32,3539,479,2],"in_ids":[0,397,2335,3539,5103,70,3477,2],"ms":220.69575499999974,"hyp":"all animals are birds . all animals are fish ."}
+{"id":"E0007_oracle","set":"everyday_test_rec_oracle","ids":[2,0,6025,15162,16,5718,479,2],"in_ids":[0,6025,15162,5718,2],"ms":135.93966600000022,"hyp":"that apple is yellow ."}
+{"id":"E0008_oracle","set":"everyday_test_rec_oracle","ids":[2,0,1694,33,70,52,33,479,2],"in_ids":[0,1694,492,70,52,33,2],"ms":156.23011899999983,"hyp":"we have all we have ."}
+{"id":"E0009_oracle","set":"everyday_test_rec_oracle","ids":[2,0,8155,26,24,17487,2],"in_ids":[0,8155,224,37,12,8877,12,405,2],"ms":119.75274500000023,"hyp":"who said it ?"}
+{"id":"E0010_oracle","set":"everyday_test_rec_oracle","ids":[2,0,10932,2156,117,2156,117,27785,2],"in_ids":[0,10932,117,2],"ms":151.16676599999982,"hyp":"yes , no , no !"}
+{"id":"E0011_oracle","set":"everyday_test_rec_oracle","ids":[2,0,1694,33,117,86,13,14,479,2],"in_ids":[0,1694,33,117,86,13,14,2],"ms":168.3966859999996,"hyp":"we have no time for that ."}
+{"id":"E0012_oracle","set":"everyday_test_rec_oracle","ids":[2,0,19295,32,3122,479,2],"in_ids":[0,8729,3477,2],"ms":109.60924599999998,"hyp":"cats are animals ."}
+{"id":"E0014_oracle","set":"everyday_test_rec_oracle","ids":[2,0,37111,4161,122,479,2],"in_ids":[0,37111,4161,122,2],"ms":112.17787000000044,"hyp":"please listen now ."}
+{"id":"E0015_oracle","set":"everyday_test_rec_oracle","ids":[2,0,405,18,10,1400,479,2],"in_ids":[0,700,12,8877,12,405,1400,2],"ms":131.3129710000003,"hyp":"it's a store ."}
+{"id":"E0017_oracle","set":"everyday_test_rec_oracle","ids":[2,0,700,35793,45,7,33,1317,24,2350,479,2],"in_ids":[0,700,12,8877,12,405,17050,45,1798,37,12,8877,12,405,2350,2],"ms":215.590647,"hyp":"he pretended not to have heard it yesterday ."}
+{"id":"E0018_oracle","set":"everyday_test_rec_oracle","ids":[2,0,4783,2549,16,3841,122,479,2],"in_ids":[0,4783,2549,3841,122,2],"ms":151.21138900000005,"hyp":"my hair is dry now ."}
+{"id":"E0019_oracle","set":"everyday_test_rec_oracle","ids":[2,0,1694,64,75,224,24,357,479,2],"in_ids":[0,1694,64,45,224,37,12,8877,12,405,357,2],"ms":169.7251900000001,"hyp":"we can't say it better ."}
+{"id":"E0021_oracle","set":"everyday_test_rec_oracle","ids":[2,0,9226,14214,16,2272,479,2],"in_ids":[0,22547,2272,2],"ms":136.261974,"hyp":"this flower is green ."}
+{"id":"E0022_oracle","set":"everyday_test_rec_oracle","ids":[2,0,1694,348,57,2445,13,123,70,363,479,2],"in_ids":[0,1694,2067,13,37,12,8877,12,405,70,363,2],"ms":205.29774300000008,"hyp":"we've been waiting for him all night ."}
+{"id":"E0024_oracle","set":"everyday_test_rec_oracle","ids":[2,0,627,5803,16,2131,479,2],"in_ids":[0,22238,330,2131,2],"ms":137.85732999999982,"hyp":"the milk is hot ."}
+{"id":"E0027_oracle","set":"everyday_test_rec_oracle","ids":[2,0,4783,5253,3829,20150,479,2],"in_ids":[0,4783,5253,101,15162,2],"ms":135.08980599999995,"hyp":"my horse likes apples ."}
+{"id":"E0028_oracle","set":"everyday_test_rec_oracle","ids":[2,0,8155,581,2382,14,62,17487,2],"in_ids":[0,8155,40,2382,14,62,2],"ms":196.45174000000043,"hyp":"who'll clean that up ?"}
+{"id":"E0000_r0_top1","set":"everyday_test_rec_top1","ids":[2,0,627,3907,16,4889,159,479,2],"in_ids":[0,19650,219,3907,7324,159,2],"ms":145.87431900000047,"hyp":"the tree is stuck down ."}
+{"id":"E0004_r0_top1","set":"everyday_test_rec_top1","ids":[2,0,13724,27785,10,5103,27785,2],"in_ids":[0,330,18308,356,5103,2],"ms":159.79205600000023,"hyp":"look ! a bird !"}
+{"id":"E0005_r0_top1","set":"everyday_test_rec_top1","ids":[2,0,31653,47,13,147,479,2],"in_ids":[0,31653,12,6968,13,147,2],"ms":128.70948999999928,"hyp":"thank you for where ."}
+{"id":"E0006_r0_top1","set":"everyday_test_rec_top1","ids":[2,0,627,249,32,70,3539,479,2],"in_ids":[0,397,20830,3539,5103,70,249,2],"ms":167.0738250000004,"hyp":"the police are all fish ."}
+{"id":"E0007_r0_top1","set":"everyday_test_rec_top1","ids":[2,0,6025,20185,25,114,24,58,10,6675,479,2],"in_ids":[0,6025,6675,114,2],"ms":206.71038700000008,"hyp":"that smiled as if it were a smile ."}
+{"id":"E0008_r0_top1","set":"everyday_test_rec_top1","ids":[2,0,1694,2220,75,576,11,479,2],"in_ids":[0,4526,492,45,52,33,2],"ms":148.54194999999982,"hyp":"we haven't given in ."}
+{"id":"E0009_r0_top1","set":"everyday_test_rec_top1","ids":[2,0,8155,16,5,33129,19,5,23223,17487,2],"in_ids":[0,8155,23223,33129,2],"ms":178.40955200000008,"hyp":"who is the carrot with the chin ?"}
+{"id":"E0010_r0_top1","set":"everyday_test_rec_top1","ids":[2,0,10932,2156,117,2156,117,27785,2],"in_ids":[0,10932,117,2],"ms":169.3845279999996,"hyp":"yes , no , no !"}
+{"id":"E0011_r0_top1","set":"everyday_test_rec_top1","ids":[2,0,1694,56,117,86,13,14,479,2],"in_ids":[0,1694,920,117,86,13,14,2],"ms":169.9473250000001,"hyp":"we had no time for that ."}
+{"id":"E0012_r0_top1","set":"everyday_test_rec_top1","ids":[2,0,19295,32,3122,479,2],"in_ids":[0,8729,3477,2],"ms":132.2624850000002,"hyp":"cats are animals ."}
+{"id":"E0014_r0_top1","set":"everyday_test_rec_top1","ids":[2,0,37111,2549,122,479,2],"in_ids":[0,37111,2549,122,2],"ms":110.75446599999941,"hyp":"please hair now ."}
+{"id":"E0015_r0_top1","set":"everyday_test_rec_top1","ids":[2,0,8585,16,10,13495,30241,11,5,1400,479,2],"in_ids":[0,560,6157,30241,1400,2],"ms":196.7166269999998,"hyp":"there is a toothbrush in the store ."}
+{"id":"E0017_r0_top1","set":"everyday_test_rec_top1","ids":[2,0,8877,5844,75,1317,69,19495,2350,479,2],"in_ids":[0,700,12,8877,12,405,19495,45,1798,37,12,8877,12,405,2350,2],"ms":201.3687829999999,"hyp":"she hadn't heard her doll yesterday ."}
+{"id":"E0018_r0_top1","set":"everyday_test_rec_top1","ids":[2,0,4783,465,16,3841,122,479,2],"in_ids":[0,4783,465,3841,122,2],"ms":156.7021139999997,"hyp":"my find is dry now ."}
+{"id":"E0019_r0_top1","set":"everyday_test_rec_top1","ids":[2,0,1694,1395,224,89,16,10,15702,358,183,479,2],"in_ids":[0,1694,64,45,224,15702,358,2],"ms":262.38721500000065,"hyp":"we cannot say there is a vacuum every day ."}
+{"id":"E0021_r0_top1","set":"everyday_test_rec_top1","ids":[2,0,9226,14214,16,2272,479,2],"in_ids":[0,22547,2272,2],"ms":153.5215049999988,"hyp":"this flower is green ."}
+{"id":"E0022_r0_top1","set":"everyday_test_rec_top1","ids":[2,0,1694,70,9010,11,5,11824,479,2],"in_ids":[0,1694,2067,20879,15702,70,11824,2],"ms":163.54516200000035,"hyp":"we all waited in the bath ."}
+{"id":"E0024_r0_top1","set":"everyday_test_rec_top1","ids":[2,0,354,42,1275,17487,2],"in_ids":[0,2050,7758,2],"ms":109.54246899999998,"hyp":"is this red ?"}
+{"id":"E0027_r0_top1","set":"everyday_test_rec_top1","ids":[2,0,627,15162,16,1372,479,2],"in_ids":[0,27333,5253,101,15162,2],"ms":128.04805300000044,"hyp":"the apple is happy ."}
+{"id":"E0028_r0_top1","set":"everyday_test_rec_top1","ids":[2,0,8155,581,2382,14,62,17487,2],"in_ids":[0,8155,40,2382,14,62,2],"ms":144.2153879999987,"hyp":"who'll clean that up ?"}
+{"id":"E0000_r0_lm","set":"everyday_test_rec_lm","ids":[2,0,700,1064,159,31,5,3907,479,2],"in_ids":[0,700,12,8877,12,405,3907,1136,159,2],"ms":175.5015119999989,"hyp":"he fell down from the tree ."}
+{"id":"E0004_r0_lm","set":"everyday_test_rec_lm","ids":[2,0,13724,27785,10,4758,27785,2],"in_ids":[0,8729,356,5103,2],"ms":128.01935200000116,"hyp":"look ! a cat !"}
+{"id":"E0005_r0_lm","set":"everyday_test_rec_lm","ids":[2,0,39563,13,5,9366,479,2],"in_ids":[0,31653,12,6968,13,9366,2],"ms":133.46033100000022,"hyp":"thanks for the pizza ."}
+{"id":"E0006_r0_lm","set":"everyday_test_rec_lm","ids":[2,0,1250,3678,32,5,276,25,3539,479,2],"in_ids":[0,397,2335,3539,5103,70,276,2],"ms":199.46634500000073,"hyp":"all dogs are the same as fish ."}
+{"id":"E0007_r0_lm","set":"everyday_test_rec_lm","ids":[2,0,6025,18,5,276,15162,479,2],"in_ids":[0,6025,15162,276,2],"ms":145.50036,"hyp":"that's the same apple ."}
+{"id":"E0008_r0_lm","set":"everyday_test_rec_lm","ids":[2,0,1694,2220,75,576,11,479,2],"in_ids":[0,1694,492,45,52,33,2],"ms":162.0948679999983,"hyp":"we haven't given in ."}
+{"id":"E0009_r0_lm","set":"everyday_test_rec_lm","ids":[2,0,8155,26,24,17487,2],"in_ids":[0,8155,224,37,12,8877,12,405,2],"ms":114.35480900000039,"hyp":"who said it ?"}
+{"id":"E0010_r0_lm","set":"everyday_test_rec_lm","ids":[2,0,10932,2156,117,2156,117,27785,2],"in_ids":[0,10932,117,2],"ms":147.7653219999993,"hyp":"yes , no , no !"}
+{"id":"E0011_r0_lm","set":"everyday_test_rec_lm","ids":[2,0,1694,33,117,86,13,14,479,2],"in_ids":[0,1694,33,117,86,13,14,2],"ms":170.94094899999982,"hyp":"we have no time for that ."}
+{"id":"E0012_r0_lm","set":"everyday_test_rec_lm","ids":[2,0,19295,32,3122,479,2],"in_ids":[0,8729,3477,2],"ms":110.40709100000095,"hyp":"cats are animals ."}
+{"id":"E0014_r0_lm","set":"everyday_test_rec_lm","ids":[2,0,37111,2549,122,479,2],"in_ids":[0,37111,2549,122,2],"ms":117.69864599999892,"hyp":"please hair now ."}
+{"id":"E0015_r0_lm","set":"everyday_test_rec_lm","ids":[2,0,627,1400,16,1367,479,2],"in_ids":[0,22641,1400,2],"ms":140.50479799999994,"hyp":"the store is closed ."}
+{"id":"E0017_r0_lm","set":"everyday_test_rec_lm","ids":[2,0,8877,5844,75,1317,69,19495,2350,479,2],"in_ids":[0,700,12,8877,12,405,19495,45,1798,37,12,8877,12,405,2350,2],"ms":211.93447900000137,"hyp":"she hadn't heard her doll yesterday ."}
+{"id":"E0018_r0_lm","set":"everyday_test_rec_lm","ids":[2,0,4783,465,16,3841,122,479,2],"in_ids":[0,4783,465,3841,122,2],"ms":154.7398520000006,"hyp":"my find is dry now ."}
+{"id":"E0019_r0_lm","set":"everyday_test_rec_lm","ids":[2,0,1694,64,75,224,52,214,11,3267,122,479,2],"in_ids":[0,1694,64,45,224,3267,122,2],"ms":287.731620999999,"hyp":"we can't say we're in bed now ."}
+{"id":"E0021_r0_lm","set":"everyday_test_rec_lm","ids":[2,0,9226,14214,16,2272,479,2],"in_ids":[0,22547,2272,2],"ms":151.51960099999997,"hyp":"this flower is green ."}
+{"id":"E0022_r0_lm","set":"everyday_test_rec_lm","ids":[2,0,1694,214,70,11,3267,2445,13,3267,479,2],"in_ids":[0,1694,2067,13,3267,70,3267,2],"ms":220.85417100000086,"hyp":"we're all in bed waiting for bed ."}
+{"id":"E0024_r0_lm","set":"everyday_test_rec_lm","ids":[2,0,354,24,2131,17487,2],"in_ids":[0,2050,2131,2],"ms":109.93834199999947,"hyp":"is it hot ?"}
+{"id":"E0027_r0_lm","set":"everyday_test_rec_lm","ids":[2,0,4783,5253,3829,20150,479,2],"in_ids":[0,4783,5253,101,15162,2],"ms":127.03249200000027,"hyp":"my horse likes apples ."}
+{"id":"E0028_r0_lm","set":"everyday_test_rec_lm","ids":[2,0,8155,581,2382,14,62,17487,2],"in_ids":[0,8155,40,2382,14,62,2],"ms":145.36567400000058,"hyp":"who'll clean that up ?"}

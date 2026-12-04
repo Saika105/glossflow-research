@@ -1,0 +1,48 @@
+[08:31:59] === rec_s2_v1 | seed=2 | gpu={'cuda': True, 'name': 'Tesla T4', 'total_gb': 15.64, 'free_gb': 15.53, 'capability': '7.5', 'bf16_native': False, 'bf16_reported_by_torch': True} | precision={'fp16': True, 'bf16': False}
+[08:32:04] data: train 72,281 | val 9,108 | test 13,088 | empty clips skipped 0
+[08:32:05] model SignNet 2.46M params | 283 steps/epoch | up to 60 epochs
+[08:32:29] timing: {'seconds_per_step': 0.0743, 'full_steps_per_epoch': 283, 'estimated_train_hours_max': 0.35}
+[08:32:31] epoch 1/60 loss 5.033 | val top-1 21.16 top-5 49.74 | 22s + 2s
+[08:32:54] epoch 2/60 loss 3.465 | val top-1 41.71 top-5 70.82 | 21s + 2s
+[08:33:16] epoch 3/60 loss 2.768 | val top-1 48.61 top-5 75.91 | 21s + 2s
+[08:33:39] epoch 4/60 loss 2.457 | val top-1 53.86 top-5 79.62 | 21s + 2s
+[08:34:01] epoch 5/60 loss 2.243 | val top-1 55.62 top-5 80.91 | 21s + 2s
+[08:34:24] epoch 6/60 loss 2.101 | val top-1 52.26 top-5 78.80 | 21s + 2s
+[08:34:47] epoch 7/60 loss 1.990 | val top-1 55.82 top-5 80.51 | 21s + 2s
+[08:35:09] epoch 8/60 loss 1.907 | val top-1 58.11 top-5 82.67 | 21s + 2s
+[08:35:32] epoch 9/60 loss 1.842 | val top-1 59.75 top-5 82.91 | 21s + 2s
+[08:35:54] epoch 10/60 loss 1.783 | val top-1 59.85 top-5 83.51 | 21s + 2s
+[08:36:17] epoch 11/60 loss 1.733 | val top-1 58.60 top-5 82.30 | 21s + 2s
+[08:36:40] epoch 12/60 loss 1.685 | val top-1 58.67 top-5 82.25 | 21s + 2s
+[08:37:02] epoch 13/60 loss 1.640 | val top-1 60.50 top-5 83.41 | 21s + 2s
+[08:37:25] epoch 14/60 loss 1.604 | val top-1 62.43 top-5 84.61 | 21s + 2s
+[08:37:47] epoch 15/60 loss 1.573 | val top-1 63.30 top-5 84.74 | 21s + 2s
+[08:38:10] epoch 16/60 loss 1.540 | val top-1 64.15 top-5 84.45 | 21s + 2s
+[08:38:32] epoch 17/60 loss 1.505 | val top-1 61.55 top-5 83.52 | 21s + 2s
+[08:38:55] epoch 18/60 loss 1.478 | val top-1 62.40 top-5 83.74 | 21s + 2s
+[08:39:18] epoch 19/60 loss 1.453 | val top-1 61.75 top-5 84.09 | 21s + 2s
+[08:39:40] epoch 20/60 loss 1.427 | val top-1 63.74 top-5 84.69 | 21s + 2s
+[08:40:03] epoch 21/60 loss 1.398 | val top-1 61.85 top-5 84.56 | 21s + 2s
+[08:40:25] epoch 22/60 loss 1.379 | val top-1 62.40 top-5 83.54 | 21s + 2s
+[08:40:48] epoch 23/60 loss 1.353 | val top-1 62.53 top-5 83.65 | 21s + 2s
+[08:41:10] epoch 24/60 loss 1.331 | val top-1 61.59 top-5 83.73 | 21s + 2s
+[08:41:33] epoch 25/60 loss 1.310 | val top-1 62.15 top-5 83.23 | 21s + 2s
+[08:41:55] epoch 26/60 loss 1.290 | val top-1 64.28 top-5 84.50 | 21s + 2s
+[08:42:18] epoch 27/60 loss 1.268 | val top-1 63.68 top-5 83.71 | 21s + 2s
+[08:42:41] epoch 28/60 loss 1.253 | val top-1 62.58 top-5 83.32 | 21s + 2s
+[08:43:03] epoch 29/60 loss 1.236 | val top-1 63.09 top-5 83.93 | 21s + 2s
+[08:43:26] epoch 30/60 loss 1.220 | val top-1 61.96 top-5 83.34 | 21s + 2s
+[08:43:48] epoch 31/60 loss 1.200 | val top-1 63.12 top-5 83.57 | 21s + 2s
+[08:44:11] epoch 32/60 loss 1.186 | val top-1 64.02 top-5 83.96 | 21s + 2s
+[08:44:33] epoch 33/60 loss 1.170 | val top-1 62.67 top-5 83.25 | 21s + 2s
+[08:44:56] epoch 34/60 loss 1.155 | val top-1 62.22 top-5 83.27 | 21s + 2s
+[08:45:19] epoch 35/60 loss 1.141 | val top-1 63.33 top-5 83.25 | 21s + 2s
+[08:45:41] epoch 36/60 loss 1.125 | val top-1 64.12 top-5 83.39 | 21s + 2s
+[08:46:04] epoch 37/60 loss 1.115 | val top-1 64.05 top-5 83.11 | 21s + 2s
+[08:46:26] epoch 38/60 loss 1.102 | val top-1 62.38 top-5 82.09 | 21s + 2s
+[08:46:26] early stopping: no val improvement for 12 epochs
+[08:46:26] evaluating best checkpoint (epoch 26, val top-1 64.28)
+[08:46:31] VAL  {'n': 9108, 'top1': 64.28, 'top5': 84.5, 'macro_f1': 63.51, 'nll': 1.6861}
+[08:46:31] TEST {'n': 13088, 'top1': 63.63, 'top5': 83.72, 'macro_f1': 62.86, 'nll': 1.7214, 'top1_ci95': [62.82, 64.41]}
+[08:46:37] ONNX: {'items': 256, 'max_abs_logit_diff': 5.7220458984375e-06, 'same_top1_share': 1.0, 'exporter': 'torchscript', 'file': 'checkpoints/step06/rec_s2_v1/sign_rec_rec_s2_v1.onnx', 'sha256': '92518b6748e029195d363ab8aab7b56f62537031dd81a76151354b857d8f7208', 'mb': 9.88, 'seconds': 5.6}
+[08:46:41] === rec_s2_v1 finished -> rec_s2_v1.json

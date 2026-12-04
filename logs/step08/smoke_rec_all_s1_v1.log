@@ -1,0 +1,9 @@
+[19:53:10] === rec_all_s1_v1 (SMOKE) | seed=1 | gpu={'cuda': True, 'name': 'Tesla T4', 'total_gb': 15.64, 'free_gb': 15.53, 'capability': '7.5', 'bf16_native': False, 'bf16_reported_by_torch': True} | precision={'fp16': True, 'bf16': False}
+[19:53:10] data: train 3,000 | val 0 | test 0 | empty clips skipped 0
+[19:53:11] model SignNet 2.46M params | 12 steps/epoch | up to 2 epochs
+[19:53:18] timing: {'seconds_per_step': 0.0674, 'full_steps_per_epoch': 370, 'estimated_train_hours_max': 0.42}
+[19:53:18] epoch 1/2 loss 5.677 | final mode, no validation | 7s + 0s
+[19:53:19] epoch 2/2 loss 5.547 | final mode, no validation | 1s + 0s
+[19:53:19] FINAL mode: kept the weights after epoch 2 (no validation or test signers)
+[19:53:20] ONNX: {'items': 8, 'max_abs_logit_diff': 9.5367431640625e-07, 'same_top1_share': 1.0, 'exporter': 'torchscript', 'file': 'scratch/smoke/checkpoints/step08/rec_all_s1_v1/sign_rec_rec_all_s1_v1.onnx', 'sha256': '20a3730593fb051ec9291ec2f278018ac13acc4a005e64aaa2620fd1335dcd1a', 'mb': 9.88, 'clips': 'training clips (parity check only)'}
+[19:53:22] === rec_all_s1_v1 finished -> smoke_rec_all_s1_v1.json

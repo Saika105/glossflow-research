@@ -1,0 +1,42 @@
+[16:01:21] === bart_mix_s1_v2  | system=bart_mix seed=1 | gpu={'cuda': True, 'name': 'Tesla T4', 'total_gb': 15.64, 'free_gb': 15.53, 'capability': '7.5', 'bf16_native': False, 'bf16_reported_by_torch': True}
+[16:01:24] training data: {'aslg_pairs': 76085, 'pool_pairs_used': 2774, 'pool_dev_heldout': 300, 'copies': 5, 'shuffled_copies': 4, 'extra_pairs': 27740, 'noisy_glosses': '5 extra noisy copies', 'extra_share': 0.267}
+[16:01:25] model facebook/bart-base init=pretrained params=139.4M resolved_commit=aadd2ab0ae0c8268c7c9693540e9904811f36177
+[16:01:37] training: 103825 pairs, 3245 steps/epoch, up to 6 epochs; resume_from=None; precision={'fp16': True, 'bf16': False}
+[16:41:52] training done: {'best_metric_dev_bleu': 88.99322119034741, 'best_checkpoint': '/kaggle/working/sign-nlp-project/checkpoints/step07/bart_mix_s1_v2/checkpoint-19470', 'global_step': 19470, 'epochs_done': 6.0, 'train_seconds_this_session': 2414.5, 'resolved_commit': 'aadd2ab0ae0c8268c7c9693540e9904811f36177'}
+[16:41:53]   aslg_test: 0 done, 3001 to go
+[16:41:53]     64/3001  0.010s/item  eta 0.5 min
+[16:42:01]     704/3001  0.012s/item  eta 0.5 min
+[16:42:09]     1344/3001  0.012s/item  eta 0.3 min
+[16:42:16]     1984/3001  0.012s/item  eta 0.2 min
+[16:42:23]     2624/3001  0.012s/item  eta 0.1 min
+[16:42:28]     3001/3001  0.012s/item  eta 0.0 min
+[16:56:42]   aslg_test: {'n': 3001, 'bleu1': 95.47, 'bleu2': 93.22, 'bleu3': 91.17, 'bleu4': 89.26, 'chrf': 95.7, 'rougeL': 95.46, 'meteor': 97.03, 'exact_match': 61.25, 'empty_outputs': 0}
+[16:56:42]   everyday_test_rec_oracle: 0 done, 270 to go
+[16:56:42]     64/270  0.007s/item  eta 0.0 min
+[16:56:44]     270/270  0.007s/item  eta 0.0 min
+[16:57:09]   everyday_test_rec_oracle: {'n': 270, 'bleu1': 73.93, 'bleu2': 64.1, 'bleu3': 57.64, 'bleu4': 52.75, 'chrf': 68.5, 'rougeL': 70.89, 'meteor': 72.15, 'exact_match': 35.19, 'empty_outputs': 0}
+[16:57:09]   everyday_test_rec_top1: 0 done, 810 to go
+[16:57:10]     64/810  0.008s/item  eta 0.1 min
+[16:57:13]     704/810  0.006s/item  eta 0.0 min
+[16:57:14]     810/810  0.006s/item  eta 0.0 min
+[16:58:32]   everyday_test_rec_top1: {'n': 810, 'bleu1': 50.38, 'bleu2': 35.5, 'bleu3': 27.57, 'bleu4': 22.59, 'chrf': 40.32, 'rougeL': 44.26, 'meteor': 43.53, 'exact_match': 9.26, 'empty_outputs': 0}
+[16:58:32]   everyday_test_rec_lm: 0 done, 810 to go
+[16:58:33]     64/810  0.008s/item  eta 0.1 min
+[16:58:37]     704/810  0.006s/item  eta 0.0 min
+[16:58:38]     810/810  0.006s/item  eta 0.0 min
+[16:59:56]   everyday_test_rec_lm: {'n': 810, 'bleu1': 56.69, 'bleu2': 43.52, 'bleu3': 35.81, 'bleu4': 30.49, 'chrf': 47.58, 'rougeL': 51.13, 'meteor': 51.17, 'exact_match': 14.07, 'empty_outputs': 0}
+[16:59:56]   everyday_dev_rec_oracle: 0 done, 300 to go
+[16:59:57]     64/300  0.007s/item  eta 0.0 min
+[16:59:58]     300/300  0.006s/item  eta 0.0 min
+[17:00:26]   everyday_dev_rec_oracle: {'n': 300, 'bleu1': 71.73, 'bleu2': 59.86, 'bleu3': 51.94, 'bleu4': 45.99, 'chrf': 63.09, 'rougeL': 66.99, 'meteor': 68.56, 'exact_match': 30.67, 'empty_outputs': 0}
+[17:00:26]   everyday_dev_rec_top1: 0 done, 900 to go
+[17:00:26]     64/900  0.008s/item  eta 0.1 min
+[17:00:30]     704/900  0.006s/item  eta 0.0 min
+[17:00:32]     900/900  0.006s/item  eta 0.0 min
+[17:01:58]   everyday_dev_rec_top1: {'n': 900, 'bleu1': 58.4, 'bleu2': 44.29, 'bleu3': 36.04, 'bleu4': 30.3, 'chrf': 48.13, 'rougeL': 51.98, 'meteor': 53.0, 'exact_match': 17.11, 'empty_outputs': 0}
+[17:01:58]   everyday_dev_rec_lm: 0 done, 900 to go
+[17:01:59]     64/900  0.007s/item  eta 0.1 min
+[17:02:03]     704/900  0.006s/item  eta 0.0 min
+[17:02:04]     900/900  0.006s/item  eta 0.0 min
+[17:03:30]   everyday_dev_rec_lm: {'n': 900, 'bleu1': 57.74, 'bleu2': 44.08, 'bleu3': 36.21, 'bleu4': 30.72, 'chrf': 47.48, 'rougeL': 51.39, 'meteor': 52.27, 'exact_match': 17.67, 'empty_outputs': 0}
+[17:03:30] === bart_mix_s1_v2 finished -> bart_mix_s1_v2.json

@@ -1,0 +1,27 @@
+[10:53:06] === bart_shuffle_s1_v1  | system=bart_shuffle seed=1 | gpu={'cuda': True, 'name': 'Tesla T4', 'total_gb': 15.64, 'free_gb': 15.53, 'capability': '7.5', 'bf16_native': False, 'bf16_reported_by_torch': True}
+[10:53:08] training data: {'aslg_pairs': 76085, 'extra_pairs': 0}
+[10:53:11] evaluation only, model from /kaggle/input/notebooks/saikamkhan/step-5-closing-the-domain-gap-with-everyday-trai/sign-nlp-project/checkpoints/step05/bart_mix_shuffle_s1_v1/best_checkpoint
+[10:53:11] training already finished, loading best_checkpoint
+[10:53:12]   aslg_test: 0 done, 3001 to go
+[10:53:13]     64/3001  0.019s/item  eta 0.9 min
+[10:53:20]     704/3001  0.012s/item  eta 0.5 min
+[10:53:27]     1344/3001  0.011s/item  eta 0.3 min
+[10:53:34]     1984/3001  0.011s/item  eta 0.2 min
+[10:53:40]     2624/3001  0.011s/item  eta 0.1 min
+[10:53:45]     3001/3001  0.011s/item  eta 0.0 min
+[11:07:44]   aslg_test: {'n': 3001, 'bleu1': 95.37, 'bleu2': 93.1, 'bleu3': 91.06, 'bleu4': 89.16, 'chrf': 95.68, 'rougeL': 95.4, 'meteor': 96.98, 'exact_match': 60.78, 'empty_outputs': 0}
+[11:07:44]   everyday_test_rec_oracle: 0 done, 270 to go
+[11:07:45]     64/270  0.008s/item  eta 0.0 min
+[11:07:46]     270/270  0.006s/item  eta 0.0 min
+[11:08:12]   everyday_test_rec_oracle: {'n': 270, 'bleu1': 78.19, 'bleu2': 68.7, 'bleu3': 62.1, 'bleu4': 57.37, 'chrf': 73.64, 'rougeL': 74.57, 'meteor': 76.36, 'exact_match': 38.89, 'empty_outputs': 0}
+[11:08:12]   everyday_test_rec_top1: 0 done, 810 to go
+[11:08:12]     64/810  0.008s/item  eta 0.1 min
+[11:08:16]     704/810  0.006s/item  eta 0.0 min
+[11:08:17]     810/810  0.006s/item  eta 0.0 min
+[11:09:38]   everyday_test_rec_top1: {'n': 810, 'bleu1': 49.87, 'bleu2': 34.2, 'bleu3': 25.62, 'bleu4': 20.47, 'chrf': 41.01, 'rougeL': 44.5, 'meteor': 44.63, 'exact_match': 8.27, 'empty_outputs': 0}
+[11:09:38]   everyday_test_rec_lm: 0 done, 810 to go
+[11:09:38]     64/810  0.008s/item  eta 0.1 min
+[11:09:42]     704/810  0.006s/item  eta 0.0 min
+[11:09:43]     810/810  0.006s/item  eta 0.0 min
+[11:11:03]   everyday_test_rec_lm: {'n': 810, 'bleu1': 58.87, 'bleu2': 44.43, 'bleu3': 35.64, 'bleu4': 29.72, 'chrf': 49.22, 'rougeL': 53.07, 'meteor': 53.17, 'exact_match': 13.46, 'empty_outputs': 0}
+[11:11:03] === bart_shuffle_s1_v1 finished -> bart_shuffle_s1_v1.json

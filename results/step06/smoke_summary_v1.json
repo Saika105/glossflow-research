@@ -1,0 +1,59 @@
+{
+ "ok": true,
+ "minutes": 1.0,
+ "full_dataset_split": {
+  "train": 72281,
+  "test": 13088,
+  "val": 9108
+ },
+ "signers": {
+  "test_participants": [
+   49445,
+   30680,
+   37779
+  ],
+  "val_participants": [
+   62590,
+   34503
+  ],
+  "train_participants": [
+   37055,
+   27610,
+   26734,
+   29302,
+   18796,
+   2044,
+   53618,
+   25571,
+   32319,
+   61333,
+   16069,
+   22343,
+   55372,
+   4718,
+   36257,
+   28656
+  ]
+ },
+ "frames_in_sample": {
+  "mean": 38.1,
+  "median": 23.0,
+  "p95": 129.09999999999945,
+  "max": 453,
+  "share_longer_than_max_frames": 0.088,
+  "share_longer_than_seq_len": 0.1503
+ },
+ "read_errors": 0,
+ "timing": {
+  "seconds_per_step": 0.076,
+  "full_steps_per_epoch": 283,
+  "estimated_train_hours_max": 0.36
+ },
+ "onnx_check": {
+  "exporter": "torchscript",
+  "max_abs_logit_diff": 8.940696716308594e-07,
+  "same_top1_share": 1.0,
+  "mb": 9.88
+ },
+ "n_params_M": 2.46
+}

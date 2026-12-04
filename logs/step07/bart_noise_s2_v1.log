@@ -1,0 +1,28 @@
+[12:21:41] === bart_noise_s2_v1  | system=bart_noise seed=2 | gpu={'cuda': True, 'name': 'Tesla T4', 'total_gb': 15.64, 'free_gb': 15.53, 'capability': '7.5', 'bf16_native': False, 'bf16_reported_by_torch': True}
+[12:21:43] training data: {'aslg_pairs': 76085, 'pool_pairs_used': 2774, 'pool_dev_heldout': 300, 'copies': 5, 'shuffled_copies': 4, 'extra_pairs': 13870, 'noisy_glosses': True, 'extra_share': 0.154}
+[12:21:44] model facebook/bart-base init=pretrained params=139.4M resolved_commit=aadd2ab0ae0c8268c7c9693540e9904811f36177
+[12:21:55] training: 89955 pairs, 2812 steps/epoch, up to 6 epochs; resume_from=None; precision={'fp16': True, 'bf16': False}
+[12:55:59] training done: {'best_metric_dev_bleu': 88.74304236465348, 'best_checkpoint': '/kaggle/working/sign-nlp-project/checkpoints/step07/bart_noise_s2_v1/checkpoint-14060', 'global_step': 16872, 'epochs_done': 6.0, 'train_seconds_this_session': 2043.3, 'resolved_commit': 'aadd2ab0ae0c8268c7c9693540e9904811f36177'}
+[12:56:00]   aslg_test: 0 done, 3001 to go
+[12:56:00]     64/3001  0.009s/item  eta 0.5 min
+[12:56:07]     704/3001  0.011s/item  eta 0.4 min
+[12:56:14]     1344/3001  0.011s/item  eta 0.3 min
+[12:56:22]     1984/3001  0.011s/item  eta 0.2 min
+[12:56:28]     2624/3001  0.011s/item  eta 0.1 min
+[12:56:33]     3001/3001  0.011s/item  eta 0.0 min
+[13:10:42]   aslg_test: {'n': 3001, 'bleu1': 95.33, 'bleu2': 92.99, 'bleu3': 90.88, 'bleu4': 88.92, 'chrf': 95.59, 'rougeL': 95.28, 'meteor': 97.03, 'exact_match': 60.35, 'empty_outputs': 0}
+[13:10:42]   everyday_test_rec_oracle: 0 done, 270 to go
+[13:10:43]     64/270  0.007s/item  eta 0.0 min
+[13:10:44]     270/270  0.006s/item  eta 0.0 min
+[13:11:09]   everyday_test_rec_oracle: {'n': 270, 'bleu1': 72.41, 'bleu2': 62.52, 'bleu3': 56.33, 'bleu4': 51.97, 'chrf': 66.61, 'rougeL': 69.71, 'meteor': 69.89, 'exact_match': 34.44, 'empty_outputs': 0}
+[13:11:09]   everyday_test_rec_top1: 0 done, 810 to go
+[13:11:10]     64/810  0.007s/item  eta 0.1 min
+[13:11:14]     704/810  0.006s/item  eta 0.0 min
+[13:11:14]     810/810  0.006s/item  eta 0.0 min
+[13:12:32]   everyday_test_rec_top1: {'n': 810, 'bleu1': 51.3, 'bleu2': 36.51, 'bleu3': 28.61, 'bleu4': 23.46, 'chrf': 40.47, 'rougeL': 45.28, 'meteor': 44.42, 'exact_match': 10.12, 'empty_outputs': 0}
+[13:12:32]   everyday_test_rec_lm: 0 done, 810 to go
+[13:12:33]     64/810  0.008s/item  eta 0.1 min
+[13:12:37]     704/810  0.006s/item  eta 0.0 min
+[13:12:37]     810/810  0.006s/item  eta 0.0 min
+[13:13:56]   everyday_test_rec_lm: {'n': 810, 'bleu1': 56.66, 'bleu2': 43.17, 'bleu3': 35.43, 'bleu4': 30.08, 'chrf': 46.87, 'rougeL': 51.69, 'meteor': 51.0, 'exact_match': 13.83, 'empty_outputs': 0}
+[13:13:56] === bart_noise_s2_v1 finished -> bart_noise_s2_v1.json

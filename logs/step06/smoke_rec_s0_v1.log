@@ -1,0 +1,11 @@
+[07:45:30] === rec_s0_v1 (SMOKE) | seed=0 | gpu={'cuda': True, 'name': 'Tesla T4', 'total_gb': 15.64, 'free_gb': 15.53, 'capability': '7.5', 'bf16_native': False, 'bf16_reported_by_torch': True} | precision={'fp16': True, 'bf16': False}
+[07:45:30] data: train 2,306 | val 265 | test 429 | empty clips skipped 0
+[07:45:36] model SignNet 2.46M params | 10 steps/epoch | up to 2 epochs
+[07:45:44] timing: {'seconds_per_step': 0.076, 'full_steps_per_epoch': 283, 'estimated_train_hours_max': 0.36}
+[07:45:44] epoch 1/2 loss 5.715 | val top-1 1.51 top-5 5.28 | 8s + 0s
+[07:45:45] epoch 2/2 loss 5.557 | val top-1 2.26 top-5 7.55 | 1s + 0s
+[07:45:45] evaluating best checkpoint (epoch 2, val top-1 2.26)
+[07:45:45] VAL  {'n': 265, 'top1': 2.26, 'top5': 7.55, 'macro_f1': 1.11, 'nll': 5.4338}
+[07:45:45] TEST {'n': 429, 'top1': 1.4, 'top5': 5.83, 'macro_f1': 0.29, 'nll': 5.5, 'top1_ci95': [0.47, 2.56]}
+[07:45:46] ONNX: {'items': 8, 'max_abs_logit_diff': 8.940696716308594e-07, 'same_top1_share': 1.0, 'exporter': 'torchscript', 'file': 'scratch/smoke/checkpoints/step06/rec_s0_v1/sign_rec_rec_s0_v1.onnx', 'sha256': '15efee275f14ad917b7ddc0c5e9d04cff4d24de20dab0e56becd8ac4c61e4e70', 'mb': 9.88, 'seconds': 1.1}
+[07:45:50] === rec_s0_v1 finished -> smoke_rec_s0_v1.json

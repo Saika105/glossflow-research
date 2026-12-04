@@ -1,0 +1,24 @@
+{
+ "run": "rec_all_s1",
+ "version": "v1",
+ "mode": "final (all signers, no held-out accuracy)",
+ "n_params": 2457082,
+ "epochs_done": 60,
+ "kept_epoch": 60,
+ "training": {
+  "n_train": 94477,
+  "steps_per_epoch": 370,
+  "participants": 21,
+  "train_minutes_this_session": 27.5
+ },
+ "onnx": {
+  "items": 256,
+  "max_abs_logit_diff": 5.7220458984375e-06,
+  "same_top1_share": 1.0,
+  "exporter": "torchscript",
+  "file": "checkpoints/step08/rec_all_s1_v1/sign_rec_rec_all_s1_v1.onnx",
+  "sha256": "3a681ff214b3307b025da97543e65610bfc421137f5c75edb2b8ce9388958e58",
+  "mb": 9.88,
+  "clips": "training clips (parity check only)"
+ }
+}
