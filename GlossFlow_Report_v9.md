@@ -40,7 +40,7 @@ Team: Saika Mehnaz Khan, Jeem, Mayesha *(add full names and IDs)*
 | 17 | Use cases and benefit to society | Use case diagram | 0:45 |
 | B | Backup: connection to NLP topics | — | if asked |
 
-Diagrams and screenshots to add to `results/figures/`: `system_architecture_v1.png`, `use_case_diagram_v1.png`, `app_screenshot_v1.png`, `labelling_page_v1.png` (until added, their images show as broken links).
+Still to add (marked 📌 where they go): the system architecture diagram, the use case diagram, a screenshot of the app, and a screenshot of the labelling page.
 
 ---
 
@@ -73,7 +73,7 @@ English sentence that is shown and spoken. Our contribution is on the **NLP side
 **Figure:** a screenshot of the app showing recognised signs and a sentence (take it from the live app:
 sign `please wait` and screenshot the page). Save as `results/figures/app_screenshot_v1.png`.
 
-![App screenshot](results/figures/app_screenshot_v1.png)
+> 📌 **Add the screenshot of the app (signs + sentence on screen) here.** (file: `results/figures/app_screenshot_v1.png`)
 
 **Say:** "Good morning. Our project is GlossFlow. It turns American Sign Language signs, made in front of a normal
 laptop camera, into an English sentence that is shown on the screen and spoken aloud. It is not only a
@@ -120,7 +120,7 @@ generation task, so it belongs in an NLP course. Steps 1–2 are computer vision
 
 **Figure:** system architecture diagram.
 
-![System architecture](results/figures/system_architecture_v1.png)
+> 📌 **Add the system architecture diagram here.** (file: `results/figures/system_architecture_v1.png`)
 
 **Say:** "The system is a chain. First, MediaPipe finds the hands, body and lips in every video frame; it does not
 understand anything, it only tracks positions. Second, our sign recogniser decides which of 250 signs was made,
@@ -363,7 +363,7 @@ development) became our everyday training pool, knowing that about a quarter of 
 **Figure:** screenshot of the click-to-label page (open `results/step03/audit_page_saika_v3.html` in a browser and
 take a screenshot). Save as `results/figures/labelling_page_v1.png`.
 
-![Click-to-label page](results/figures/labelling_page_v1.png)
+> 📌 **Add the screenshot of the click-to-label page here.** (file: `results/figures/labelling_page_v1.png`)
 
 **Say:** "Making glosses by rules sounds easy, but every version of our rules changed the meaning of some
 sentences: 'She went without saying why' lost the word *without* and meant the opposite. We fixed each problem
@@ -501,7 +501,7 @@ language model.
 
 **Figures:** the architecture diagram (language model box highlighted) and the tuning result.
 
-![System architecture](results/figures/system_architecture_v1.png)
+> 📌 **Add the system architecture diagram here.** (file: `results/figures/system_architecture_v1.png`)
 
 ![Dev sign error rate for each k and λ](results/figures/step07_fig1_lm_tuning_v2.png)
 
@@ -1001,7 +1001,7 @@ Sign Language."
 
 **Figure:** use case diagram.
 
-![Use case diagram](results/figures/use_case_diagram_v1.png)
+> 📌 **Add the use case diagram here.** (file: `results/figures/use_case_diagram_v1.png`)
 
 **Say:** "The signer uses the app, the hearing person reads or hears the sentence, and testers can download logs.
 The benefit is independence for short everyday tasks, at no cost, which matters most where interpreters are
@@ -1061,7 +1061,7 @@ LM (step07_fig2, Table 6) → Demo (Jeem's video + live) → Conclusion → Sugg
 Suggested layout, so the paths in this report work as links on GitHub:
 ```
 glossflow-research/            (public)
-├── GlossFlow_Report_v8.md     ← this file
+├── GlossFlow_Report_v9.md     ← this file
 ├── Proposal_Presentation.md
 ├── steps/                     ← Step01_… to Step08_… logs
 ├── notebooks/                 ← Step02_… to Step08_2_….ipynb
