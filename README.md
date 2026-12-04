@@ -5,12 +5,12 @@ project at ULAB (Fall 2026, course teacher Raihan Kibria).
 
 - **Live app:** https://glossflow.vercel.app/ (app code: the `glossflow` repository)
 - **Models:** https://huggingface.co/saika105/asl-sign-to-english-assets
-- **Full report:** [`GlossFlow_Report_v9.md`](GlossFlow_Report_v9.md) (start here)
+- **Full report:** [`GlossFlow_Report_v10.md`](GlossFlow_Report_v10.md) (start here)
 
 ## What is where
 | Folder / file | What |
 |---|---|
-| `GlossFlow_Report_v9.md` | The whole project as a report, with a guide to every figure and table |
+| `GlossFlow_Report_v10.md` | The whole project as a report, with a guide to every figure and table |
 | `Proposal_Presentation.md` | The proposal |
 | `steps/` | One log per step: what was done, decisions, results, problems, version history |
 | `notebooks/` | The Kaggle/Colab notebooks of every step, **all versions** (v1, v2, …) as they were run |

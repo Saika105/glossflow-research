@@ -349,30 +349,6 @@ remaining pool, so no test sentence could leak into training; the remaining 2,77
 development) became our everyday training pool, knowing that about a quarter of them would be wrong.
 
 
-#### 🎞 Slide 7: Method 1: data and the everyday test set
-**Goal:** how we made a fair, hand-checked everyday test set.
-
-**On the slide**
-1. Removed **6,618 duplicate** pairs; split **by gloss**, so no test sentence is in training
-2. spaCy rules (lemmas, POS tags, parsing) turned Tatoeba sentences into glosses
-3. **4 versions** of the rules, each fixing meaning errors:
-   "She went **without** saying why" → HE-SHE-IT GO SAY WHY ✗ (meaning flipped)
-4. **400 pairs checked by hand**, 40 hidden repeats → consistency kappa **0.687**
-5. **24% of rule glosses were wrong** → only correct pairs kept: **270 test pairs**
-
-**Figure:** screenshot of the click-to-label page (open `results/step03/audit_page_saika_v3.html` in a browser and
-take a screenshot). Save as `results/figures/labelling_page_v1.png`.
-
-> 📌 **Add the screenshot of the click-to-label page here.** (file: `results/figures/labelling_page_v1.png`)
-
-**Say:** "Making glosses by rules sounds easy, but every version of our rules changed the meaning of some
-sentences: 'She went without saying why' lost the word *without* and meant the opposite. We fixed each problem
-before any labelling. Then Saika checked 400 pairs by hand on this page. Forty of them came back a second time
-without her knowing, to measure how consistent one person is. The finding: a quarter of the rule-made glosses
-were wrong, mostly because of word senses no rule can see. Only the correct ones became our test set."
-
-**Design tip:** numbered steps on the left, the screenshot on the right; make "24%" stand out.
-
 ### 6.3 Measuring the problem first (Step 4)
 Before fixing anything, we measured how existing methods do. We trained three systems: a small Transformer from
 scratch (the base paper's simple baseline), BART-base fine-tuned on ASLG-PC12 (the base paper's best model
@@ -410,27 +386,6 @@ cost of about 12 points on English-order input. Because real signing and recogni
 English order, we chose the shuffle-trained model for everything that followed.
 
 
-#### 🎞 Slide 8: Method 2: the translator journey
-**Goal:** the three moves that built the translator.
-
-**On the slide**
-1. **Measure first:** BART trained on formal data scores 89.0 BLEU-4 on formal text but **17.4** on everyday text
-2. **Fix the data:** add 2,774 everyday pairs (15% of training); nothing else changed
-3. **Test sign order:** shuffle the signs → models collapse → **train with shuffled order too**
-- 3 random seeds per system; models chosen on development sets, never on the test set
-
-**Figure:** everyday BLEU-4 with English order vs shuffled order (Step 5).
-
-![Everyday BLEU-4: English order vs shuffled order](results/figures/step05_fig1_everyday_v1.png)
-
-**Say:** "We always measured before changing anything. Our first training run would have taken 30 hours, because
-the graphics card only imitated a 16-bit number format; switching formats made it ten times faster. The first fix
-was data: adding everyday pairs, with everything else unchanged so that any difference comes from the data. Then
-we asked a question nobody had measured: what if the signs are not in English word order? Real signers and the
-recogniser don't always follow English order. The models collapsed, so we trained with shuffled order as well."
-
-**Design tip:** the three steps as three boxes with arrows (left to right); the figure underneath.
-
 ### 6.5 Teaching the computer to read signs (Step 6)
 To translate real signing, we needed a sign recogniser. We used the Google ASL Signs data from Kaggle: 94,477
 clips of 250 signs, recorded on phones by 21 Deaf signers, with hand, body and face points already found by
@@ -462,7 +417,7 @@ written from scratch and trained on the everyday sign sequences. For each senten
 sequence of candidate signs with the best combined score: how sure the recogniser is about each sign, plus how
 likely the language model finds the sequence. Our first version was a brute-force search over all combinations,
 which was far too slow, so we replaced it with exact Viterbi decoding. The number of candidates (k), the weight of
-the language model (λ) and the model order were all chosen on the development set (Figure 6): a 2-gram model with
+the language model (λ) and the model order were all chosen on the development set: a 2-gram model with
 k = 10 and λ = 1.0.
 
 The second fix was the direction the base paper suggests: train BART on glosses that contain real recogniser
@@ -485,33 +440,6 @@ the development data came from the same two validation signers); this did not ch
 documented it. The final system is the Step 5 BART with the recogniser's top 10 candidates and the 2-gram
 language model.
 
-![Figure 6. Dev sign error rate for each number of candidates k and LM weight λ (Step 7)](results/figures/step07_fig1_lm_tuning_v2.png)
-*Figure 6. Dev sign error rate for each number of candidates k and LM weight λ (Step 7)* — `results/figures/step07_fig1_lm_tuning_v2.png`
-
-
-#### 🎞 Slide 9: Method 3: recogniser + language model
-**Goal:** how we made the translation robust to recognition mistakes, our main NLP contribution.
-
-**On the slide**
-- Recogniser: 95 MediaPipe points per frame → **top-10 sign candidates** with probabilities
-- Realistic mistakes: real clips from **3 signers never seen in training**
-- **2-gram Kneser-Ney language model**, written from scratch, scores each sign sequence
-- **Viterbi** finds the best sequence: recogniser confidence + λ × language model
-- Discount estimated from our counts (Ney et al. 1994); k = 10, λ = 1.0 chosen on the dev set
-
-**Figures:** the architecture diagram (language model box highlighted) and the tuning result.
-
-> 📌 **Add the system architecture diagram here.** (file: `results/figures/system_architecture_v1.png`)
-
-![Dev sign error rate for each k and λ](results/figures/step07_fig1_lm_tuning_v2.png)
-
-**Say:** "The recogniser is right first time about two times in three, but its mistakes are mostly near-identical
-signs, like CAT and KITTY. The right sign is usually among its top ten guesses. So we let a language model use the
-sentence context to choose: an n-gram model of sign sequences, with Kneser-Ney smoothing, exactly as in the
-course, and Viterbi search to find the best path. This figure shows how we chose its settings on the development
-set: every setting beats the recogniser alone, and ten candidates work best."
-
-**Design tip:** architecture diagram small at the top with the LM box circled; the tuning figure large below.
 
 ### 6.7 Putting it in everyone's browser (Step 8)
 The proposal promised a demo, and we wanted anyone to be able to use it. The obvious plan, a server running BART,
@@ -541,7 +469,8 @@ one live (PLEASE WET → PLEASE WAIT). The app was then published at https://glo
 cutting, without any key, is built in but not yet the default: its timing values will be measured from the
 testers' recordings.
 
-### 6.8 Method at a glance (the same steps as points)
+### 6.8 Method at a glance: short points, figures and slides
+The same steps as the story above, as short points. The figures and the method slides (Slides 7–9) are here.
 
 The project was done in 8 steps; each step has its own log file (`steps/StepXX_*.md`) with every decision,
 problem and version.
@@ -557,12 +486,64 @@ problem and version.
 | 7 | Robustness to recogniser mistakes: n-gram LM vs noise training | LM chosen (+9 BLEU-4) |
 | 8 | Browser app: export, 8-bit BART, web app, deployment | https://glossflow.vercel.app/ |
 
+#### Data and the everyday test set (Steps 2–3)
+- ASLG-PC12: 87,710 pairs → 6,618 exact duplicates removed → 81,092; split **by gloss** (76,085 / 2,006 / 3,001)
+- Tatoeba: 2,041,097 sentences → kept those whose words all have a sign
+- spaCy rules (lemma, POS tag, dependency) turn sentences into glosses; 4 rule versions, each fixing meaning errors
+- 3,474 candidate pairs → **400 checked by hand** (Saika), 40 hidden repeats → kappa **0.687**
+- **24%** of rule glosses wrong → **270 correct pairs** = everyday test set; 2,774 + 300 pairs left for training/dev
+
+#### 🎞 Slide 7: Method 1: data and the everyday test set
+**Goal:** how we made a fair, hand-checked everyday test set.
+
+**On the slide**
+1. Removed **6,618 duplicate** pairs; split **by gloss**, so no test sentence is in training
+2. spaCy rules (lemmas, POS tags, parsing) turned Tatoeba sentences into glosses
+3. **4 versions** of the rules, each fixing meaning errors:
+   "She went **without** saying why" → HE-SHE-IT GO SAY WHY ✗ (meaning flipped)
+4. **400 pairs checked by hand**, 40 hidden repeats → consistency kappa **0.687**
+5. **24% of rule glosses were wrong** → only correct pairs kept: **270 test pairs**
+
+**Figure:** screenshot of the click-to-label page (open `results/step03/audit_page_saika_v3.html` in a browser and
+take a screenshot). Save as `results/figures/labelling_page_v1.png`.
+
+> 📌 **Add the screenshot of the click-to-label page here.** (file: `results/figures/labelling_page_v1.png`)
+
+**Say:** "Making glosses by rules sounds easy, but every version of our rules changed the meaning of some
+sentences: 'She went without saying why' lost the word *without* and meant the opposite. We fixed each problem
+before any labelling. Then Saika checked 400 pairs by hand on this page. Forty of them came back a second time
+without her knowing, to measure how consistent one person is. The finding: a quarter of the rule-made glosses
+were wrong, mostly because of word senses no rule can see. Only the correct ones became our test set."
+
+**Design tip:** numbered steps on the left, the screenshot on the right; make "24%" stand out.
+
 #### Translator (Steps 4–5)
 - **BART-base** (`facebook/bart-base`) fine-tuned for up to 6 epochs; the checkpoint with the best ASLG dev
   BLEU is kept. Same settings for every system, so only the training data differs.
 - **Everyday data:** the 2,774 pool pairs, copied 5 times (about 15% of the training data), added to ASLG-PC12.
 - **Shuffle variant:** same sentences, but 4 of the 5 copies have the signs in random order.
 - Every trained system was run with **3 random seeds**; results are mean ± standard deviation.
+
+#### 🎞 Slide 8: Method 2: the translator journey
+**Goal:** the three moves that built the translator.
+
+**On the slide**
+1. **Measure first:** BART trained on formal data scores 89.0 BLEU-4 on formal text but **17.4** on everyday text
+2. **Fix the data:** add 2,774 everyday pairs (15% of training); nothing else changed
+3. **Test sign order:** shuffle the signs → models collapse → **train with shuffled order too**
+- 3 random seeds per system; models chosen on development sets, never on the test set
+
+**Figure:** everyday BLEU-4 with English order vs shuffled order (Step 5).
+
+![Everyday BLEU-4: English order vs shuffled order](results/figures/step05_fig1_everyday_v1.png)
+
+**Say:** "We always measured before changing anything. Our first training run would have taken 30 hours, because
+the graphics card only imitated a 16-bit number format; switching formats made it ten times faster. The first fix
+was data: adding everyday pairs, with everything else unchanged so that any difference comes from the data. Then
+we asked a question nobody had measured: what if the signs are not in English word order? Real signers and the
+recogniser don't always follow English order. The models collapsed, so we trained with shuffled order as well."
+
+**Design tip:** the three steps as three boxes with arrows (left to right); the figure underneath.
 
 #### Sign recogniser (Step 6)
 - Input: 95 of MediaPipe's 543 points per frame (left hand 21, right hand 21, 13 upper-body, 40 lip points),
@@ -584,6 +565,33 @@ problem and version.
 **How the recogniser mistakes were made realistic:** for every sign of a test sentence, a **real clip** of that
 sign from one of the 3 unseen test signers was picked, and the recogniser's real output was used. Each test
 sentence was done with 3 random draws (270 × 3 = 810 sentences).
+
+![Figure 6. Dev sign error rate for each number of candidates k and LM weight λ (Step 7)](results/figures/step07_fig1_lm_tuning_v2.png)
+*Figure 6. Dev sign error rate for each number of candidates k and LM weight λ (Step 7)* — `results/figures/step07_fig1_lm_tuning_v2.png`
+
+#### 🎞 Slide 9: Method 3: recogniser + language model
+**Goal:** how we made the translation robust to recognition mistakes, our main NLP contribution.
+
+**On the slide**
+- Recogniser: 95 MediaPipe points per frame → **top-10 sign candidates** with probabilities
+- Realistic mistakes: real clips from **3 signers never seen in training**
+- **2-gram Kneser-Ney language model**, written from scratch, scores each sign sequence
+- **Viterbi** finds the best sequence: recogniser confidence + λ × language model
+- Discount estimated from our counts (Ney et al. 1994); k = 10, λ = 1.0 chosen on the dev set
+
+**Figures:** the architecture diagram (language model box highlighted) and the tuning result.
+
+> 📌 **Add the system architecture diagram here.** (file: `results/figures/system_architecture_v1.png`)
+
+![Dev sign error rate for each k and λ](results/figures/step07_fig1_lm_tuning_v2.png)
+
+**Say:** "The recogniser is right first time about two times in three, but its mistakes are mostly near-identical
+signs, like CAT and KITTY. The right sign is usually among its top ten guesses. So we let a language model use the
+sentence context to choose: an n-gram model of sign sequences, with Kneser-Ney smoothing, exactly as in the
+course, and Viterbi search to find the best path. This figure shows how we chose its settings on the development
+set: every setting beats the recogniser alone, and ten candidates work best."
+
+**Design tip:** architecture diagram small at the top with the LM box circled; the tuning figure large below.
 
 #### Web app (Step 8)
 Everything runs **inside the user's browser**: no server, no account, no data uploaded.
@@ -1061,7 +1069,7 @@ LM (step07_fig2, Table 6) → Demo (Jeem's video + live) → Conclusion → Sugg
 Suggested layout, so the paths in this report work as links on GitHub:
 ```
 glossflow-research/            (public)
-├── GlossFlow_Report_v9.md     ← this file
+├── GlossFlow_Report_v10.md     ← this file
 ├── Proposal_Presentation.md
 ├── steps/                     ← Step01_… to Step08_… logs
 ├── notebooks/                 ← Step02_… to Step08_2_….ipynb
