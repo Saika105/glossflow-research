@@ -14,9 +14,9 @@ Team: Saika Mehnaz Khan, Jeem, Mayesha *(add full names and IDs)*
 > Every number comes from our own measured result files; the file it comes from is named next to it.
 > **This file is also the slide guide.** Wherever a slide belongs, a block **🎞 Slide N** shows exactly what goes on
 > it: the goal, the text, the figure (shown as it will look), what the presenter says, and a design tip.
-> 17 slides + 1 backup, about 14–16 minutes. Appendix B has answers for likely questions.
+> 18 slides + 1 backup, about 15–17 minutes. Appendix A has answers for likely questions.
 > Section 13 lists every figure and table in one place, with its file path and where to use it.
-> The figures from the notebooks are shown inside the report (Figures 1–6, Appendix A); they load from `results/figures/`.
+> The figures from the notebooks are shown inside the report (Figures 1–9); they load from `results/figures/`.
 
 ### Slide overview
 | # | Slide | Main figure | Time |
@@ -34,10 +34,11 @@ Team: Saika Mehnaz Khan, Jeem, Mayesha *(add full names and IDs)*
 | 11 | Results 1: domain gap closed | Step 4 + Step 5 figures | 1:00 |
 | 12 | Results 2: recogniser + LM | Translation (Step 7) | 1:00 |
 | 13 | Results 3: what the LM does | Examples table | 0:45 |
-| 14 | Live demo | Jeem's video | 2:00 |
-| 15 | Conclusion | — | 0:45 |
-| 16 | Limitations and suggestions | — | 0:45 |
-| 17 | Use cases and benefit to society | Use case diagram | 0:45 |
+| 14 | Results 4: training and validation curves | Step 4, 5, 6 training curves | 1:00 |
+| 15 | Live demo | Jeem's video | 2:00 |
+| 16 | Conclusion | — | 0:45 |
+| 17 | Limitations and suggestions | — | 0:45 |
+| 18 | Use cases and benefit to society | Use case diagram | 0:45 |
 | B | Backup: connection to NLP topics | — | if asked |
 
 Still to add (marked 📌 where they go): the system architecture diagram, the use case diagram, a screenshot of the app, and a screenshot of the labelling page.
@@ -671,8 +672,7 @@ when the paired bootstrap test says it is significant, so that one lucky run can
 - Short glosses are hardest: all systems score ≤ 4 BLEU-4 on 2-sign items (`step04_fig2_by_length_v2.png`).
 
 > **Figure:** `step04_fig1_domain_gap_v2.png` (the drop from ASLG to everyday per system).
-> Optional: `step04_fig2_by_length_v2.png`. Training curves `step04_fig3_training_curves_v2.png` go in the
-> appendix (no overfitting).
+> Optional: `step04_fig2_by_length_v2.png`. Training curves: section 8.5.
 
 ![Figure 1. BLEU-4 on formal ASLG-PC12 vs everyday sentences, per system (Step 4)](results/figures/step04_fig1_domain_gap_v2.png)
 *Figure 1. BLEU-4 on formal ASLG-PC12 vs everyday sentences, per system (Step 4)* — `results/figures/step04_fig1_domain_gap_v2.png`
@@ -702,7 +702,7 @@ when the paired bootstrap test says it is significant, so that one lucky run can
   the test sentences come from the same source (Tatoeba) and the same gloss rules.
 
 > **Figure (key result):** `step05_fig1_everyday_v1.png` (everyday BLEU-4, normal vs shuffled sign order, per
-> system). Appendix: `step05_fig2_dev_curves_v1.png`. Paired tests: `step05_table2_paired_v1.md`.
+> system). Training curves: section 8.5. Paired tests: `step05_table2_paired_v1.md`.
 
 ![Figure 3. Everyday BLEU-4 with signs in English order vs shuffled order, per system (Step 5)](results/figures/step05_fig1_everyday_v1.png)
 *Figure 3. Everyday BLEU-4 with signs in English order vs shuffled order, per system (Step 5)* — `results/figures/step05_fig1_everyday_v1.png`
@@ -750,7 +750,7 @@ note: 68.8 is an upper bound, because training and test sentences come from the 
 - The ONNX file used by the app gives the same answers as PyTorch (256/256 clips).
 
 > **Figure:** `step06_fig2_per_sign_v1.png` (accuracy per sign; shows strong and weak signs).
-> Appendix: `step06_fig1_training_v1.png` (training curves; overfitting to training signers after about epoch 15).
+> Training curves: section 8.5.
 
 ![Figure 4. Recogniser accuracy per sign on the 3 unseen test signers (Step 6)](results/figures/step06_fig2_per_sign_v1.png)
 *Figure 4. Recogniser accuracy per sign on the 3 unseen test signers (Step 6)* — `results/figures/step06_fig2_per_sign_v1.png`
@@ -791,7 +791,7 @@ note: 68.8 is an upper bound, because training and test sentences come from the 
 | OWL CUTE *(LM mistake)* | OWL CUTE → *the owl is cute.* | BOY CUTE → *this boy is cute.* |
 
 > **Figures (key results):** `step07_fig2_translation_v2.png` (BLEU/chrF for correct signs vs recogniser vs
-> recogniser + LM) and **Table 6**, the examples, which audiences understand best. Method/appendix:
+> recogniser + LM) and **Table 6**, the examples, which audiences understand best. Method (section 6.8):
 > `step07_fig1_lm_tuning_v2.png`.
 
 ![Figure 5. BLEU-4 / chrF with correct signs, recogniser top-1, and top-10 + n-gram LM (Step 7)](results/figures/step07_fig2_translation_v2.png)
@@ -849,7 +849,67 @@ it sometimes replaces a correct but rare sign, like OWL, with a common one, like
 
 **Design tip:** green tick column for fixes, red cross for the failure; large font, few words.
 
-### 8.5 The model in the browser (Step 8.2)
+### 8.5 Training and validation curves: did the models overfit? (Steps 4–6)
+Every model was watched during training on data it was not trained on (the development or validation set), and
+the checkpoint used later was always the one that was best on that data, never on the test set. The curves below
+show what happened.
+
+**Translator, Step 4 (Figure 7).** On the development set, BLEU rises and then levels off; it never falls. BART is
+at about 87 after the first epoch and about 89 from epoch 2 to 6, with gains below 0.5 after epoch 2. The model
+trained from scratch climbs from about 57 to about 80 and levels off from epoch 10; early stopping ended it after
+about 14–16 of its 20 epochs. The training loss levels off at about 1.5, which is expected because label smoothing
+keeps the loss from reaching zero. **No overfitting.**
+
+![Figure 7. Step 4: (a) development BLEU per epoch, (b) training loss; one line per seed](results/figures/step04_fig3_training_curves_v2.png)
+*Figure 7. Step 4: (a) development BLEU per epoch, (b) training loss; one line per seed* — `results/figures/step04_fig3_training_curves_v2.png`
+
+**Translator with everyday data, Step 5 (Figure 8).** The formal (ASLG) development score rises to about 88.5–89.1
+for both new models, the same as in Step 4, so adding everyday data did not make the model forget the formal
+domain. The everyday development score is already close to its final level after the first epoch (about 65–67 for
+the rules model, 53–56 for the shuffle model) and then stays flat: the everyday style is learned very fast, and
+more epochs do not help it. **No overfitting.**
+
+![Figure 8. Step 5: (a) ASLG development BLEU, (b) everyday development BLEU per epoch](results/figures/step05_fig2_dev_curves_v1.png)
+*Figure 8. Step 5: (a) ASLG development BLEU, (b) everyday development BLEU per epoch* — `results/figures/step05_fig2_dev_curves_v1.png`
+
+**Sign recogniser, Step 6 (Figure 9).** Here we did see overfitting, to the 16 training signers. The training loss
+keeps falling, but the validation loss (on the 2 validation signers) is lowest around epoch 13 (1.72) and then
+rises to about 1.9, while validation accuracy still creeps up from about 61% to 65%. The model becomes
+over-confident: it keeps the same answers but becomes too sure of them. Accuracy on new signers stops improving
+around epoch 25, so more epochs alone would not help much; more signers in the training data would. Because the
+best checkpoint was chosen on validation accuracy, the model we tested was not the over-trained one.
+
+![Figure 9. Step 6: recogniser training loss, validation loss and validation accuracy per epoch](results/figures/step06_fig1_training_v1.png)
+*Figure 9. Step 6: recogniser training loss, validation loss and validation accuracy per epoch* — `results/figures/step06_fig1_training_v1.png`
+
+
+#### 🎞 Slide 14: Results 4: training and validation curves
+**Goal:** show that the translators did not overfit, and be honest that the recogniser did (to its training signers).
+
+**On the slide**
+- **Translator (Steps 4–5):** development BLEU rises and levels off, never falls → **no overfitting**
+- Everyday style learned within **1 epoch**; formal domain not forgotten
+- **Recogniser (Step 6):** validation loss lowest at **epoch 13**, then rises → overfits to the 16 training signers
+- Checkpoints always chosen on validation data, **never on the test set**
+
+**Figures:** three curves side by side.
+
+![Figure 7. Step 4 training curves](results/figures/step04_fig3_training_curves_v2.png)
+
+![Figure 8. Step 5 development curves](results/figures/step05_fig2_dev_curves_v1.png)
+
+![Figure 9. Step 6 recogniser training curves](results/figures/step06_fig1_training_v1.png)
+
+**Say:** "Here are the training curves. For both translators, the development score rises and then stays flat; it
+never drops, so they did not overfit, and the everyday style was learned in the first epoch. The recogniser is
+different: its validation loss is lowest around epoch 13 and then rises, while training loss keeps falling. It
+overfits to the 16 people it was trained on. We always kept the checkpoint that was best on validation data, and
+the real fix would be more signers, not more epochs."
+
+**Design tip:** the three figures in one row (Step 4 | Step 5 | Step 6), each with a one-line verdict under it:
+"no overfitting", "no overfitting", "overfits after epoch 13".
+
+### 8.6 The model in the browser (Step 8.2)
 `results/tables/step08_table1_bart_web_v1.md`, 1,890 test sentences:
 - The browser library decodes greedily (one best word at a time) instead of 4-beam search: −0.42 BLEU-4 on LM
   input, not significant (p = 0.87).
@@ -859,7 +919,7 @@ it sometimes replaces a correct but rare sign, like OWL, with a common one, like
 
 > **Figure:** none needed; one sentence on the slide: "8-bit browser model = same quality, 4× smaller".
 
-### 8.6 The live app (Step 8)
+### 8.7 The live app (Step 8)
 **Practice run, app v2, Saika, 2026-12-04** — `glossflow_testlog_v2_2026-12-04T14-18-46.json`
 
 | Camera size | Recogniser right | After LM right | Sentence meaning right |
@@ -877,7 +937,7 @@ it sometimes replaces a correct but rare sign, like OWL, with a common one, like
 results computed in Step 8.5.
 
 
-#### 🎞 Slide 14: Live demo
+#### 🎞 Slide 15: Live demo
 **Goal:** prove it works.
 
 **On the slide**
@@ -909,7 +969,7 @@ site once on the presentation laptop so the models are cached, check the light, 
 - Everything runs in the browser on a normal laptop, with no data leaving the device.
 
 
-#### 🎞 Slide 15: Conclusion
+#### 🎞 Slide 16: Conclusion
 **Goal:** the take-home message.
 
 **On the slide**
@@ -954,7 +1014,7 @@ mistakes, better than retraining the large model."
 7. **Phones:** test the web app on Android and iPhone browsers.
 
 
-#### 🎞 Slide 16: Limitations and suggestions
+#### 🎞 Slide 17: Limitations and suggestions
 **Goal:** honesty and future work.
 
 **On the slide**
@@ -997,7 +1057,7 @@ Sign Language."
   signs, so users can see when it is wrong.
 
 
-#### 🎞 Slide 17: Use cases and benefit to society
+#### 🎞 Slide 18: Use cases and benefit to society
 **Goal:** who benefits, and how.
 
 **On the slide**
@@ -1027,17 +1087,17 @@ rarest. Thank you."
 | **A** | System diagram: offline training (Kaggle) → model files on Hugging Face → browser app (camera → MediaPipe → recogniser → LM → BART → text + speech). Text for it: ask Claude for "the system diagram text" (already given in chat) | Introduction, Method |
 | **B** | Staircase flowchart of the app (INPUT → TRACKING → RECOGNISER → LANGUAGE MODEL → BART → OUTPUT) | Method / app slide |
 | **C** | Use case diagram (Signer, Hearing person, Tester, Model host) | Use cases / app slide |
-| **D** | App screenshots: start page, signs + sentence, Self-check 5/5 | Results 8.6 / demo |
+| **D** | App screenshots: start page, signs + sentence, Self-check 5/5 | Results 8.7 / demo |
 
 ### Figures from the notebooks (all in `results/figures/`)
 | File | What it shows | Use in | Priority | Preview |
 |---|---|---|---|---|
 | `step04_fig1_domain_gap_v2.png` | BLEU-4 drop from ASLG to everyday, per system | Status / Results 8.1 | **Must** | <img src="results/figures/step04_fig1_domain_gap_v2.png" width="220"> |
 | `step04_fig2_by_length_v2.png` | Everyday BLEU-4 by number of signs | Results 8.1 | Optional | <img src="results/figures/step04_fig2_by_length_v2.png" width="220"> |
-| `step04_fig3_training_curves_v2.png` | Dev BLEU per epoch, training loss | Appendix | Report only | <img src="results/figures/step04_fig3_training_curves_v2.png" width="220"> |
+| `step04_fig3_training_curves_v2.png` | Dev BLEU per epoch, training loss | Results 8.5 / Slide 14 | **Must** | <img src="results/figures/step04_fig3_training_curves_v2.png" width="220"> |
 | `step05_fig1_everyday_v1.png` | Everyday BLEU-4, normal vs shuffled order, per system | Results 8.2 | **Must** | <img src="results/figures/step05_fig1_everyday_v1.png" width="220"> |
-| `step05_fig2_dev_curves_v1.png` | ASLG and everyday dev BLEU per epoch | Appendix | Report only | <img src="results/figures/step05_fig2_dev_curves_v1.png" width="220"> |
-| `step06_fig1_training_v1.png` | Recogniser training curves | Appendix | Report only | <img src="results/figures/step06_fig1_training_v1.png" width="220"> |
+| `step05_fig2_dev_curves_v1.png` | ASLG and everyday dev BLEU per epoch | Results 8.5 / Slide 14 | **Must** | <img src="results/figures/step05_fig2_dev_curves_v1.png" width="220"> |
+| `step06_fig1_training_v1.png` | Recogniser training and validation curves | Results 8.5 / Slide 14 | **Must** | <img src="results/figures/step06_fig1_training_v1.png" width="220"> |
 | `step06_fig2_per_sign_v1.png` | Accuracy per sign | Results 8.3 | Recommended | <img src="results/figures/step06_fig2_per_sign_v1.png" width="220"> |
 | `step07_fig1_lm_tuning_v2.png` | Dev sign error rate for each k and λ | Method 6.6 | Recommended | <img src="results/figures/step07_fig1_lm_tuning_v2.png" width="220"> |
 | `step07_fig2_translation_v2.png` | BLEU/chrF: correct signs vs recogniser vs recogniser + LM | Results 8.4 | **Must** | <img src="results/figures/step07_fig2_translation_v2.png" width="220"> |
@@ -1051,7 +1111,7 @@ rarest. Thank you."
 | `step07_table1_signs_v2.md`, `step07_table1b_perplexity_v2.md` | Results 8.4 (Table 4, perplexity) |
 | `step07_table2_translation_test_v2.md`, `step07_table3_paired_v2.md` | Results 8.4 (Table 5, significance) |
 | `step07_table4_examples_v2.md` | Results 8.4 (Table 6, examples) — **best for slides** |
-| `step08_table1_bart_web_v1.md` | Results 8.5 |
+| `step08_table1_bart_web_v1.md` | Results 8.6 |
 
 ### Video
 | File | Where |
@@ -1069,7 +1129,7 @@ LM (step07_fig2, Table 6) → Demo (Jeem's video + live) → Conclusion → Sugg
 Suggested layout, so the paths in this report work as links on GitHub:
 ```
 glossflow-research/            (public)
-├── GlossFlow_Report_v10.md     ← this file
+├── GlossFlow_Report_v11.md     ← this file
 ├── Proposal_Presentation.md
 ├── steps/                     ← Step01_… to Step08_… logs
 ├── notebooks/                 ← Step02_… to Step08_2_….ipynb
@@ -1128,20 +1188,7 @@ actually built or measured, not only mentioned.
 
 ---
 
-## Appendix A: Training curves (overfitting checks)
-
-![Figure A1. Step 4: (a) dev BLEU per epoch, (b) training loss; one line per seed](results/figures/step04_fig3_training_curves_v2.png)
-*Figure A1. Step 4: (a) dev BLEU per epoch, (b) training loss; one line per seed* — `results/figures/step04_fig3_training_curves_v2.png`
-
-![Figure A2. Step 5: (a) ASLG dev BLEU, (b) everyday dev BLEU per epoch](results/figures/step05_fig2_dev_curves_v1.png)
-*Figure A2. Step 5: (a) ASLG dev BLEU, (b) everyday dev BLEU per epoch* — `results/figures/step05_fig2_dev_curves_v1.png`
-
-![Figure A3. Step 6: recogniser training loss and validation accuracy per epoch](results/figures/step06_fig1_training_v1.png)
-*Figure A3. Step 6: recogniser training loss and validation accuracy per epoch* — `results/figures/step06_fig1_training_v1.png`
-
----
-
-## Appendix B: Q&A preparation for the presentation
+## Appendix A: Q&A preparation for the presentation
 | Likely question | Answer |
 |---|---|
 | Why not BERT? | BERT can't generate sentences; translation needs an encoder-decoder. BART's encoder is BERT-like. |
