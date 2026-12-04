@@ -1,0 +1,19 @@
+# never upload secrets, model weights, raw data or people's test logs
+.env
+*.env
+HF_TOKEN*
+*.onnx
+*.pt
+*.safetensors
+*.bin
+*.npy
+*.csv.gz
+*.parquet
+aslg_*.csv
+train_landmark_files/
+glossflow_testlog_*.json
+*.zip
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

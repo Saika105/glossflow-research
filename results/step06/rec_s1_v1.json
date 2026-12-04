@@ -1,0 +1,2261 @@
+{
+ "run": "rec_s1",
+ "version": "v1",
+ "train_script": "v1",
+ "model_version": "v1",
+ "features_version": "v1",
+ "n_params": 2457082,
+ "metrics": {
+  "val": {
+   "n": 9108,
+   "top1": 65.17,
+   "top5": 82.82,
+   "macro_f1": 64.62,
+   "nll": 1.864
+  },
+  "test": {
+   "n": 13088,
+   "top1": 65.69,
+   "top5": 82.89,
+   "macro_f1": 65.02,
+   "nll": 1.8037,
+   "top1_ci95": [
+    64.86,
+    66.47
+   ]
+  }
+ },
+ "test_per_participant_top1": {
+  "30680": 54.52,
+  "37779": 76.89,
+  "49445": 62.4
+ },
+ "test_per_sign": {
+  "TV": {
+   "n": 56,
+   "acc": 82.1,
+   "most_confused_with": "look",
+   "confused_share": 5.4
+  },
+  "after": {
+   "n": 52,
+   "acc": 51.9,
+   "most_confused_with": "there",
+   "confused_share": 7.7
+  },
+  "airplane": {
+   "n": 58,
+   "acc": 98.3,
+   "most_confused_with": "read",
+   "confused_share": 1.7
+  },
+  "all": {
+   "n": 57,
+   "acc": 73.7,
+   "most_confused_with": "closet",
+   "confused_share": 5.3
+  },
+  "alligator": {
+   "n": 55,
+   "acc": 67.3,
+   "most_confused_with": "rain",
+   "confused_share": 9.1
+  },
+  "animal": {
+   "n": 48,
+   "acc": 52.1,
+   "most_confused_with": "bath",
+   "confused_share": 20.8
+  },
+  "another": {
+   "n": 42,
+   "acc": 54.8,
+   "most_confused_with": "better",
+   "confused_share": 7.1
+  },
+  "any": {
+   "n": 54,
+   "acc": 66.7,
+   "most_confused_with": "every",
+   "confused_share": 9.3
+  },
+  "apple": {
+   "n": 55,
+   "acc": 65.5,
+   "most_confused_with": "dry",
+   "confused_share": 5.5
+  },
+  "arm": {
+   "n": 39,
+   "acc": 48.7,
+   "most_confused_with": "table",
+   "confused_share": 25.6
+  },
+  "aunt": {
+   "n": 55,
+   "acc": 78.2,
+   "most_confused_with": "cow",
+   "confused_share": 3.6
+  },
+  "awake": {
+   "n": 58,
+   "acc": 44.8,
+   "most_confused_with": "wake",
+   "confused_share": 48.3
+  },
+  "backyard": {
+   "n": 40,
+   "acc": 32.5,
+   "most_confused_with": "yellow",
+   "confused_share": 22.5
+  },
+  "bad": {
+   "n": 42,
+   "acc": 64.3,
+   "most_confused_with": "thankyou",
+   "confused_share": 7.1
+  },
+  "balloon": {
+   "n": 49,
+   "acc": 71.4,
+   "most_confused_with": "old",
+   "confused_share": 8.2
+  },
+  "bath": {
+   "n": 47,
+   "acc": 66.0,
+   "most_confused_with": "please",
+   "confused_share": 4.3
+  },
+  "because": {
+   "n": 46,
+   "acc": 56.5,
+   "most_confused_with": "better",
+   "confused_share": 8.7
+  },
+  "bed": {
+   "n": 53,
+   "acc": 66.0,
+   "most_confused_with": "bedroom",
+   "confused_share": 9.4
+  },
+  "bedroom": {
+   "n": 56,
+   "acc": 30.4,
+   "most_confused_with": "hello",
+   "confused_share": 23.2
+  },
+  "bee": {
+   "n": 57,
+   "acc": 78.9,
+   "most_confused_with": "cat",
+   "confused_share": 8.8
+  },
+  "before": {
+   "n": 51,
+   "acc": 66.7,
+   "most_confused_with": "morning",
+   "confused_share": 5.9
+  },
+  "beside": {
+   "n": 43,
+   "acc": 51.2,
+   "most_confused_with": "bed",
+   "confused_share": 9.3
+  },
+  "better": {
+   "n": 55,
+   "acc": 70.9,
+   "most_confused_with": "every",
+   "confused_share": 9.1
+  },
+  "bird": {
+   "n": 56,
+   "acc": 82.1,
+   "most_confused_with": "duck",
+   "confused_share": 3.6
+  },
+  "black": {
+   "n": 56,
+   "acc": 87.5,
+   "most_confused_with": "awake",
+   "confused_share": 1.8
+  },
+  "blow": {
+   "n": 54,
+   "acc": 74.1,
+   "most_confused_with": "goose",
+   "confused_share": 5.6
+  },
+  "blue": {
+   "n": 47,
+   "acc": 72.3,
+   "most_confused_with": "open",
+   "confused_share": 6.4
+  },
+  "boat": {
+   "n": 50,
+   "acc": 68.0,
+   "most_confused_with": "there",
+   "confused_share": 12.0
+  },
+  "book": {
+   "n": 56,
+   "acc": 39.3,
+   "most_confused_with": "blue",
+   "confused_share": 7.1
+  },
+  "boy": {
+   "n": 61,
+   "acc": 95.1,
+   "most_confused_with": "after",
+   "confused_share": 1.6
+  },
+  "brother": {
+   "n": 58,
+   "acc": 75.9,
+   "most_confused_with": "black",
+   "confused_share": 3.4
+  },
+  "brown": {
+   "n": 58,
+   "acc": 84.5,
+   "most_confused_with": "bee",
+   "confused_share": 6.9
+  },
+  "bug": {
+   "n": 56,
+   "acc": 85.7,
+   "most_confused_with": "hear",
+   "confused_share": 3.6
+  },
+  "bye": {
+   "n": 59,
+   "acc": 61.0,
+   "most_confused_with": "child",
+   "confused_share": 16.9
+  },
+  "callonphone": {
+   "n": 53,
+   "acc": 84.9,
+   "most_confused_with": "yellow",
+   "confused_share": 7.5
+  },
+  "can": {
+   "n": 50,
+   "acc": 38.0,
+   "most_confused_with": "haveto",
+   "confused_share": 16.0
+  },
+  "car": {
+   "n": 57,
+   "acc": 59.6,
+   "most_confused_with": "refrigerator",
+   "confused_share": 14.0
+  },
+  "carrot": {
+   "n": 51,
+   "acc": 54.9,
+   "most_confused_with": "puzzle",
+   "confused_share": 7.8
+  },
+  "cat": {
+   "n": 56,
+   "acc": 33.9,
+   "most_confused_with": "kitty",
+   "confused_share": 57.1
+  },
+  "cereal": {
+   "n": 39,
+   "acc": 74.4,
+   "most_confused_with": "frog",
+   "confused_share": 12.8
+  },
+  "chair": {
+   "n": 54,
+   "acc": 68.5,
+   "most_confused_with": "jump",
+   "confused_share": 5.6
+  },
+  "cheek": {
+   "n": 39,
+   "acc": 51.3,
+   "most_confused_with": "smile",
+   "confused_share": 12.8
+  },
+  "child": {
+   "n": 48,
+   "acc": 66.7,
+   "most_confused_with": "on",
+   "confused_share": 16.7
+  },
+  "chin": {
+   "n": 39,
+   "acc": 23.1,
+   "most_confused_with": "say",
+   "confused_share": 38.5
+  },
+  "chocolate": {
+   "n": 56,
+   "acc": 87.5,
+   "most_confused_with": "cloud",
+   "confused_share": 3.6
+  },
+  "clean": {
+   "n": 57,
+   "acc": 71.9,
+   "most_confused_with": "pool",
+   "confused_share": 7.0
+  },
+  "close": {
+   "n": 58,
+   "acc": 53.4,
+   "most_confused_with": "bee",
+   "confused_share": 8.6
+  },
+  "closet": {
+   "n": 40,
+   "acc": 87.5,
+   "most_confused_with": "haveto",
+   "confused_share": 5.0
+  },
+  "cloud": {
+   "n": 54,
+   "acc": 53.7,
+   "most_confused_with": "rain",
+   "confused_share": 7.4
+  },
+  "clown": {
+   "n": 50,
+   "acc": 94.0,
+   "most_confused_with": "flower",
+   "confused_share": 2.0
+  },
+  "cow": {
+   "n": 57,
+   "acc": 93.0,
+   "most_confused_with": "cloud",
+   "confused_share": 1.8
+  },
+  "cowboy": {
+   "n": 45,
+   "acc": 80.0,
+   "most_confused_with": "boy",
+   "confused_share": 4.4
+  },
+  "cry": {
+   "n": 55,
+   "acc": 74.5,
+   "most_confused_with": "cheek",
+   "confused_share": 5.5
+  },
+  "cut": {
+   "n": 48,
+   "acc": 66.7,
+   "most_confused_with": "helicopter",
+   "confused_share": 4.2
+  },
+  "cute": {
+   "n": 56,
+   "acc": 60.7,
+   "most_confused_with": "red",
+   "confused_share": 5.4
+  },
+  "dad": {
+   "n": 59,
+   "acc": 86.4,
+   "most_confused_with": "grandpa",
+   "confused_share": 5.1
+  },
+  "dance": {
+   "n": 48,
+   "acc": 64.6,
+   "most_confused_with": "fall",
+   "confused_share": 4.2
+  },
+  "dirty": {
+   "n": 56,
+   "acc": 83.9,
+   "most_confused_with": "child",
+   "confused_share": 3.6
+  },
+  "dog": {
+   "n": 57,
+   "acc": 47.4,
+   "most_confused_with": "puppy",
+   "confused_share": 8.8
+  },
+  "doll": {
+   "n": 58,
+   "acc": 70.7,
+   "most_confused_with": "bug",
+   "confused_share": 8.6
+  },
+  "donkey": {
+   "n": 57,
+   "acc": 96.5,
+   "most_confused_with": "boy",
+   "confused_share": 1.8
+  },
+  "down": {
+   "n": 47,
+   "acc": 76.6,
+   "most_confused_with": "haveto",
+   "confused_share": 6.4
+  },
+  "drawer": {
+   "n": 51,
+   "acc": 45.1,
+   "most_confused_with": "boat",
+   "confused_share": 11.8
+  },
+  "drink": {
+   "n": 57,
+   "acc": 87.7,
+   "most_confused_with": "alligator",
+   "confused_share": 1.8
+  },
+  "drop": {
+   "n": 54,
+   "acc": 68.5,
+   "most_confused_with": "owl",
+   "confused_share": 5.6
+  },
+  "dry": {
+   "n": 55,
+   "acc": 60.0,
+   "most_confused_with": "dryer",
+   "confused_share": 9.1
+  },
+  "dryer": {
+   "n": 41,
+   "acc": 51.2,
+   "most_confused_with": "mouth",
+   "confused_share": 14.6
+  },
+  "duck": {
+   "n": 53,
+   "acc": 64.2,
+   "most_confused_with": "goose",
+   "confused_share": 22.6
+  },
+  "ear": {
+   "n": 58,
+   "acc": 50.0,
+   "most_confused_with": "hair",
+   "confused_share": 13.8
+  },
+  "elephant": {
+   "n": 57,
+   "acc": 70.2,
+   "most_confused_with": "blow",
+   "confused_share": 8.8
+  },
+  "empty": {
+   "n": 45,
+   "acc": 82.2,
+   "most_confused_with": "elephant",
+   "confused_share": 4.4
+  },
+  "every": {
+   "n": 45,
+   "acc": 57.8,
+   "most_confused_with": "girl",
+   "confused_share": 15.6
+  },
+  "eye": {
+   "n": 58,
+   "acc": 75.9,
+   "most_confused_with": "cheek",
+   "confused_share": 3.4
+  },
+  "face": {
+   "n": 54,
+   "acc": 79.6,
+   "most_confused_with": "smile",
+   "confused_share": 3.7
+  },
+  "fall": {
+   "n": 59,
+   "acc": 42.4,
+   "most_confused_with": "read",
+   "confused_share": 8.5
+  },
+  "farm": {
+   "n": 57,
+   "acc": 43.9,
+   "most_confused_with": "balloon",
+   "confused_share": 7.0
+  },
+  "fast": {
+   "n": 49,
+   "acc": 26.5,
+   "most_confused_with": "gift",
+   "confused_share": 12.2
+  },
+  "feet": {
+   "n": 46,
+   "acc": 87.0,
+   "most_confused_with": "down",
+   "confused_share": 6.5
+  },
+  "find": {
+   "n": 60,
+   "acc": 83.3,
+   "most_confused_with": "touch",
+   "confused_share": 5.0
+  },
+  "fine": {
+   "n": 42,
+   "acc": 66.7,
+   "most_confused_with": "child",
+   "confused_share": 4.8
+  },
+  "finger": {
+   "n": 48,
+   "acc": 50.0,
+   "most_confused_with": "wait",
+   "confused_share": 10.4
+  },
+  "finish": {
+   "n": 50,
+   "acc": 58.0,
+   "most_confused_with": "bye",
+   "confused_share": 8.0
+  },
+  "fireman": {
+   "n": 57,
+   "acc": 78.9,
+   "most_confused_with": "table",
+   "confused_share": 3.5
+  },
+  "first": {
+   "n": 56,
+   "acc": 67.9,
+   "most_confused_with": "black",
+   "confused_share": 7.1
+  },
+  "fish": {
+   "n": 48,
+   "acc": 50.0,
+   "most_confused_with": "flag",
+   "confused_share": 8.3
+  },
+  "flag": {
+   "n": 54,
+   "acc": 63.0,
+   "most_confused_with": "after",
+   "confused_share": 5.6
+  },
+  "flower": {
+   "n": 55,
+   "acc": 96.4,
+   "most_confused_with": "food",
+   "confused_share": 1.8
+  },
+  "food": {
+   "n": 56,
+   "acc": 71.4,
+   "most_confused_with": "kiss",
+   "confused_share": 5.4
+  },
+  "for": {
+   "n": 56,
+   "acc": 87.5,
+   "most_confused_with": "penny",
+   "confused_share": 7.1
+  },
+  "frenchfries": {
+   "n": 51,
+   "acc": 82.4,
+   "most_confused_with": "feet",
+   "confused_share": 9.8
+  },
+  "frog": {
+   "n": 53,
+   "acc": 79.2,
+   "most_confused_with": "mouse",
+   "confused_share": 3.8
+  },
+  "garbage": {
+   "n": 53,
+   "acc": 49.1,
+   "most_confused_with": "hat",
+   "confused_share": 9.4
+  },
+  "gift": {
+   "n": 56,
+   "acc": 41.1,
+   "most_confused_with": "give",
+   "confused_share": 26.8
+  },
+  "giraffe": {
+   "n": 58,
+   "acc": 75.9,
+   "most_confused_with": "hungry",
+   "confused_share": 5.2
+  },
+  "girl": {
+   "n": 53,
+   "acc": 35.8,
+   "most_confused_with": "store",
+   "confused_share": 11.3
+  },
+  "give": {
+   "n": 45,
+   "acc": 20.0,
+   "most_confused_with": "many",
+   "confused_share": 8.9
+  },
+  "glasswindow": {
+   "n": 46,
+   "acc": 13.0,
+   "most_confused_with": "tooth",
+   "confused_share": 37.0
+  },
+  "go": {
+   "n": 46,
+   "acc": 37.0,
+   "most_confused_with": "outside",
+   "confused_share": 13.0
+  },
+  "goose": {
+   "n": 46,
+   "acc": 32.6,
+   "most_confused_with": "bird",
+   "confused_share": 41.3
+  },
+  "grandma": {
+   "n": 58,
+   "acc": 56.9,
+   "most_confused_with": "mom",
+   "confused_share": 8.6
+  },
+  "grandpa": {
+   "n": 49,
+   "acc": 77.6,
+   "most_confused_with": "dad",
+   "confused_share": 12.2
+  },
+  "grass": {
+   "n": 52,
+   "acc": 38.5,
+   "most_confused_with": "taste",
+   "confused_share": 34.6
+  },
+  "green": {
+   "n": 48,
+   "acc": 85.4,
+   "most_confused_with": "all",
+   "confused_share": 2.1
+  },
+  "gum": {
+   "n": 57,
+   "acc": 54.4,
+   "most_confused_with": "cheek",
+   "confused_share": 5.3
+  },
+  "hair": {
+   "n": 53,
+   "acc": 75.5,
+   "most_confused_with": "find",
+   "confused_share": 18.9
+  },
+  "happy": {
+   "n": 61,
+   "acc": 75.4,
+   "most_confused_with": "please",
+   "confused_share": 13.1
+  },
+  "hat": {
+   "n": 53,
+   "acc": 79.2,
+   "most_confused_with": "head",
+   "confused_share": 3.8
+  },
+  "hate": {
+   "n": 53,
+   "acc": 62.3,
+   "most_confused_with": "cat",
+   "confused_share": 3.8
+  },
+  "have": {
+   "n": 49,
+   "acc": 63.3,
+   "most_confused_with": "bath",
+   "confused_share": 6.1
+  },
+  "haveto": {
+   "n": 55,
+   "acc": 72.7,
+   "most_confused_with": "because",
+   "confused_share": 3.6
+  },
+  "head": {
+   "n": 57,
+   "acc": 86.0,
+   "most_confused_with": "child",
+   "confused_share": 3.5
+  },
+  "hear": {
+   "n": 62,
+   "acc": 51.6,
+   "most_confused_with": "ear",
+   "confused_share": 24.2
+  },
+  "helicopter": {
+   "n": 54,
+   "acc": 37.0,
+   "most_confused_with": "rain",
+   "confused_share": 13.0
+  },
+  "hello": {
+   "n": 57,
+   "acc": 87.7,
+   "most_confused_with": "pretend",
+   "confused_share": 7.0
+  },
+  "hen": {
+   "n": 48,
+   "acc": 87.5,
+   "most_confused_with": "dance",
+   "confused_share": 4.2
+  },
+  "hesheit": {
+   "n": 42,
+   "acc": 57.1,
+   "most_confused_with": "arm",
+   "confused_share": 11.9
+  },
+  "hide": {
+   "n": 53,
+   "acc": 49.1,
+   "most_confused_with": "any",
+   "confused_share": 7.5
+  },
+  "high": {
+   "n": 50,
+   "acc": 86.0,
+   "most_confused_with": "cut",
+   "confused_share": 4.0
+  },
+  "home": {
+   "n": 59,
+   "acc": 66.1,
+   "most_confused_with": "kiss",
+   "confused_share": 28.8
+  },
+  "horse": {
+   "n": 55,
+   "acc": 87.3,
+   "most_confused_with": "donkey",
+   "confused_share": 5.5
+  },
+  "hot": {
+   "n": 52,
+   "acc": 67.3,
+   "most_confused_with": "mad",
+   "confused_share": 7.7
+  },
+  "hungry": {
+   "n": 53,
+   "acc": 67.9,
+   "most_confused_with": "hot",
+   "confused_share": 3.8
+  },
+  "icecream": {
+   "n": 58,
+   "acc": 81.0,
+   "most_confused_with": "carrot",
+   "confused_share": 5.2
+  },
+  "if": {
+   "n": 51,
+   "acc": 86.3,
+   "most_confused_with": "hate",
+   "confused_share": 3.9
+  },
+  "into": {
+   "n": 51,
+   "acc": 31.4,
+   "most_confused_with": "elephant",
+   "confused_share": 7.8
+  },
+  "jacket": {
+   "n": 48,
+   "acc": 41.7,
+   "most_confused_with": "aunt",
+   "confused_share": 8.3
+  },
+  "jeans": {
+   "n": 39,
+   "acc": 53.8,
+   "most_confused_with": "pajamas",
+   "confused_share": 12.8
+  },
+  "jump": {
+   "n": 58,
+   "acc": 67.2,
+   "most_confused_with": "stairs",
+   "confused_share": 13.8
+  },
+  "kiss": {
+   "n": 50,
+   "acc": 36.0,
+   "most_confused_with": "home",
+   "confused_share": 8.0
+  },
+  "kitty": {
+   "n": 44,
+   "acc": 75.0,
+   "most_confused_with": "cat",
+   "confused_share": 13.6
+  },
+  "lamp": {
+   "n": 38,
+   "acc": 86.8,
+   "most_confused_with": "giraffe",
+   "confused_share": 2.6
+  },
+  "later": {
+   "n": 53,
+   "acc": 69.8,
+   "most_confused_with": "haveto",
+   "confused_share": 13.2
+  },
+  "like": {
+   "n": 52,
+   "acc": 75.0,
+   "most_confused_with": "minemy",
+   "confused_share": 3.8
+  },
+  "lion": {
+   "n": 62,
+   "acc": 85.5,
+   "most_confused_with": "man",
+   "confused_share": 4.8
+  },
+  "lips": {
+   "n": 56,
+   "acc": 57.1,
+   "most_confused_with": "mouth",
+   "confused_share": 14.3
+  },
+  "listen": {
+   "n": 69,
+   "acc": 43.5,
+   "most_confused_with": "hear",
+   "confused_share": 37.7
+  },
+  "look": {
+   "n": 68,
+   "acc": 66.2,
+   "most_confused_with": "gum",
+   "confused_share": 4.4
+  },
+  "loud": {
+   "n": 58,
+   "acc": 62.1,
+   "most_confused_with": "ear",
+   "confused_share": 8.6
+  },
+  "mad": {
+   "n": 53,
+   "acc": 58.5,
+   "most_confused_with": "clown",
+   "confused_share": 7.5
+  },
+  "make": {
+   "n": 59,
+   "acc": 66.1,
+   "most_confused_with": "girl",
+   "confused_share": 5.1
+  },
+  "man": {
+   "n": 56,
+   "acc": 80.4,
+   "most_confused_with": "dad",
+   "confused_share": 12.5
+  },
+  "many": {
+   "n": 43,
+   "acc": 72.1,
+   "most_confused_with": "jeans",
+   "confused_share": 4.7
+  },
+  "milk": {
+   "n": 53,
+   "acc": 66.0,
+   "most_confused_with": "fast",
+   "confused_share": 9.4
+  },
+  "minemy": {
+   "n": 57,
+   "acc": 75.4,
+   "most_confused_with": "please",
+   "confused_share": 15.8
+  },
+  "mitten": {
+   "n": 46,
+   "acc": 41.3,
+   "most_confused_with": "sick",
+   "confused_share": 10.9
+  },
+  "mom": {
+   "n": 56,
+   "acc": 69.6,
+   "most_confused_with": "farm",
+   "confused_share": 7.1
+  },
+  "moon": {
+   "n": 46,
+   "acc": 91.3,
+   "most_confused_with": "donkey",
+   "confused_share": 2.2
+  },
+  "morning": {
+   "n": 54,
+   "acc": 63.0,
+   "most_confused_with": "tree",
+   "confused_share": 18.5
+  },
+  "mouse": {
+   "n": 58,
+   "acc": 65.5,
+   "most_confused_with": "doll",
+   "confused_share": 8.6
+  },
+  "mouth": {
+   "n": 56,
+   "acc": 44.6,
+   "most_confused_with": "lips",
+   "confused_share": 25.0
+  },
+  "nap": {
+   "n": 49,
+   "acc": 63.3,
+   "most_confused_with": "sleep",
+   "confused_share": 12.2
+  },
+  "napkin": {
+   "n": 58,
+   "acc": 56.9,
+   "most_confused_with": "better",
+   "confused_share": 5.2
+  },
+  "night": {
+   "n": 49,
+   "acc": 55.1,
+   "most_confused_with": "into",
+   "confused_share": 14.3
+  },
+  "no": {
+   "n": 55,
+   "acc": 83.6,
+   "most_confused_with": "read",
+   "confused_share": 3.6
+  },
+  "noisy": {
+   "n": 54,
+   "acc": 42.6,
+   "most_confused_with": "child",
+   "confused_share": 13.0
+  },
+  "nose": {
+   "n": 52,
+   "acc": 67.3,
+   "most_confused_with": "lips",
+   "confused_share": 7.7
+  },
+  "not": {
+   "n": 62,
+   "acc": 66.1,
+   "most_confused_with": "nuts",
+   "confused_share": 8.1
+  },
+  "now": {
+   "n": 47,
+   "acc": 87.2,
+   "most_confused_with": "bath",
+   "confused_share": 2.1
+  },
+  "nuts": {
+   "n": 56,
+   "acc": 58.9,
+   "most_confused_with": "carrot",
+   "confused_share": 5.4
+  },
+  "old": {
+   "n": 51,
+   "acc": 41.2,
+   "most_confused_with": "orange",
+   "confused_share": 15.7
+  },
+  "on": {
+   "n": 53,
+   "acc": 69.8,
+   "most_confused_with": "child",
+   "confused_share": 9.4
+  },
+  "open": {
+   "n": 53,
+   "acc": 62.3,
+   "most_confused_with": "into",
+   "confused_share": 5.7
+  },
+  "orange": {
+   "n": 56,
+   "acc": 55.4,
+   "most_confused_with": "icecream",
+   "confused_share": 10.7
+  },
+  "outside": {
+   "n": 52,
+   "acc": 71.2,
+   "most_confused_with": "shower",
+   "confused_share": 9.6
+  },
+  "owie": {
+   "n": 53,
+   "acc": 41.5,
+   "most_confused_with": "duck",
+   "confused_share": 15.1
+  },
+  "owl": {
+   "n": 53,
+   "acc": 73.6,
+   "most_confused_with": "boy",
+   "confused_share": 9.4
+  },
+  "pajamas": {
+   "n": 54,
+   "acc": 79.6,
+   "most_confused_with": "airplane",
+   "confused_share": 1.9
+  },
+  "pen": {
+   "n": 54,
+   "acc": 42.6,
+   "most_confused_with": "pencil",
+   "confused_share": 22.2
+  },
+  "pencil": {
+   "n": 57,
+   "acc": 77.2,
+   "most_confused_with": "pen",
+   "confused_share": 8.8
+  },
+  "penny": {
+   "n": 54,
+   "acc": 51.9,
+   "most_confused_with": "think",
+   "confused_share": 25.9
+  },
+  "person": {
+   "n": 42,
+   "acc": 54.8,
+   "most_confused_with": "beside",
+   "confused_share": 19.0
+  },
+  "pig": {
+   "n": 56,
+   "acc": 78.6,
+   "most_confused_with": "dirty",
+   "confused_share": 10.7
+  },
+  "pizza": {
+   "n": 62,
+   "acc": 40.3,
+   "most_confused_with": "glasswindow",
+   "confused_share": 6.5
+  },
+  "please": {
+   "n": 56,
+   "acc": 89.3,
+   "most_confused_with": "after",
+   "confused_share": 1.8
+  },
+  "police": {
+   "n": 54,
+   "acc": 79.6,
+   "most_confused_with": "frog",
+   "confused_share": 3.7
+  },
+  "pool": {
+   "n": 40,
+   "acc": 67.5,
+   "most_confused_with": "clean",
+   "confused_share": 7.5
+  },
+  "potty": {
+   "n": 38,
+   "acc": 86.8,
+   "most_confused_with": "pen",
+   "confused_share": 5.3
+  },
+  "pretend": {
+   "n": 54,
+   "acc": 64.8,
+   "most_confused_with": "mouse",
+   "confused_share": 11.1
+  },
+  "pretty": {
+   "n": 54,
+   "acc": 70.4,
+   "most_confused_with": "outside",
+   "confused_share": 7.4
+  },
+  "puppy": {
+   "n": 42,
+   "acc": 50.0,
+   "most_confused_with": "dog",
+   "confused_share": 31.0
+  },
+  "puzzle": {
+   "n": 44,
+   "acc": 45.5,
+   "most_confused_with": "look",
+   "confused_share": 6.8
+  },
+  "quiet": {
+   "n": 54,
+   "acc": 64.8,
+   "most_confused_with": "all",
+   "confused_share": 3.7
+  },
+  "radio": {
+   "n": 55,
+   "acc": 89.1,
+   "most_confused_with": "listen",
+   "confused_share": 3.6
+  },
+  "rain": {
+   "n": 51,
+   "acc": 92.2,
+   "most_confused_with": "cloud",
+   "confused_share": 2.0
+  },
+  "read": {
+   "n": 57,
+   "acc": 77.2,
+   "most_confused_with": "jump",
+   "confused_share": 3.5
+  },
+  "red": {
+   "n": 52,
+   "acc": 65.4,
+   "most_confused_with": "chin",
+   "confused_share": 5.8
+  },
+  "refrigerator": {
+   "n": 48,
+   "acc": 31.2,
+   "most_confused_with": "bye",
+   "confused_share": 10.4
+  },
+  "ride": {
+   "n": 47,
+   "acc": 42.6,
+   "most_confused_with": "chair",
+   "confused_share": 19.1
+  },
+  "room": {
+   "n": 56,
+   "acc": 60.7,
+   "most_confused_with": "bedroom",
+   "confused_share": 7.1
+  },
+  "sad": {
+   "n": 56,
+   "acc": 82.1,
+   "most_confused_with": "pretty",
+   "confused_share": 3.6
+  },
+  "same": {
+   "n": 50,
+   "acc": 88.0,
+   "most_confused_with": "dirty",
+   "confused_share": 2.0
+  },
+  "say": {
+   "n": 53,
+   "acc": 41.5,
+   "most_confused_with": "chin",
+   "confused_share": 20.8
+  },
+  "scissors": {
+   "n": 50,
+   "acc": 56.0,
+   "most_confused_with": "cute",
+   "confused_share": 12.0
+  },
+  "see": {
+   "n": 58,
+   "acc": 63.8,
+   "most_confused_with": "gum",
+   "confused_share": 3.4
+  },
+  "shhh": {
+   "n": 58,
+   "acc": 74.1,
+   "most_confused_with": "mouse",
+   "confused_share": 10.3
+  },
+  "shirt": {
+   "n": 54,
+   "acc": 48.1,
+   "most_confused_with": "fine",
+   "confused_share": 9.3
+  },
+  "shoe": {
+   "n": 55,
+   "acc": 67.3,
+   "most_confused_with": "jeans",
+   "confused_share": 5.5
+  },
+  "shower": {
+   "n": 46,
+   "acc": 87.0,
+   "most_confused_with": "hair",
+   "confused_share": 2.2
+  },
+  "sick": {
+   "n": 50,
+   "acc": 74.0,
+   "most_confused_with": "think",
+   "confused_share": 6.0
+  },
+  "sleep": {
+   "n": 46,
+   "acc": 43.5,
+   "most_confused_with": "nap",
+   "confused_share": 21.7
+  },
+  "sleepy": {
+   "n": 63,
+   "acc": 39.7,
+   "most_confused_with": "sleep",
+   "confused_share": 22.2
+  },
+  "smile": {
+   "n": 55,
+   "acc": 65.5,
+   "most_confused_with": "black",
+   "confused_share": 7.3
+  },
+  "snack": {
+   "n": 38,
+   "acc": 78.9,
+   "most_confused_with": "food",
+   "confused_share": 5.3
+  },
+  "snow": {
+   "n": 55,
+   "acc": 80.0,
+   "most_confused_with": "elephant",
+   "confused_share": 3.6
+  },
+  "stairs": {
+   "n": 38,
+   "acc": 78.9,
+   "most_confused_with": "jump",
+   "confused_share": 13.2
+  },
+  "stay": {
+   "n": 51,
+   "acc": 52.9,
+   "most_confused_with": "that",
+   "confused_share": 19.6
+  },
+  "sticky": {
+   "n": 49,
+   "acc": 63.3,
+   "most_confused_with": "cat",
+   "confused_share": 4.1
+  },
+  "store": {
+   "n": 54,
+   "acc": 88.9,
+   "most_confused_with": "cow",
+   "confused_share": 3.7
+  },
+  "story": {
+   "n": 49,
+   "acc": 65.3,
+   "most_confused_with": "say",
+   "confused_share": 10.2
+  },
+  "stuck": {
+   "n": 49,
+   "acc": 81.6,
+   "most_confused_with": "bath",
+   "confused_share": 4.1
+  },
+  "sun": {
+   "n": 52,
+   "acc": 19.2,
+   "most_confused_with": "hello",
+   "confused_share": 21.2
+  },
+  "table": {
+   "n": 46,
+   "acc": 58.7,
+   "most_confused_with": "clean",
+   "confused_share": 6.5
+  },
+  "talk": {
+   "n": 55,
+   "acc": 50.9,
+   "most_confused_with": "brown",
+   "confused_share": 9.1
+  },
+  "taste": {
+   "n": 56,
+   "acc": 78.6,
+   "most_confused_with": "lamp",
+   "confused_share": 3.6
+  },
+  "thankyou": {
+   "n": 51,
+   "acc": 60.8,
+   "most_confused_with": "happy",
+   "confused_share": 5.9
+  },
+  "that": {
+   "n": 57,
+   "acc": 77.2,
+   "most_confused_with": "stay",
+   "confused_share": 7.0
+  },
+  "there": {
+   "n": 44,
+   "acc": 45.5,
+   "most_confused_with": "hesheit",
+   "confused_share": 13.6
+  },
+  "think": {
+   "n": 57,
+   "acc": 84.2,
+   "most_confused_with": "black",
+   "confused_share": 5.3
+  },
+  "thirsty": {
+   "n": 46,
+   "acc": 65.2,
+   "most_confused_with": "red",
+   "confused_share": 8.7
+  },
+  "tiger": {
+   "n": 56,
+   "acc": 89.3,
+   "most_confused_with": "fast",
+   "confused_share": 1.8
+  },
+  "time": {
+   "n": 54,
+   "acc": 75.9,
+   "most_confused_with": "read",
+   "confused_share": 5.6
+  },
+  "tomorrow": {
+   "n": 53,
+   "acc": 69.8,
+   "most_confused_with": "wake",
+   "confused_share": 9.4
+  },
+  "tongue": {
+   "n": 42,
+   "acc": 61.9,
+   "most_confused_with": "duck",
+   "confused_share": 11.9
+  },
+  "tooth": {
+   "n": 56,
+   "acc": 42.9,
+   "most_confused_with": "chin",
+   "confused_share": 7.1
+  },
+  "toothbrush": {
+   "n": 58,
+   "acc": 63.8,
+   "most_confused_with": "mouse",
+   "confused_share": 8.6
+  },
+  "touch": {
+   "n": 51,
+   "acc": 82.4,
+   "most_confused_with": "snow",
+   "confused_share": 7.8
+  },
+  "toy": {
+   "n": 58,
+   "acc": 74.1,
+   "most_confused_with": "green",
+   "confused_share": 6.9
+  },
+  "tree": {
+   "n": 54,
+   "acc": 70.4,
+   "most_confused_with": "giraffe",
+   "confused_share": 5.6
+  },
+  "uncle": {
+   "n": 59,
+   "acc": 64.4,
+   "most_confused_with": "refrigerator",
+   "confused_share": 27.1
+  },
+  "underwear": {
+   "n": 40,
+   "acc": 65.0,
+   "most_confused_with": "cute",
+   "confused_share": 10.0
+  },
+  "up": {
+   "n": 59,
+   "acc": 84.7,
+   "most_confused_with": "brown",
+   "confused_share": 1.7
+  },
+  "vacuum": {
+   "n": 43,
+   "acc": 32.6,
+   "most_confused_with": "puzzle",
+   "confused_share": 25.6
+  },
+  "wait": {
+   "n": 43,
+   "acc": 46.5,
+   "most_confused_with": "finger",
+   "confused_share": 16.3
+  },
+  "wake": {
+   "n": 58,
+   "acc": 70.7,
+   "most_confused_with": "awake",
+   "confused_share": 25.9
+  },
+  "water": {
+   "n": 52,
+   "acc": 80.8,
+   "most_confused_with": "balloon",
+   "confused_share": 1.9
+  },
+  "wet": {
+   "n": 56,
+   "acc": 75.0,
+   "most_confused_with": "outside",
+   "confused_share": 8.9
+  },
+  "weus": {
+   "n": 55,
+   "acc": 61.8,
+   "most_confused_with": "arm",
+   "confused_share": 5.5
+  },
+  "where": {
+   "n": 57,
+   "acc": 80.7,
+   "most_confused_with": "haveto",
+   "confused_share": 5.3
+  },
+  "white": {
+   "n": 51,
+   "acc": 68.6,
+   "most_confused_with": "zebra",
+   "confused_share": 7.8
+  },
+  "who": {
+   "n": 55,
+   "acc": 65.5,
+   "most_confused_with": "arm",
+   "confused_share": 5.5
+  },
+  "why": {
+   "n": 52,
+   "acc": 82.7,
+   "most_confused_with": "sick",
+   "confused_share": 7.7
+  },
+  "will": {
+   "n": 53,
+   "acc": 77.4,
+   "most_confused_with": "grandma",
+   "confused_share": 5.7
+  },
+  "wolf": {
+   "n": 53,
+   "acc": 32.1,
+   "most_confused_with": "sleepy",
+   "confused_share": 52.8
+  },
+  "yellow": {
+   "n": 57,
+   "acc": 71.9,
+   "most_confused_with": "if",
+   "confused_share": 14.0
+  },
+  "yes": {
+   "n": 59,
+   "acc": 59.3,
+   "most_confused_with": "carrot",
+   "confused_share": 5.1
+  },
+  "yesterday": {
+   "n": 59,
+   "acc": 89.8,
+   "most_confused_with": "home",
+   "confused_share": 3.4
+  },
+  "yourself": {
+   "n": 55,
+   "acc": 74.5,
+   "most_confused_with": "after",
+   "confused_share": 1.8
+  },
+  "yucky": {
+   "n": 52,
+   "acc": 63.5,
+   "most_confused_with": "hungry",
+   "confused_share": 13.5
+  },
+  "zebra": {
+   "n": 46,
+   "acc": 67.4,
+   "most_confused_with": "table",
+   "confused_share": 6.5
+  },
+  "zipper": {
+   "n": 44,
+   "acc": 47.7,
+   "most_confused_with": "bath",
+   "confused_share": 6.8
+  }
+ },
+ "best_epoch": 50,
+ "epochs_done": 60,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 5.0292,
+   "val_top1": 22.5,
+   "val_top5": 50.26,
+   "val_nll": 3.7701,
+   "lr": 0.0003333,
+   "train_s": 22.4,
+   "val_s": 1.9
+  },
+  {
+   "epoch": 2,
+   "train_loss": 3.4739,
+   "val_top1": 39.21,
+   "val_top5": 69.19,
+   "val_nll": 2.6928,
+   "lr": 0.0006667,
+   "train_s": 21.3,
+   "val_s": 1.7
+  },
+  {
+   "epoch": 3,
+   "train_loss": 2.7838,
+   "val_top1": 47.58,
+   "val_top5": 75.31,
+   "val_nll": 2.2645,
+   "lr": 0.001,
+   "train_s": 20.8,
+   "val_s": 1.7
+  },
+  {
+   "epoch": 4,
+   "train_loss": 2.4553,
+   "val_top1": 51.77,
+   "val_top5": 78.77,
+   "val_nll": 2.0458,
+   "lr": 0.0009992,
+   "train_s": 20.7,
+   "val_s": 1.6
+  },
+  {
+   "epoch": 5,
+   "train_loss": 2.2379,
+   "val_top1": 57.51,
+   "val_top5": 80.94,
+   "val_nll": 1.8308,
+   "lr": 0.000997,
+   "train_s": 20.8,
+   "val_s": 1.7
+  },
+  {
+   "epoch": 6,
+   "train_loss": 2.0971,
+   "val_top1": 54.72,
+   "val_top5": 81.02,
+   "val_nll": 1.9054,
+   "lr": 0.0009932,
+   "train_s": 20.9,
+   "val_s": 1.6
+  },
+  {
+   "epoch": 7,
+   "train_loss": 1.9926,
+   "val_top1": 60.67,
+   "val_top5": 82.96,
+   "val_nll": 1.6836,
+   "lr": 0.0009879,
+   "train_s": 20.9,
+   "val_s": 1.7
+  },
+  {
+   "epoch": 8,
+   "train_loss": 1.9091,
+   "val_top1": 60.68,
+   "val_top5": 83.33,
+   "val_nll": 1.6725,
+   "lr": 0.0009812,
+   "train_s": 20.8,
+   "val_s": 1.6
+  },
+  {
+   "epoch": 9,
+   "train_loss": 1.8344,
+   "val_top1": 59.95,
+   "val_top5": 83.33,
+   "val_nll": 1.6723,
+   "lr": 0.0009729,
+   "train_s": 20.8,
+   "val_s": 1.7
+  },
+  {
+   "epoch": 10,
+   "train_loss": 1.7733,
+   "val_top1": 61.87,
+   "val_top5": 84.26,
+   "val_nll": 1.6446,
+   "lr": 0.0009633,
+   "train_s": 20.8,
+   "val_s": 1.6
+  },
+  {
+   "epoch": 11,
+   "train_loss": 1.7237,
+   "val_top1": 58.63,
+   "val_top5": 82.92,
+   "val_nll": 1.79,
+   "lr": 0.0009522,
+   "train_s": 20.9,
+   "val_s": 1.7
+  },
+  {
+   "epoch": 12,
+   "train_loss": 1.6734,
+   "val_top1": 62.69,
+   "val_top5": 85.17,
+   "val_nll": 1.6065,
+   "lr": 0.0009398,
+   "train_s": 20.9,
+   "val_s": 1.6
+  },
+  {
+   "epoch": 13,
+   "train_loss": 1.6369,
+   "val_top1": 60.96,
+   "val_top5": 83.68,
+   "val_nll": 1.7085,
+   "lr": 0.000926,
+   "train_s": 20.9,
+   "val_s": 1.7
+  },
+  {
+   "epoch": 14,
+   "train_loss": 1.5978,
+   "val_top1": 62.36,
+   "val_top5": 84.98,
+   "val_nll": 1.6361,
+   "lr": 0.0009109,
+   "train_s": 20.9,
+   "val_s": 1.6
+  },
+  {
+   "epoch": 15,
+   "train_loss": 1.5647,
+   "val_top1": 63.5,
+   "val_top5": 84.49,
+   "val_nll": 1.6278,
+   "lr": 0.0008946,
+   "train_s": 20.9,
+   "val_s": 1.7
+  },
+  {
+   "epoch": 16,
+   "train_loss": 1.5328,
+   "val_top1": 61.97,
+   "val_top5": 83.92,
+   "val_nll": 1.7137,
+   "lr": 0.0008771,
+   "train_s": 20.9,
+   "val_s": 1.6
+  },
+  {
+   "epoch": 17,
+   "train_loss": 1.5032,
+   "val_top1": 62.27,
+   "val_top5": 84.15,
+   "val_nll": 1.6741,
+   "lr": 0.0008585,
+   "train_s": 20.9,
+   "val_s": 1.7
+  },
+  {
+   "epoch": 18,
+   "train_loss": 1.4731,
+   "val_top1": 63.39,
+   "val_top5": 84.41,
+   "val_nll": 1.6436,
+   "lr": 0.0008387,
+   "train_s": 20.8,
+   "val_s": 1.6
+  },
+  {
+   "epoch": 19,
+   "train_loss": 1.4489,
+   "val_top1": 60.95,
+   "val_top5": 82.84,
+   "val_nll": 1.79,
+   "lr": 0.0008179,
+   "train_s": 20.9,
+   "val_s": 1.7
+  },
+  {
+   "epoch": 20,
+   "train_loss": 1.4237,
+   "val_top1": 62.02,
+   "val_top5": 83.85,
+   "val_nll": 1.7329,
+   "lr": 0.0007962,
+   "train_s": 20.9,
+   "val_s": 1.6
+  },
+  {
+   "epoch": 21,
+   "train_loss": 1.398,
+   "val_top1": 64.14,
+   "val_top5": 85.13,
+   "val_nll": 1.6188,
+   "lr": 0.0007736,
+   "train_s": 20.9,
+   "val_s": 1.7
+  },
+  {
+   "epoch": 22,
+   "train_loss": 1.3732,
+   "val_top1": 63.36,
+   "val_top5": 84.21,
+   "val_nll": 1.6926,
+   "lr": 0.0007501,
+   "train_s": 20.9,
+   "val_s": 1.6
+  },
+  {
+   "epoch": 23,
+   "train_loss": 1.3521,
+   "val_top1": 63.34,
+   "val_top5": 84.09,
+   "val_nll": 1.6937,
+   "lr": 0.0007259,
+   "train_s": 20.8,
+   "val_s": 1.7
+  },
+  {
+   "epoch": 24,
+   "train_loss": 1.3255,
+   "val_top1": 63.36,
+   "val_top5": 84.54,
+   "val_nll": 1.7027,
+   "lr": 0.0007009,
+   "train_s": 20.9,
+   "val_s": 1.6
+  },
+  {
+   "epoch": 25,
+   "train_loss": 1.3061,
+   "val_top1": 64.27,
+   "val_top5": 84.4,
+   "val_nll": 1.6834,
+   "lr": 0.0006754,
+   "train_s": 20.9,
+   "val_s": 1.7
+  },
+  {
+   "epoch": 26,
+   "train_loss": 1.2851,
+   "val_top1": 60.74,
+   "val_top5": 82.64,
+   "val_nll": 1.8691,
+   "lr": 0.0006494,
+   "train_s": 20.8,
+   "val_s": 1.6
+  },
+  {
+   "epoch": 27,
+   "train_loss": 1.2611,
+   "val_top1": 61.78,
+   "val_top5": 83.6,
+   "val_nll": 1.8125,
+   "lr": 0.0006228,
+   "train_s": 20.9,
+   "val_s": 1.7
+  },
+  {
+   "epoch": 28,
+   "train_loss": 1.2456,
+   "val_top1": 61.7,
+   "val_top5": 83.36,
+   "val_nll": 1.8131,
+   "lr": 0.000596,
+   "train_s": 20.9,
+   "val_s": 1.6
+  },
+  {
+   "epoch": 29,
+   "train_loss": 1.2299,
+   "val_top1": 63.49,
+   "val_top5": 83.66,
+   "val_nll": 1.7724,
+   "lr": 0.0005688,
+   "train_s": 20.9,
+   "val_s": 1.7
+  },
+  {
+   "epoch": 30,
+   "train_loss": 1.2111,
+   "val_top1": 64.86,
+   "val_top5": 84.15,
+   "val_nll": 1.702,
+   "lr": 0.0005414,
+   "train_s": 20.9,
+   "val_s": 1.6
+  },
+  {
+   "epoch": 31,
+   "train_loss": 1.1974,
+   "val_top1": 64.32,
+   "val_top5": 84.15,
+   "val_nll": 1.7334,
+   "lr": 0.0005139,
+   "train_s": 20.8,
+   "val_s": 1.7
+  },
+  {
+   "epoch": 32,
+   "train_loss": 1.1827,
+   "val_top1": 63.94,
+   "val_top5": 83.43,
+   "val_nll": 1.8058,
+   "lr": 0.0004863,
+   "train_s": 20.9,
+   "val_s": 1.6
+  },
+  {
+   "epoch": 33,
+   "train_loss": 1.1636,
+   "val_top1": 63.35,
+   "val_top5": 83.2,
+   "val_nll": 1.816,
+   "lr": 0.0004588,
+   "train_s": 20.9,
+   "val_s": 1.7
+  },
+  {
+   "epoch": 34,
+   "train_loss": 1.1476,
+   "val_top1": 63.58,
+   "val_top5": 83.49,
+   "val_nll": 1.8328,
+   "lr": 0.0004314,
+   "train_s": 20.9,
+   "val_s": 1.6
+  },
+  {
+   "epoch": 35,
+   "train_loss": 1.1384,
+   "val_top1": 63.58,
+   "val_top5": 83.16,
+   "val_nll": 1.842,
+   "lr": 0.0004042,
+   "train_s": 20.9,
+   "val_s": 1.7
+  },
+  {
+   "epoch": 36,
+   "train_loss": 1.1252,
+   "val_top1": 63.56,
+   "val_top5": 83.21,
+   "val_nll": 1.8409,
+   "lr": 0.0003774,
+   "train_s": 20.9,
+   "val_s": 1.6
+  },
+  {
+   "epoch": 37,
+   "train_loss": 1.1125,
+   "val_top1": 62.69,
+   "val_top5": 82.31,
+   "val_nll": 1.9202,
+   "lr": 0.0003508,
+   "train_s": 20.8,
+   "val_s": 1.7
+  },
+  {
+   "epoch": 38,
+   "train_loss": 1.0984,
+   "val_top1": 65.12,
+   "val_top5": 83.78,
+   "val_nll": 1.777,
+   "lr": 0.0003248,
+   "train_s": 20.8,
+   "val_s": 1.6
+  },
+  {
+   "epoch": 39,
+   "train_loss": 1.087,
+   "val_top1": 64.49,
+   "val_top5": 83.32,
+   "val_nll": 1.8274,
+   "lr": 0.0002992,
+   "train_s": 20.8,
+   "val_s": 1.7
+  },
+  {
+   "epoch": 40,
+   "train_loss": 1.0792,
+   "val_top1": 63.86,
+   "val_top5": 82.96,
+   "val_nll": 1.873,
+   "lr": 0.0002743,
+   "train_s": 20.8,
+   "val_s": 1.6
+  },
+  {
+   "epoch": 41,
+   "train_loss": 1.0683,
+   "val_top1": 64.65,
+   "val_top5": 83.22,
+   "val_nll": 1.8425,
+   "lr": 0.0002501,
+   "train_s": 20.8,
+   "val_s": 1.7
+  },
+  {
+   "epoch": 42,
+   "train_loss": 1.0613,
+   "val_top1": 63.52,
+   "val_top5": 82.59,
+   "val_nll": 1.9122,
+   "lr": 0.0002266,
+   "train_s": 20.8,
+   "val_s": 1.6
+  },
+  {
+   "epoch": 43,
+   "train_loss": 1.0516,
+   "val_top1": 64.71,
+   "val_top5": 83.42,
+   "val_nll": 1.8337,
+   "lr": 0.000204,
+   "train_s": 20.9,
+   "val_s": 1.7
+  },
+  {
+   "epoch": 44,
+   "train_loss": 1.0443,
+   "val_top1": 63.9,
+   "val_top5": 82.59,
+   "val_nll": 1.8975,
+   "lr": 0.0001822,
+   "train_s": 20.9,
+   "val_s": 1.6
+  },
+  {
+   "epoch": 45,
+   "train_loss": 1.0333,
+   "val_top1": 64.21,
+   "val_top5": 82.89,
+   "val_nll": 1.872,
+   "lr": 0.0001614,
+   "train_s": 20.9,
+   "val_s": 1.7
+  },
+  {
+   "epoch": 46,
+   "train_loss": 1.0267,
+   "val_top1": 64.43,
+   "val_top5": 82.92,
+   "val_nll": 1.8816,
+   "lr": 0.0001417,
+   "train_s": 20.9,
+   "val_s": 1.6
+  },
+  {
+   "epoch": 47,
+   "train_loss": 1.0242,
+   "val_top1": 64.96,
+   "val_top5": 82.86,
+   "val_nll": 1.8711,
+   "lr": 0.000123,
+   "train_s": 20.9,
+   "val_s": 1.7
+  },
+  {
+   "epoch": 48,
+   "train_loss": 1.0177,
+   "val_top1": 64.61,
+   "val_top5": 82.72,
+   "val_nll": 1.8805,
+   "lr": 0.0001055,
+   "train_s": 20.9,
+   "val_s": 1.6
+  },
+  {
+   "epoch": 49,
+   "train_loss": 1.0131,
+   "val_top1": 64.67,
+   "val_top5": 82.49,
+   "val_nll": 1.8962,
+   "lr": 8.92e-05,
+   "train_s": 20.9,
+   "val_s": 1.7
+  },
+  {
+   "epoch": 50,
+   "train_loss": 1.0106,
+   "val_top1": 65.17,
+   "val_top5": 82.82,
+   "val_nll": 1.864,
+   "lr": 7.41e-05,
+   "train_s": 20.9,
+   "val_s": 1.6
+  },
+  {
+   "epoch": 51,
+   "train_loss": 1.0068,
+   "val_top1": 64.71,
+   "val_top5": 82.55,
+   "val_nll": 1.8885,
+   "lr": 6.03e-05,
+   "train_s": 20.8,
+   "val_s": 1.7
+  },
+  {
+   "epoch": 52,
+   "train_loss": 1.0026,
+   "val_top1": 64.77,
+   "val_top5": 82.64,
+   "val_nll": 1.8859,
+   "lr": 4.79e-05,
+   "train_s": 20.9,
+   "val_s": 1.6
+  },
+  {
+   "epoch": 53,
+   "train_loss": 0.9998,
+   "val_top1": 64.57,
+   "val_top5": 82.48,
+   "val_nll": 1.8991,
+   "lr": 3.68e-05,
+   "train_s": 20.8,
+   "val_s": 1.7
+  },
+  {
+   "epoch": 54,
+   "train_loss": 0.997,
+   "val_top1": 64.45,
+   "val_top5": 82.48,
+   "val_nll": 1.9075,
+   "lr": 2.71e-05,
+   "train_s": 20.8,
+   "val_s": 1.6
+  },
+  {
+   "epoch": 55,
+   "train_loss": 0.995,
+   "val_top1": 64.78,
+   "val_top5": 82.78,
+   "val_nll": 1.8786,
+   "lr": 1.89e-05,
+   "train_s": 20.9,
+   "val_s": 1.7
+  },
+  {
+   "epoch": 56,
+   "train_loss": 0.9939,
+   "val_top1": 64.68,
+   "val_top5": 82.61,
+   "val_nll": 1.8904,
+   "lr": 1.21e-05,
+   "train_s": 20.9,
+   "val_s": 1.6
+  },
+  {
+   "epoch": 57,
+   "train_loss": 0.9931,
+   "val_top1": 64.7,
+   "val_top5": 82.64,
+   "val_nll": 1.8897,
+   "lr": 6.8e-06,
+   "train_s": 20.8,
+   "val_s": 1.7
+  },
+  {
+   "epoch": 58,
+   "train_loss": 0.9929,
+   "val_top1": 64.65,
+   "val_top5": 82.58,
+   "val_nll": 1.8944,
+   "lr": 3e-06,
+   "train_s": 20.8,
+   "val_s": 1.6
+  },
+  {
+   "epoch": 59,
+   "train_loss": 0.9914,
+   "val_top1": 64.61,
+   "val_top5": 82.64,
+   "val_nll": 1.8954,
+   "lr": 8e-07,
+   "train_s": 20.8,
+   "val_s": 1.7
+  },
+  {
+   "epoch": 60,
+   "train_loss": 0.9928,
+   "val_top1": 64.62,
+   "val_top5": 82.63,
+   "val_nll": 1.8944,
+   "lr": 0.0,
+   "train_s": 20.8,
+   "val_s": 1.6
+  }
+ ],
+ "training": {
+  "n_train": 72281,
+  "n_val": 9108,
+  "n_test": 13088,
+  "steps_per_epoch": 283,
+  "train_minutes_this_session": 22.8
+ },
+ "onnx": {
+  "items": 256,
+  "max_abs_logit_diff": 1.0967254638671875e-05,
+  "same_top1_share": 1.0,
+  "exporter": "torchscript",
+  "file": "checkpoints/step06/rec_s1_v1/sign_rec_rec_s1_v1.onnx",
+  "sha256": "cccacc2829233d036a9f8a24f0efd07638ecd99a57b7d8eabbe6af25dd166e1a",
+  "mb": 9.88,
+  "seconds": 6.4
+ },
+ "smoke_timing": {
+  "seconds_per_step": 0.0743,
+  "full_steps_per_epoch": 283,
+  "estimated_train_hours_max": 0.35
+ },
+ "outputs": {
+  "top_predictions": "rec_s1_test_top10_v1.csv.gz",
+  "confusion": "rec_s1_test_confusion_v1.npy"
+ },
+ "meta": {
+  "config": {
+   "train": {
+    "epochs": 60,
+    "batch_size": 256,
+    "lr": 0.001,
+    "weight_decay": 0.05,
+    "warmup_epochs": 3,
+    "label_smoothing": 0.1,
+    "grad_clip": 1.0,
+    "early_stopping_patience": 12
+   },
+   "eval": {
+    "batch_size": 512,
+    "topk": 10,
+    "bootstrap": 1000
+   },
+   "data": {
+    "asl_signs_dir": null,
+    "split_seed": 42,
+    "n_test_participants": 3,
+    "n_val_participants": 2,
+    "max_frames": 96,
+    "seq_len": 64,
+    "prep_shard_size": 5000
+   },
+   "smoke": {
+    "n_sequences": 3000,
+    "epochs": 2,
+    "max_steps_per_epoch": 20
+   },
+   "retention": {},
+   "model": {
+    "dim": 256,
+    "n_groups": 2,
+    "conv_per_group": 3,
+    "kernel": 17,
+    "heads": 4,
+    "dropout": 0.2,
+    "head_dropout": 0.4
+   },
+   "augment": {
+    "flip_p": 0.5,
+    "speed": [
+     0.8,
+     1.25
+    ],
+    "scale": [
+     0.85,
+     1.15
+    ],
+    "rotate_deg": 15,
+    "shear": 0.1
+   },
+   "export": {
+    "onnx_opset": 17,
+    "verify_items": 256
+   },
+   "seed": 1,
+   "name": "rec_s1",
+   "system": "sign_rec",
+   "version": "v1",
+   "step": "step06"
+  },
+  "seed": 1,
+  "libraries": {
+   "python": "3.13.16",
+   "torch": "2.11.0+cu130",
+   "transformers": "5.20.2",
+   "accelerate": "1.15.0",
+   "sacrebleu": null,
+   "rouge_score": "?",
+   "nltk": "3.9.1",
+   "pandas": "2.3.3",
+   "numpy": "2.1.3",
+   "pyarrow": "23.0.1",
+   "onnx": "1.23.2",
+   "onnxruntime": "1.32.0"
+  },
+  "gpu": {
+   "cuda": true,
+   "name": "Tesla T4",
+   "total_gb": 15.64,
+   "free_gb": 11.3,
+   "capability": "7.5",
+   "bf16_native": false,
+   "bf16_reported_by_torch": true
+  },
+  "hostname": "31400c00f91e",
+  "common_version": "v4",
+  "inputs_sha256": {
+   "asl_signs_index_v1.csv": "fbac5635e4975653f50cd0649684e32957fc24859e5e18b5a6e2dc5547e48c87",
+   "asl_signs_labels_v1.json": "1042abb9bda6ae51de433fc8d45bdd1b10484f5c70e8165eb4c40f37774560fb"
+  },
+  "time": "2026-11-20 08:31:55"
+ }
+}

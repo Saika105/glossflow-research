@@ -1,0 +1,22 @@
+run,system,seed,set,n,bleu1,bleu2,bleu3,bleu4,chrf,rougeL,meteor,bleu4_ci95,chrf_ci95
+bart_base_s0,bart_base,0,aslg_test,3001,95.12,92.79,90.67,88.69,95.55,95.22,96.91,"[88.14, 89.29]","[95.3, 95.81]"
+bart_base_s0,bart_base,0,everyday_test,270,39.47,29.41,23.01,18.17,50.98,61.44,41.6,"[14.91, 21.53]","[48.44, 53.56]"
+bart_base_s0,bart_base,0,everyday_test_no_trap_patterns,227,39.98,29.59,22.96,18.17,51.11,62.44,41.32,,
+transformer_scratch_s0,transformer_scratch,0,aslg_test,3001,90.89,86.32,82.28,78.57,91.34,90.84,94.36,"[77.83, 79.34]","[91.01, 91.68]"
+transformer_scratch_s0,transformer_scratch,0,everyday_test,270,34.23,23.34,16.68,12.26,44.74,55.15,37.82,"[9.2, 15.42]","[42.16, 47.23]"
+transformer_scratch_s0,transformer_scratch,0,everyday_test_no_trap_patterns,227,34.78,23.35,16.43,11.98,44.71,56.3,37.56,,
+llm_fewshot,llm_fewshot,0,aslg_test,3001,79.3,71.08,64.23,58.27,81.67,81.47,84.1,"[57.38, 59.14]","[81.25, 82.14]"
+llm_fewshot,llm_fewshot,0,everyday_test,270,58.19,43.93,35.04,28.19,54.64,64.58,53.18,"[24.19, 32.1]","[51.91, 57.17]"
+llm_fewshot,llm_fewshot,0,everyday_test_no_trap_patterns,227,59.09,44.68,35.71,29.02,54.25,65.02,52.63,,
+bart_base_s1,bart_base,1,aslg_test,3001,95.4,93.12,91.05,89.12,95.66,95.35,97.02,"[88.53, 89.67]","[95.41, 95.91]"
+bart_base_s1,bart_base,1,everyday_test,270,42.6,30.75,22.91,17.09,50.19,61.25,42.65,"[13.85, 20.31]","[47.61, 52.63]"
+bart_base_s1,bart_base,1,everyday_test_no_trap_patterns,227,42.25,30.3,22.33,16.56,50.17,61.95,42.28,,
+bart_base_s2,bart_base,2,aslg_test,3001,95.42,93.16,91.11,89.19,95.69,95.37,97.0,"[88.61, 89.78]","[95.44, 95.95]"
+bart_base_s2,bart_base,2,everyday_test,270,40.06,29.43,22.44,16.92,50.22,61.08,41.44,"[13.64, 20.21]","[47.62, 52.6]"
+bart_base_s2,bart_base,2,everyday_test_no_trap_patterns,227,40.47,29.52,22.25,16.75,50.36,61.89,41.36,,
+transformer_scratch_s1,transformer_scratch,1,aslg_test,3001,92.2,87.99,84.27,80.85,92.32,91.73,95.11,"[80.14, 81.59]","[91.99, 92.65]"
+transformer_scratch_s1,transformer_scratch,1,everyday_test,270,35.44,24.18,17.55,12.8,46.15,55.29,38.06,"[9.74, 15.93]","[43.62, 48.55]"
+transformer_scratch_s1,transformer_scratch,1,everyday_test_no_trap_patterns,227,35.72,24.18,17.32,12.58,46.07,56.36,37.48,,
+transformer_scratch_s2,transformer_scratch,2,aslg_test,3001,92.29,88.11,84.43,81.05,92.37,91.86,95.24,"[80.33, 81.81]","[92.03, 92.71]"
+transformer_scratch_s2,transformer_scratch,2,everyday_test,270,36.18,24.67,17.67,12.64,46.13,56.67,38.46,"[9.46, 15.55]","[43.6, 48.71]"
+transformer_scratch_s2,transformer_scratch,2,everyday_test_no_trap_patterns,227,36.07,24.56,17.5,12.49,46.16,57.77,38.03,,

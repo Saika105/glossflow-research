@@ -1,0 +1,94 @@
+{
+ "version": "v1",
+ "script": "v1",
+ "lm": {
+  "file": "lm_bigram_v1.json",
+  "setting": {
+   "discount": "ney",
+   "order": 2,
+   "k": 10,
+   "lambda": 1.0,
+   "dev_ser": 27.335
+  },
+  "same_decoding_as_step7_share": 1.0,
+  "vocab_app": 250,
+  "vocab_step7": 250,
+  "dev_ser": 27.335,
+  "step7_dev_ser": 27.335,
+  "test_ser": 24.9,
+  "step7_test_ser": 24.9
+ },
+ "bart": {
+  "seed_scores_on_dev": {
+   "0": [
+    48.42,
+    29.11
+   ],
+   "1": [
+    48.2,
+    28.26
+   ],
+   "2": [
+    48.18,
+    28.79
+   ]
+  },
+  "chosen_seed": 0,
+  "rule": {
+   "set": "everyday_dev_rec_lm",
+   "metric": "chrf"
+  },
+  "source": "/kaggle/input/notebooks/saikamkhan/step-5-closing-the-domain-gap-with-everyday-trai/sign-nlp-project/checkpoints/step05/bart_mix_shuffle_s0_v1/best_checkpoint",
+  "one_at_a_time_same_as_step7_share": 1.0,
+  "items_checked": 50,
+  "seconds_per_sentence": 0.121,
+  "device": "cuda",
+  "examples": [
+   {
+    "gloss": "many tree fall down",
+    "app": "many trees fell down .",
+    "step7": "many trees fell down ."
+   },
+   {
+    "gloss": "cat look bird",
+    "app": "look ! a cat !",
+    "step7": "look ! a cat !"
+   },
+   {
+    "gloss": "thank-you for pizza",
+    "app": "thanks for the pizza .",
+    "step7": "thanks for the pizza ."
+   },
+   {
+    "gloss": "man dog fish bird all animal",
+    "app": "all animals are birds . all animals are animals .",
+    "step7": "all animals are birds . all animals are animals ."
+   },
+   {
+    "gloss": "that apple yellow",
+    "app": "that apple is yellow .",
+    "step7": "that apple is yellow ."
+   }
+  ]
+ },
+ "files": {
+  "lm_bigram_v1.json": "7c1389d0e4e3d2e00883ea0117f0aea461c6d4a79f91d92f8bd1941302be65a3",
+  "README.md": "e5578ed557554726fecfd49bbb7e974982287decd208c911544b17213902f41f",
+  "app_config_v1.json": "5535e6dfabfaad615a64b4c304ebee34a8b3c2de1c35ace2c25d0b895eb13dad",
+  "labels_v1.json": "724eb85205afc4a7ae1701bda0da7431165d45f4d076dc818a4cfb48704fa11d"
+ },
+ "versions": {
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "transformers": "5.23.0",
+  "accelerate": "1.16.0",
+  "sacrebleu": null,
+  "rouge_score": "?",
+  "nltk": "3.9.1",
+  "pandas": "2.3.3",
+  "numpy": "2.1.3",
+  "pyarrow": "23.0.1",
+  "onnx": "1.23.2",
+  "onnxruntime": "1.32.0"
+ }
+}

@@ -1,0 +1,91 @@
+step: step05
+version: v1
+data:
+  everyday_version: v3
+  aslg_strip_prefixes:
+  - X
+  - DESC
+  lowercase_gloss: true
+  val_size: 50
+  max_source_len: 96
+  max_target_len: 96
+train:
+  batch_size: 32
+  grad_accum: 1
+  lr: 5.0e-05
+  weight_decay: 0.01
+  warmup_ratio: 0.05
+  label_smoothing: 0.1
+  epochs: 2
+  early_stopping_patience: 2
+  save_total_limit: 2
+  logging_steps: 20
+eval:
+  test_sets:
+  - aslg_test
+  - everyday_test
+  - everyday_test_shuffled
+  num_beams: 4
+  max_new_tokens: 96
+  batch_size: 64
+  bootstrap: 50
+retention:
+  delete_intermediate_checkpoints: true
+smoke:
+  train_items: 640
+  train_steps: 20
+  eval_items: 20
+report:
+  baseline_system: bart_base_step4
+systems:
+  bart_base_step4:
+    init: checkpoint
+    checkpoint: checkpoints/step04/bart_base_s{seed}_v2/best_checkpoint
+    label: BART (ASLG only)
+    color: '#0072B2'
+  bart_mix_rules:
+    model_id: /home/claude/build/t4/tiny-bart
+    revision: main
+    init: pretrained
+    label: BART + everyday (rules)
+    color: '#CC79A7'
+    data:
+      extra_train:
+        source: everyday_pool
+        holdout_dev: 50
+        copies: 5
+        shuffled_copies: 0
+  bart_mix_shuffle:
+    model_id: /home/claude/build/t4/tiny-bart
+    revision: main
+    init: pretrained
+    label: BART + everyday (rules + shuffle)
+    color: '#E69F00'
+    data:
+      extra_train:
+        source: everyday_pool
+        holdout_dev: 50
+        copies: 5
+        shuffled_copies: 4
+  llm_fewshot:
+    type: llm
+    model_id: /home/claude/build/t4/tiny-llm
+    revision: main
+    shots: 8
+    batch_size: 16
+    max_new_tokens: 64
+    label: Qwen2.5-1.5B (8-shot)
+    color: '#009E73'
+runs:
+- name: bart_base_step4_s0
+  system: bart_base_step4
+  seed: 0
+- name: bart_mix_rules_s0
+  system: bart_mix_rules
+  seed: 0
+- name: bart_mix_shuffle_s0
+  system: bart_mix_shuffle
+  seed: 0
+- name: llm_fewshot
+  system: llm_fewshot
+  seed: 0

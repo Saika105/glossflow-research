@@ -1,0 +1,82 @@
+# Step 7 — Contribution 2: robustness to sign-recognizer mistakes (v1).
+# Input = the Step 6 recognizer's REAL mistakes (real clips of the signs, unseen test signers).
+# Two fixes are compared: (a) n-gram LM rescoring of the recognizer's top-k candidates (before BART),
+# (b) training BART on noisy glosses (recognizer top-1 of validation-signer clips). And both together.
+step: step07
+version: v1
+
+data:
+  everyday_version: v3
+  step7_version: v1
+  aslg_strip_prefixes: [X, DESC]
+  lowercase_gloss: true
+  val_size: 500
+  max_source_len: 96
+  max_target_len: 96
+
+step7:
+  draws: 3              # each test sentence is "signed" 3 times with different random clips
+  topk: 10              # candidates per sign kept from the recognizer
+  seed: 7
+  holdout_dev: 300      # same everyday dev split as Step 5 (pool shuffled with seed 0, first 300)
+  noisy_copies: 5       # noisy versions of the training pool (one per training copy)
+
+lm:
+  discount: 0.75
+  orders: [2, 3]
+  ks: [3, 5, 10]
+  lambdas: [0.1, 0.2, 0.3, 0.5, 0.7, 1.0, 1.5, 2.0]
+
+train:                          # identical to Steps 4-5 BART-base
+  batch_size: 32
+  grad_accum: 1
+  lr: 5.0e-5
+  weight_decay: 0.01
+  warmup_ratio: 0.05
+  label_smoothing: 0.1
+  epochs: 6
+  early_stopping_patience: 2
+  save_total_limit: 2
+  logging_steps: 100
+
+eval:
+  test_sets: [aslg_test, everyday_test_rec_oracle, everyday_test_rec_top1, everyday_test_rec_lm]
+  num_beams: 4
+  max_new_tokens: 96
+  batch_size: 64
+  bootstrap: 1000
+
+retention:
+  delete_intermediate_checkpoints: true
+
+smoke:
+  train_items: 640
+  train_steps: 20
+  eval_items: 20
+
+report:
+  baseline: {system: bart_shuffle, input: everyday_test_rec_top1}
+
+systems:
+  bart_shuffle:                 # Step 5 model chosen for the demo (rules + shuffle), re-evaluated; no training
+    init: checkpoint
+    checkpoint: "checkpoints/step05/bart_mix_shuffle_s{seed}_v1/best_checkpoint"
+    label: "BART (Step 5: rules + shuffle)"
+    color: "#E69F00"
+  bart_noise:                   # same recipe as bart_shuffle, but the everyday glosses carry recognizer noise
+    model_id: facebook/bart-base
+    revision: main
+    init: pretrained
+    label: "BART + recognizer noise"
+    color: "#D55E00"
+    data:
+      extra_train: {source: everyday_pool, holdout_dev: 300, copies: 5, shuffled_copies: 4,
+                    noise_file: everyday_pool_noisy_v1.csv}
+
+runs:                           # order = priority
+  - {name: bart_shuffle_s0, system: bart_shuffle, seed: 0}
+  - {name: bart_noise_s0, system: bart_noise, seed: 0}
+  - {name: bart_shuffle_s1, system: bart_shuffle, seed: 1}
+  - {name: bart_shuffle_s2, system: bart_shuffle, seed: 2}
+  - {name: bart_noise_s1, system: bart_noise, seed: 1}
+  - {name: bart_noise_s2, system: bart_noise, seed: 2}

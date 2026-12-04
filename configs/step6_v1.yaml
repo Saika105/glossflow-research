@@ -1,0 +1,48 @@
+# Step 6 — Sign recognizer (Kaggle "Google - Isolated Sign Language Recognition", 250 signs). Version v1.
+# One model type, 3 seeds. Only the seed changes between runs.
+step: step06
+version: v1
+
+data:
+  asl_signs_dir: null          # found automatically on Kaggle; elsewhere set ASL_SIGNS_DIR
+  split_seed: 42
+  n_test_participants: 3       # signer-independent split: test signers never seen in training
+  n_val_participants: 2
+  max_frames: 96               # stored per clip (longer clips are sampled down evenly)
+  seq_len: 64                  # frames the model sees
+  prep_shard_size: 5000
+
+train:
+  epochs: 60
+  batch_size: 256
+  lr: 1.0e-3
+  weight_decay: 0.05
+  warmup_epochs: 3
+  label_smoothing: 0.1
+  grad_clip: 1.0
+  early_stopping_patience: 12  # epochs without a better validation top-1
+
+eval:
+  batch_size: 512
+  topk: 10                     # top-10 predictions per test clip are saved for Step 7
+  bootstrap: 1000
+
+smoke:
+  n_sequences: 3000
+  epochs: 2
+  max_steps_per_epoch: 20
+
+report:
+  demo_signs: [hello, grandma, dog, hungry, mom, drink, milk, where, minemy, book, tomorrow, weus, go, store,
+               water, hot, girl, like, pizza, cat, sleep, bed, please, close, glasswindow]
+
+systems:
+  sign_rec:
+    model: {dim: 256, n_groups: 2, conv_per_group: 3, kernel: 17, heads: 4, dropout: 0.2, head_dropout: 0.4}
+    augment: {flip_p: 0.5, speed: [0.8, 1.25], scale: [0.85, 1.15], rotate_deg: 15, shear: 0.1}
+    export: {onnx_opset: 17, verify_items: 256}
+
+runs:
+  - {name: rec_s0, system: sign_rec, seed: 0}
+  - {name: rec_s1, system: sign_rec, seed: 1}
+  - {name: rec_s2, system: sign_rec, seed: 2}

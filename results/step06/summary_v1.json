@@ -1,0 +1,370 @@
+{
+ "version": "v1",
+ "report_script": "v1",
+ "runs_found": [
+  "rec_s0",
+  "rec_s1",
+  "rec_s2"
+ ],
+ "runs_missing": [],
+ "test_top1_mean_std": "64.33 ± 1.18",
+ "test_top5_mean_std": "83.33 ± 0.42",
+ "test_macro_f1_mean_std": "63.60 ± 1.23",
+ "val_top1_mean_std": "64.74 ± 0.45",
+ "per_run": {
+  "rec_s0": {
+   "val": {
+    "n": 9108,
+    "top1": 64.77,
+    "top5": 84.04,
+    "macro_f1": 63.89,
+    "nll": 1.753
+   },
+   "test": {
+    "n": 13088,
+    "top1": 63.68,
+    "top5": 83.39,
+    "macro_f1": 62.91,
+    "nll": 1.7853,
+    "top1_ci95": [
+     62.87,
+     64.47
+    ]
+   },
+   "best_epoch": 32,
+   "epochs_done": 44,
+   "test_per_participant_top1": {
+    "30680": 52.4,
+    "37779": 75.51,
+    "49445": 59.86
+   },
+   "onnx_check": {
+    "items": 256,
+    "max_abs_logit_diff": 7.152557373046875e-06,
+    "same_top1_share": 1.0,
+    "exporter": "torchscript",
+    "file": "checkpoints/step06/rec_s0_v1/sign_rec_rec_s0_v1.onnx",
+    "sha256": "38347dd9d8677011bf0b010604eea6c6cbd81e2a75d9d1adfb20898c5a10ca1d",
+    "mb": 9.88,
+    "seconds": 6.0
+   }
+  },
+  "rec_s1": {
+   "val": {
+    "n": 9108,
+    "top1": 65.17,
+    "top5": 82.82,
+    "macro_f1": 64.62,
+    "nll": 1.864
+   },
+   "test": {
+    "n": 13088,
+    "top1": 65.69,
+    "top5": 82.89,
+    "macro_f1": 65.02,
+    "nll": 1.8037,
+    "top1_ci95": [
+     64.86,
+     66.47
+    ]
+   },
+   "best_epoch": 50,
+   "epochs_done": 60,
+   "test_per_participant_top1": {
+    "30680": 54.52,
+    "37779": 76.89,
+    "49445": 62.4
+   },
+   "onnx_check": {
+    "items": 256,
+    "max_abs_logit_diff": 1.0967254638671875e-05,
+    "same_top1_share": 1.0,
+    "exporter": "torchscript",
+    "file": "checkpoints/step06/rec_s1_v1/sign_rec_rec_s1_v1.onnx",
+    "sha256": "cccacc2829233d036a9f8a24f0efd07638ecd99a57b7d8eabbe6af25dd166e1a",
+    "mb": 9.88,
+    "seconds": 6.4
+   }
+  },
+  "rec_s2": {
+   "val": {
+    "n": 9108,
+    "top1": 64.28,
+    "top5": 84.5,
+    "macro_f1": 63.51,
+    "nll": 1.6861
+   },
+   "test": {
+    "n": 13088,
+    "top1": 63.63,
+    "top5": 83.72,
+    "macro_f1": 62.86,
+    "nll": 1.7214,
+    "top1_ci95": [
+     62.82,
+     64.41
+    ]
+   },
+   "best_epoch": 26,
+   "epochs_done": 38,
+   "test_per_participant_top1": {
+    "30680": 53.06,
+    "37779": 73.46,
+    "49445": 61.27
+   },
+   "onnx_check": {
+    "items": 256,
+    "max_abs_logit_diff": 5.7220458984375e-06,
+    "same_top1_share": 1.0,
+    "exporter": "torchscript",
+    "file": "checkpoints/step06/rec_s2_v1/sign_rec_rec_s2_v1.onnx",
+    "sha256": "92518b6748e029195d363ab8aab7b56f62537031dd81a76151354b857d8f7208",
+    "mb": 9.88,
+    "seconds": 5.6
+   }
+  }
+ },
+ "release": {
+  "version": "v1",
+  "release_run": "rec_s1",
+  "chosen_by": "best validation top-1",
+  "val_top1": 65.17,
+  "test": {
+   "n": 13088,
+   "top1": 65.69,
+   "top5": 82.89,
+   "macro_f1": 65.02,
+   "nll": 1.8037,
+   "top1_ci95": [
+    64.86,
+    66.47
+   ]
+  },
+  "onnx": {
+   "file": "models/step06/sign_rec_v1.onnx",
+   "sha256": "cccacc2829233d036a9f8a24f0efd07638ecd99a57b7d8eabbe6af25dd166e1a",
+   "inputs": {
+    "x": "float32 (batch, seq_len, 95, 2): raw MediaPipe x, y; NaN = point not detected",
+    "length": "int64 (batch,): real frames in x (rest is padding)"
+   },
+   "outputs": {
+    "logits": "float32 (batch, 250); softmax gives probabilities"
+   },
+   "seq_len": 64,
+   "prepare_with": "features.to_model_input(frames, seq_len)",
+   "check": {
+    "items": 256,
+    "max_abs_logit_diff": 1.0967254638671875e-05,
+    "same_top1_share": 1.0,
+    "exporter": "torchscript",
+    "file": "checkpoints/step06/rec_s1_v1/sign_rec_rec_s1_v1.onnx",
+    "sha256": "cccacc2829233d036a9f8a24f0efd07638ecd99a57b7d8eabbe6af25dd166e1a",
+    "mb": 9.88,
+    "seconds": 6.4
+   }
+  },
+  "labels_file": "models/step06/sign_rec_labels_v1.json"
+ },
+ "signs_below_50pct": [
+  "arm",
+  "awake",
+  "backyard",
+  "bedroom",
+  "book",
+  "can",
+  "cat",
+  "chin",
+  "dog",
+  "drawer",
+  "fall",
+  "farm",
+  "fast",
+  "garbage",
+  "gift",
+  "girl",
+  "give",
+  "glasswindow",
+  "go",
+  "goose",
+  "grass",
+  "helicopter",
+  "hide",
+  "into",
+  "jacket",
+  "kiss",
+  "listen",
+  "mitten",
+  "mouth",
+  "noisy",
+  "old",
+  "owie",
+  "pen",
+  "pizza",
+  "puzzle",
+  "refrigerator",
+  "ride",
+  "say",
+  "shirt",
+  "sleep",
+  "sleepy",
+  "sun",
+  "there",
+  "tooth",
+  "vacuum",
+  "wait",
+  "wolf",
+  "zipper"
+ ],
+ "demo_signs": {
+  "hello": {
+   "n": 57,
+   "acc": 87.7,
+   "most_confused_with": "pretend",
+   "confused_share": 7.0
+  },
+  "grandma": {
+   "n": 58,
+   "acc": 56.9,
+   "most_confused_with": "mom",
+   "confused_share": 8.6
+  },
+  "dog": {
+   "n": 57,
+   "acc": 47.4,
+   "most_confused_with": "puppy",
+   "confused_share": 8.8
+  },
+  "hungry": {
+   "n": 53,
+   "acc": 67.9,
+   "most_confused_with": "hot",
+   "confused_share": 3.8
+  },
+  "mom": {
+   "n": 56,
+   "acc": 69.6,
+   "most_confused_with": "farm",
+   "confused_share": 7.1
+  },
+  "drink": {
+   "n": 57,
+   "acc": 87.7,
+   "most_confused_with": "alligator",
+   "confused_share": 1.8
+  },
+  "milk": {
+   "n": 53,
+   "acc": 66.0,
+   "most_confused_with": "fast",
+   "confused_share": 9.4
+  },
+  "where": {
+   "n": 57,
+   "acc": 80.7,
+   "most_confused_with": "haveto",
+   "confused_share": 5.3
+  },
+  "minemy": {
+   "n": 57,
+   "acc": 75.4,
+   "most_confused_with": "please",
+   "confused_share": 15.8
+  },
+  "book": {
+   "n": 56,
+   "acc": 39.3,
+   "most_confused_with": "blue",
+   "confused_share": 7.1
+  },
+  "tomorrow": {
+   "n": 53,
+   "acc": 69.8,
+   "most_confused_with": "wake",
+   "confused_share": 9.4
+  },
+  "weus": {
+   "n": 55,
+   "acc": 61.8,
+   "most_confused_with": "arm",
+   "confused_share": 5.5
+  },
+  "go": {
+   "n": 46,
+   "acc": 37.0,
+   "most_confused_with": "outside",
+   "confused_share": 13.0
+  },
+  "store": {
+   "n": 54,
+   "acc": 88.9,
+   "most_confused_with": "cow",
+   "confused_share": 3.7
+  },
+  "water": {
+   "n": 52,
+   "acc": 80.8,
+   "most_confused_with": "balloon",
+   "confused_share": 1.9
+  },
+  "hot": {
+   "n": 52,
+   "acc": 67.3,
+   "most_confused_with": "mad",
+   "confused_share": 7.7
+  },
+  "girl": {
+   "n": 53,
+   "acc": 35.8,
+   "most_confused_with": "store",
+   "confused_share": 11.3
+  },
+  "like": {
+   "n": 52,
+   "acc": 75.0,
+   "most_confused_with": "minemy",
+   "confused_share": 3.8
+  },
+  "pizza": {
+   "n": 62,
+   "acc": 40.3,
+   "most_confused_with": "glasswindow",
+   "confused_share": 6.5
+  },
+  "cat": {
+   "n": 56,
+   "acc": 33.9,
+   "most_confused_with": "kitty",
+   "confused_share": 57.1
+  },
+  "sleep": {
+   "n": 46,
+   "acc": 43.5,
+   "most_confused_with": "nap",
+   "confused_share": 21.7
+  },
+  "bed": {
+   "n": 53,
+   "acc": 66.0,
+   "most_confused_with": "bedroom",
+   "confused_share": 9.4
+  },
+  "please": {
+   "n": 56,
+   "acc": 89.3,
+   "most_confused_with": "after",
+   "confused_share": 1.8
+  },
+  "close": {
+   "n": 58,
+   "acc": 53.4,
+   "most_confused_with": "bee",
+   "confused_share": 8.6
+  },
+  "glasswindow": {
+   "n": 46,
+   "acc": 13.0,
+   "most_confused_with": "tooth",
+   "confused_share": 37.0
+  }
+ }
+}

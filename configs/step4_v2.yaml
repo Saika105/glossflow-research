@@ -1,0 +1,75 @@
+version: v2
+data:
+  everyday_version: v3
+  aslg_strip_prefixes:
+  - X
+  - DESC
+  lowercase_gloss: true
+  val_size: 50
+  max_source_len: 96
+  max_target_len: 96
+train:
+  batch_size: 32
+  grad_accum: 1
+  lr: 5.0e-05
+  weight_decay: 0.01
+  warmup_ratio: 0.05
+  label_smoothing: 0.1
+  epochs: 6
+  early_stopping_patience: 2
+  save_total_limit: 2
+  logging_steps: 10
+eval:
+  num_beams: 4
+  max_new_tokens: 96
+  batch_size: 64
+  bootstrap: 100
+retention:
+  delete_intermediate_checkpoints: true
+smoke:
+  train_items: 640
+  train_steps: 20
+  eval_items: 20
+systems:
+  transformer_scratch:
+    model_id: /home/claude/build/t4/tiny-bart
+    revision: main
+    init: scratch
+    arch:
+      d_model: 32
+      encoder_layers: 1
+      decoder_layers: 1
+      encoder_attention_heads: 2
+      decoder_attention_heads: 2
+      encoder_ffn_dim: 64
+      decoder_ffn_dim: 64
+    train:
+      lr: 0.0005
+      epochs: 2
+  bart_base:
+    model_id: /home/claude/build/t4/tiny-bart
+    revision: main
+    init: pretrained
+    train:
+      lr: 5.0e-05
+      epochs: 2
+  llm_fewshot:
+    type: llm
+    model_id: /home/claude/build/t4/tiny-llm
+    revision: main
+    shots: 8
+    batch_size: 16
+    max_new_tokens: 64
+runs:
+- name: bart_base_s0
+  system: bart_base
+  seed: 0
+- name: transformer_scratch_s0
+  system: transformer_scratch
+  seed: 0
+- name: llm_fewshot
+  system: llm_fewshot
+  seed: 0
+- name: bart_base_s1
+  system: bart_base
+  seed: 1

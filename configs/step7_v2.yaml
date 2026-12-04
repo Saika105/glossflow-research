@@ -1,0 +1,107 @@
+# Step 7 v2 — robustness to sign-recognizer mistakes.
+# Changes vs v1 (see steps/Step07_Robustness.md, version history):
+#  (1) Kneser-Ney discount: default 0.75 vs. estimated per order from our counts (Ney et al. 1994), chosen on dev.
+#  (2) New BART "clean + noisy": the 5 clean everyday copies of Step 5 PLUS 5 noisy copies (1:1, as in
+#      Martucci et al. 2021). Compared on dev with all-clean (Step 5) and all-noisy (Step 7 v1).
+#  The web-app system is chosen on DEV (validation signers): best chrF on LM-rescored input.
+step: step07
+version: v2
+
+data:
+  everyday_version: v3
+  step7_version: v2
+  aslg_strip_prefixes: [X, DESC]
+  lowercase_gloss: true
+  val_size: 500
+  max_source_len: 96
+  max_target_len: 96
+
+step7:
+  draws: 3
+  topk: 10
+  seed: 7
+  holdout_dev: 300
+  noisy_copies: 5
+
+lm:
+  discounts: [0.75, ney]
+  orders: [2, 3]
+  ks: [3, 5, 10]
+  lambdas: [0.1, 0.2, 0.3, 0.5, 0.7, 1.0, 1.5, 2.0]
+
+train:
+  batch_size: 32
+  grad_accum: 1
+  lr: 5.0e-5
+  weight_decay: 0.01
+  warmup_ratio: 0.05
+  label_smoothing: 0.1
+  epochs: 6
+  early_stopping_patience: 2
+  save_total_limit: 2
+  logging_steps: 100
+
+eval:
+  test_sets: [aslg_test, everyday_test_rec_oracle, everyday_test_rec_top1, everyday_test_rec_lm,
+              everyday_dev_rec_oracle, everyday_dev_rec_top1, everyday_dev_rec_lm]
+  num_beams: 4
+  max_new_tokens: 96
+  batch_size: 64
+  bootstrap: 1000
+
+retention:
+  delete_intermediate_checkpoints: true
+
+smoke:
+  train_items: 640
+  train_steps: 20
+  eval_items: 20
+
+report:
+  app_choice: {input: lm, metric: chrf}
+  comparisons:
+    - {base_system: bart_shuffle, base_input: top1, system: bart_shuffle, input: lm}
+    - {base_system: bart_shuffle, base_input: top1, system: bart_noise_v1, input: top1}
+    - {base_system: bart_shuffle, base_input: top1, system: bart_mix, input: top1}
+    - {base_system: bart_shuffle, base_input: lm, system: bart_noise_v1, input: lm}
+    - {base_system: bart_shuffle, base_input: lm, system: bart_mix, input: lm}
+    - {base_system: bart_shuffle, base_input: oracle, system: bart_noise_v1, input: oracle}
+    - {base_system: bart_shuffle, base_input: oracle, system: bart_mix, input: oracle}
+
+systems:
+  bart_shuffle:                 # Step 5 model (all everyday copies clean); re-evaluated, no training
+    init: checkpoint
+    checkpoint: "checkpoints/step05/bart_mix_shuffle_s{seed}_v1/best_checkpoint"
+    label: "BART all clean (Step 5)"
+    color: "#E69F00"
+    eval:
+      test_sets: [everyday_test_rec_oracle, everyday_test_rec_top1, everyday_test_rec_lm,
+                  everyday_dev_rec_oracle, everyday_dev_rec_top1, everyday_dev_rec_lm]
+  bart_noise_v1:                # Step 7 v1 model (all everyday copies noisy); re-evaluated, no training
+    init: checkpoint
+    checkpoint: "checkpoints/step07/bart_noise_s{seed}_v1/best_checkpoint"
+    label: "BART all noisy (Step 7 v1)"
+    color: "#D55E00"
+    eval:
+      test_sets: [everyday_test_rec_oracle, everyday_test_rec_top1, everyday_test_rec_lm,
+                  everyday_dev_rec_oracle, everyday_dev_rec_top1, everyday_dev_rec_lm]
+  bart_mix:                     # NEW: 5 clean + 5 noisy everyday copies (1:1)
+    model_id: facebook/bart-base
+    revision: main
+    init: pretrained
+    label: "BART clean + noisy (v2)"
+    color: "#009E73"
+    data:
+      extra_train: {source: everyday_pool, holdout_dev: 300, copies: 5, shuffled_copies: 4,
+                    noise_file: everyday_pool_noisy_v2.csv, noisy_copies: 5, noisy_shuffled_copies: 4}
+
+runs:                           # re-evaluations first (fast), then the 3 new trainings
+  - {name: bart_shuffle_s0, system: bart_shuffle, seed: 0}
+  - {name: bart_noise_v1_s0, system: bart_noise_v1, seed: 0}
+  - {name: bart_mix_s0, system: bart_mix, seed: 0}
+  - {name: bart_shuffle_s1, system: bart_shuffle, seed: 1}
+  - {name: bart_shuffle_s2, system: bart_shuffle, seed: 2}
+  - {name: bart_noise_v1_s1, system: bart_noise_v1, seed: 1}
+  - {name: bart_noise_v1_s2, system: bart_noise_v1, seed: 2}
+  - {name: bart_mix_s1, system: bart_mix, seed: 1}
+  - {name: bart_mix_s2, system: bart_mix, seed: 2}

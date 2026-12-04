@@ -1,0 +1,18 @@
+# Step 8.2 — BART for the browser (v1): measure greedy vs beam search, and the ONNX (fp32 / 8-bit) export.
+step: step08
+version: v1
+bart:
+  step7_run: bart_shuffle        # Step 7 v2 name of the Step 5 "all clean" model
+  seed: 0                        # chosen on dev in Step 8.1
+  checkpoint: "checkpoints/step05/bart_mix_shuffle_s{seed}_v1/best_checkpoint"
+  num_beams: 4                   # Step 7 setting
+  max_new_tokens: 96
+  max_source_len: 96
+  batch_size: 32
+export:
+  dir: exports/step08/bart_web_v1/bart_web
+  optimum: "optimum-onnx[onnxruntime]==0.1.0"     # needs transformers 4.57 -> separate environment
+js:
+  transformers_js_version: "4.3.2"
+  dtypes: [fp32, q8, q8enc_fp32dec]   # full precision; 8-bit; 8-bit encoder + full decoder
+bootstrap: 1000

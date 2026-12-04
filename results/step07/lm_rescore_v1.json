@@ -1,0 +1,315 @@
+{
+ "version": "v1",
+ "script": "v1",
+ "lm_training_sentences": 2774,
+ "vocab": 250,
+ "perplexity": {
+  "1-gram": {
+   "train": 54.99,
+   "dev": 57.64,
+   "test": 62.78
+  },
+  "2-gram": {
+   "train": 20.88,
+   "dev": 32.63,
+   "test": 32.29
+  },
+  "3-gram": {
+   "train": 10.88,
+   "dev": 30.64,
+   "test": 30.96
+  },
+  "uniform (no LM)": {
+   "train": 251,
+   "dev": 251,
+   "test": 251
+  }
+ },
+ "dev_top1_ser": 37.35,
+ "chosen": {
+  "order": 2,
+  "k": 10,
+  "lambda": 1.0,
+  "dev_ser": 27.432
+ },
+ "test": {
+  "ser_top1_mean": 35.65,
+  "ser_lm_mean": 25.1,
+  "sentences_right_top1_mean": 23.46,
+  "sentences_right_lm_mean": 36.05,
+  "per_draw": [
+   {
+    "draw": 0,
+    "ser_top1": 35.94,
+    "ser_lm": 24.9,
+    "sentences_right_top1": 20.37,
+    "sentences_right_lm": 36.67,
+    "lm_fixed_signs": 125,
+    "lm_broke_signs": 12
+   },
+   {
+    "draw": 1,
+    "ser_top1": 36.04,
+    "ser_lm": 25.98,
+    "sentences_right_top1": 23.7,
+    "sentences_right_lm": 33.33,
+    "lm_fixed_signs": 117,
+    "lm_broke_signs": 14
+   },
+   {
+    "draw": 2,
+    "ser_top1": 34.96,
+    "ser_lm": 24.41,
+    "sentences_right_top1": 26.3,
+    "sentences_right_lm": 38.15,
+    "lm_fixed_signs": 119,
+    "lm_broke_signs": 11
+   }
+  ]
+ },
+ "examples_fixed": [
+  {
+   "item_id": "E0004",
+   "gloss_true": "CAT LOOK BIRD",
+   "english": "The cat is looking at a bird.",
+   "everyday_test_rec_lm": "CAT LOOK BIRD",
+   "everyday_test_rec_top1": "KITTY LOOK BIRD"
+  },
+  {
+   "item_id": "E0009",
+   "gloss_true": "WHO SAY HE-SHE-IT",
+   "english": "Who said it?",
+   "everyday_test_rec_lm": "WHO SAY HE-SHE-IT",
+   "everyday_test_rec_top1": "WHO CHIN CARROT"
+  },
+  {
+   "item_id": "E0011",
+   "gloss_true": "WE HAVE NO TIME FOR THAT",
+   "english": "We have no time for that.",
+   "everyday_test_rec_lm": "WE HAVE NO TIME FOR THAT",
+   "everyday_test_rec_top1": "WE CHILD NO TIME FOR THAT"
+  },
+  {
+   "item_id": "E0027",
+   "gloss_true": "MY HORSE LIKE APPLE",
+   "english": "My horse likes apples.",
+   "everyday_test_rec_lm": "MY HORSE LIKE APPLE",
+   "everyday_test_rec_top1": "HAPPY HORSE LIKE APPLE"
+  },
+  {
+   "item_id": "E0057",
+   "gloss_true": "HE-SHE-IT WAIT OUTSIDE ROOM",
+   "english": "She's waiting outside the room.",
+   "everyday_test_rec_lm": "HE-SHE-IT WAIT OUTSIDE ROOM",
+   "everyday_test_rec_top1": "HE-SHE-IT WHY OUTSIDE ON"
+  },
+  {
+   "item_id": "E0060",
+   "gloss_true": "WE OPEN GIFT",
+   "english": "We opened the gifts.",
+   "everyday_test_rec_lm": "WE OPEN GIFT",
+   "everyday_test_rec_top1": "WE SHIRT GIFT"
+  },
+  {
+   "item_id": "E0063",
+   "gloss_true": "NOT THERE",
+   "english": "Not in there.",
+   "everyday_test_rec_lm": "NOT THERE",
+   "everyday_test_rec_top1": "NOT TOOTHBRUSH"
+  },
+  {
+   "item_id": "E0070",
+   "gloss_true": "THANK-YOU FOR LOOK AFTER MY CHILD",
+   "english": "Thank you for looking after my children.",
+   "everyday_test_rec_lm": "THANK-YOU FOR LOOK AFTER MY CHILD",
+   "everyday_test_rec_top1": "THANK-YOU FOR LOOK AFTER PLEASE CHILD"
+  }
+ ],
+ "examples_broken": [
+  {
+   "item_id": "E0053",
+   "gloss_true": "CHAIR EMPTY",
+   "english": "The chair is empty.",
+   "everyday_test_rec_lm": "WHERE EMPTY",
+   "everyday_test_rec_top1": "CHAIR EMPTY"
+  },
+  {
+   "item_id": "E0180",
+   "gloss_true": "BOAT CLEAN",
+   "english": "The boat was clean.",
+   "everyday_test_rec_lm": "THERE CLEAN",
+   "everyday_test_rec_top1": "BOAT CLEAN"
+  }
+ ],
+ "meta": {
+  "config": {
+   "step": "step07",
+   "version": "v1",
+   "data": {
+    "everyday_version": "v3",
+    "step7_version": "v1",
+    "aslg_strip_prefixes": [
+     "X",
+     "DESC"
+    ],
+    "lowercase_gloss": true,
+    "val_size": 500,
+    "max_source_len": 96,
+    "max_target_len": 96
+   },
+   "step7": {
+    "draws": 3,
+    "topk": 10,
+    "seed": 7,
+    "holdout_dev": 300,
+    "noisy_copies": 5
+   },
+   "lm": {
+    "discount": 0.75,
+    "orders": [
+     2,
+     3
+    ],
+    "ks": [
+     3,
+     5,
+     10
+    ],
+    "lambdas": [
+     0.1,
+     0.2,
+     0.3,
+     0.5,
+     0.7,
+     1.0,
+     1.5,
+     2.0
+    ]
+   },
+   "train": {
+    "batch_size": 32,
+    "grad_accum": 1,
+    "lr": 5e-05,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.05,
+    "label_smoothing": 0.1,
+    "epochs": 6,
+    "early_stopping_patience": 2,
+    "save_total_limit": 2,
+    "logging_steps": 100
+   },
+   "eval": {
+    "test_sets": [
+     "aslg_test",
+     "everyday_test_rec_oracle",
+     "everyday_test_rec_top1",
+     "everyday_test_rec_lm"
+    ],
+    "num_beams": 4,
+    "max_new_tokens": 96,
+    "batch_size": 64,
+    "bootstrap": 1000
+   },
+   "retention": {
+    "delete_intermediate_checkpoints": true
+   },
+   "smoke": {
+    "train_items": 640,
+    "train_steps": 20,
+    "eval_items": 20
+   },
+   "report": {
+    "baseline": {
+     "system": "bart_shuffle",
+     "input": "everyday_test_rec_top1"
+    }
+   },
+   "systems": {
+    "bart_shuffle": {
+     "init": "checkpoint",
+     "checkpoint": "checkpoints/step05/bart_mix_shuffle_s{seed}_v1/best_checkpoint",
+     "label": "BART (Step 5: rules + shuffle)",
+     "color": "#E69F00"
+    },
+    "bart_noise": {
+     "model_id": "facebook/bart-base",
+     "revision": "main",
+     "init": "pretrained",
+     "label": "BART + recognizer noise",
+     "color": "#D55E00",
+     "data": {
+      "extra_train": {
+       "source": "everyday_pool",
+       "holdout_dev": 300,
+       "copies": 5,
+       "shuffled_copies": 4,
+       "noise_file": "everyday_pool_noisy_v1.csv"
+      }
+     }
+    }
+   },
+   "runs": [
+    {
+     "name": "bart_shuffle_s0",
+     "system": "bart_shuffle",
+     "seed": 0
+    },
+    {
+     "name": "bart_noise_s0",
+     "system": "bart_noise",
+     "seed": 0
+    },
+    {
+     "name": "bart_shuffle_s1",
+     "system": "bart_shuffle",
+     "seed": 1
+    },
+    {
+     "name": "bart_shuffle_s2",
+     "system": "bart_shuffle",
+     "seed": 2
+    },
+    {
+     "name": "bart_noise_s1",
+     "system": "bart_noise",
+     "seed": 1
+    },
+    {
+     "name": "bart_noise_s2",
+     "system": "bart_noise",
+     "seed": 2
+    }
+   ]
+  },
+  "seed": null,
+  "libraries": {
+   "python": "3.13.16",
+   "torch": "2.11.0+cu130",
+   "transformers": "5.23.0",
+   "accelerate": "1.16.0",
+   "sacrebleu": "2.6.0",
+   "rouge_score": "?",
+   "nltk": "3.9.1",
+   "pandas": "2.3.3",
+   "numpy": "2.1.3",
+   "pyarrow": "23.0.1",
+   "onnx": "1.23.2",
+   "onnxruntime": null
+  },
+  "gpu": {
+   "cuda": true,
+   "name": "Tesla T4",
+   "total_gb": 15.64,
+   "free_gb": 15.53,
+   "capability": "7.5",
+   "bf16_native": false,
+   "bf16_reported_by_torch": true
+  },
+  "hostname": "283540a89d1d",
+  "common_version": "v4",
+  "inputs_sha256": {
+   "step07_lattices_v1.jsonl": "8ce92ee7d1b7c146cc8205215f8b116048c3e5965b7940396285ffa195ceb921"
+  },
+  "time": "2026-11-20 09:41:11"
+ }
+}

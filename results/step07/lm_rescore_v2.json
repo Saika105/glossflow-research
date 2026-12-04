@@ -1,0 +1,461 @@
+{
+ "version": "v2",
+ "script": "v2",
+ "lm_training_sentences": 2774,
+ "vocab": 250,
+ "perplexity": {
+  "1-gram, D=0.75": {
+   "train": 54.99,
+   "dev": 57.64,
+   "test": 62.78
+  },
+  "2-gram, D=0.75": {
+   "train": 20.88,
+   "dev": 32.63,
+   "test": 32.29
+  },
+  "3-gram, D=0.75": {
+   "train": 10.88,
+   "dev": 30.64,
+   "test": 30.96
+  },
+  "1-gram, D=ney": {
+   "train": 54.97,
+   "dev": 57.7,
+   "test": 62.76
+  },
+  "2-gram, D=ney": {
+   "train": 20.09,
+   "dev": 32.76,
+   "test": 32.2
+  },
+  "3-gram, D=ney": {
+   "train": 11.17,
+   "dev": 30.64,
+   "test": 30.81
+  },
+  "uniform (no LM)": {
+   "train": 251,
+   "dev": 251,
+   "test": 251
+  }
+ },
+ "ney_discounts": {
+  "1-gram": {
+   "order 1": 0.4194
+  },
+  "2-gram": {
+   "order 1": 0.4,
+   "order 2": 0.6486
+  },
+  "3-gram": {
+   "order 1": 0.4,
+   "order 2": 0.689,
+   "order 3": 0.783
+  }
+ },
+ "best_per_discount_on_dev": {
+  "0.75": {
+   "discount": "0.75",
+   "order": 2,
+   "k": 10,
+   "lambda": 1.0,
+   "dev_ser": 27.432
+  },
+  "ney": {
+   "discount": "ney",
+   "order": 2,
+   "k": 10,
+   "lambda": 1.0,
+   "dev_ser": 27.335
+  }
+ },
+ "dev_top1_ser": 37.35,
+ "chosen": {
+  "discount": "ney",
+  "order": 2,
+  "k": 10,
+  "lambda": 1.0,
+  "dev_ser": 27.335
+ },
+ "test": {
+  "ser_top1_mean": 35.65,
+  "ser_lm_mean": 24.9,
+  "sentences_right_top1_mean": 23.46,
+  "sentences_right_lm_mean": 36.3,
+  "per_draw": [
+   {
+    "draw": 0,
+    "ser_top1": 35.94,
+    "ser_lm": 24.9,
+    "sentences_right_top1": 20.37,
+    "sentences_right_lm": 36.67,
+    "lm_fixed_signs": 127,
+    "lm_broke_signs": 14
+   },
+   {
+    "draw": 1,
+    "ser_top1": 36.04,
+    "ser_lm": 25.59,
+    "sentences_right_top1": 23.7,
+    "sentences_right_lm": 33.7,
+    "lm_fixed_signs": 121,
+    "lm_broke_signs": 14
+   },
+   {
+    "draw": 2,
+    "ser_top1": 34.96,
+    "ser_lm": 24.22,
+    "sentences_right_top1": 26.3,
+    "sentences_right_lm": 38.52,
+    "lm_fixed_signs": 122,
+    "lm_broke_signs": 12
+   }
+  ]
+ },
+ "examples_fixed": [
+  {
+   "item_id": "E0004",
+   "gloss_true": "CAT LOOK BIRD",
+   "english": "The cat is looking at a bird.",
+   "everyday_test_rec_lm": "CAT LOOK BIRD",
+   "everyday_test_rec_top1": "KITTY LOOK BIRD"
+  },
+  {
+   "item_id": "E0005",
+   "gloss_true": "THANK-YOU FOR PIZZA",
+   "english": "Thanks for the pizza.",
+   "everyday_test_rec_lm": "THANK-YOU FOR PIZZA",
+   "everyday_test_rec_top1": "THANK-YOU FOR WHERE"
+  },
+  {
+   "item_id": "E0009",
+   "gloss_true": "WHO SAY HE-SHE-IT",
+   "english": "Who said it?",
+   "everyday_test_rec_lm": "WHO SAY HE-SHE-IT",
+   "everyday_test_rec_top1": "WHO CHIN CARROT"
+  },
+  {
+   "item_id": "E0011",
+   "gloss_true": "WE HAVE NO TIME FOR THAT",
+   "english": "We have no time for that.",
+   "everyday_test_rec_lm": "WE HAVE NO TIME FOR THAT",
+   "everyday_test_rec_top1": "WE CHILD NO TIME FOR THAT"
+  },
+  {
+   "item_id": "E0027",
+   "gloss_true": "MY HORSE LIKE APPLE",
+   "english": "My horse likes apples.",
+   "everyday_test_rec_lm": "MY HORSE LIKE APPLE",
+   "everyday_test_rec_top1": "HAPPY HORSE LIKE APPLE"
+  },
+  {
+   "item_id": "E0057",
+   "gloss_true": "HE-SHE-IT WAIT OUTSIDE ROOM",
+   "english": "She's waiting outside the room.",
+   "everyday_test_rec_lm": "HE-SHE-IT WAIT OUTSIDE ROOM",
+   "everyday_test_rec_top1": "HE-SHE-IT WHY OUTSIDE ON"
+  },
+  {
+   "item_id": "E0060",
+   "gloss_true": "WE OPEN GIFT",
+   "english": "We opened the gifts.",
+   "everyday_test_rec_lm": "WE OPEN GIFT",
+   "everyday_test_rec_top1": "WE SHIRT GIFT"
+  },
+  {
+   "item_id": "E0063",
+   "gloss_true": "NOT THERE",
+   "english": "Not in there.",
+   "everyday_test_rec_lm": "NOT THERE",
+   "everyday_test_rec_top1": "NOT TOOTHBRUSH"
+  }
+ ],
+ "examples_broken": [
+  {
+   "item_id": "E0043",
+   "gloss_true": "OWL CUTE",
+   "english": "Owls are cute.",
+   "everyday_test_rec_lm": "BOY CUTE",
+   "everyday_test_rec_top1": "OWL CUTE"
+  },
+  {
+   "item_id": "E0072",
+   "gloss_true": "TABLE EMPTY",
+   "english": "The tables are empty.",
+   "everyday_test_rec_lm": "HE-SHE-IT HOT",
+   "everyday_test_rec_top1": "TABLE EMPTY"
+  },
+  {
+   "item_id": "E0230",
+   "gloss_true": "WE TOUCH HE-SHE-IT",
+   "english": "We touched it.",
+   "everyday_test_rec_lm": "HE-SHE-IT TOUCH HE-SHE-IT",
+   "everyday_test_rec_top1": "WE TOUCH HE-SHE-IT"
+  }
+ ],
+ "meta": {
+  "config": {
+   "step": "step07",
+   "version": "v2",
+   "data": {
+    "everyday_version": "v3",
+    "step7_version": "v2",
+    "aslg_strip_prefixes": [
+     "X",
+     "DESC"
+    ],
+    "lowercase_gloss": true,
+    "val_size": 500,
+    "max_source_len": 96,
+    "max_target_len": 96
+   },
+   "step7": {
+    "draws": 3,
+    "topk": 10,
+    "seed": 7,
+    "holdout_dev": 300,
+    "noisy_copies": 5
+   },
+   "lm": {
+    "discounts": [
+     0.75,
+     "ney"
+    ],
+    "orders": [
+     2,
+     3
+    ],
+    "ks": [
+     3,
+     5,
+     10
+    ],
+    "lambdas": [
+     0.1,
+     0.2,
+     0.3,
+     0.5,
+     0.7,
+     1.0,
+     1.5,
+     2.0
+    ]
+   },
+   "train": {
+    "batch_size": 32,
+    "grad_accum": 1,
+    "lr": 5e-05,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.05,
+    "label_smoothing": 0.1,
+    "epochs": 6,
+    "early_stopping_patience": 2,
+    "save_total_limit": 2,
+    "logging_steps": 100
+   },
+   "eval": {
+    "test_sets": [
+     "aslg_test",
+     "everyday_test_rec_oracle",
+     "everyday_test_rec_top1",
+     "everyday_test_rec_lm",
+     "everyday_dev_rec_oracle",
+     "everyday_dev_rec_top1",
+     "everyday_dev_rec_lm"
+    ],
+    "num_beams": 4,
+    "max_new_tokens": 96,
+    "batch_size": 64,
+    "bootstrap": 1000
+   },
+   "retention": {
+    "delete_intermediate_checkpoints": true
+   },
+   "smoke": {
+    "train_items": 640,
+    "train_steps": 20,
+    "eval_items": 20
+   },
+   "report": {
+    "app_choice": {
+     "input": "lm",
+     "metric": "chrf"
+    },
+    "comparisons": [
+     {
+      "base_system": "bart_shuffle",
+      "base_input": "top1",
+      "system": "bart_shuffle",
+      "input": "lm"
+     },
+     {
+      "base_system": "bart_shuffle",
+      "base_input": "top1",
+      "system": "bart_noise_v1",
+      "input": "top1"
+     },
+     {
+      "base_system": "bart_shuffle",
+      "base_input": "top1",
+      "system": "bart_mix",
+      "input": "top1"
+     },
+     {
+      "base_system": "bart_shuffle",
+      "base_input": "lm",
+      "system": "bart_noise_v1",
+      "input": "lm"
+     },
+     {
+      "base_system": "bart_shuffle",
+      "base_input": "lm",
+      "system": "bart_mix",
+      "input": "lm"
+     },
+     {
+      "base_system": "bart_shuffle",
+      "base_input": "oracle",
+      "system": "bart_noise_v1",
+      "input": "oracle"
+     },
+     {
+      "base_system": "bart_shuffle",
+      "base_input": "oracle",
+      "system": "bart_mix",
+      "input": "oracle"
+     }
+    ]
+   },
+   "systems": {
+    "bart_shuffle": {
+     "init": "checkpoint",
+     "checkpoint": "checkpoints/step05/bart_mix_shuffle_s{seed}_v1/best_checkpoint",
+     "label": "BART all clean (Step 5)",
+     "color": "#E69F00",
+     "eval": {
+      "test_sets": [
+       "everyday_test_rec_oracle",
+       "everyday_test_rec_top1",
+       "everyday_test_rec_lm",
+       "everyday_dev_rec_oracle",
+       "everyday_dev_rec_top1",
+       "everyday_dev_rec_lm"
+      ]
+     }
+    },
+    "bart_noise_v1": {
+     "init": "checkpoint",
+     "checkpoint": "checkpoints/step07/bart_noise_s{seed}_v1/best_checkpoint",
+     "label": "BART all noisy (Step 7 v1)",
+     "color": "#D55E00",
+     "eval": {
+      "test_sets": [
+       "everyday_test_rec_oracle",
+       "everyday_test_rec_top1",
+       "everyday_test_rec_lm",
+       "everyday_dev_rec_oracle",
+       "everyday_dev_rec_top1",
+       "everyday_dev_rec_lm"
+      ]
+     }
+    },
+    "bart_mix": {
+     "model_id": "facebook/bart-base",
+     "revision": "main",
+     "init": "pretrained",
+     "label": "BART clean + noisy (v2)",
+     "color": "#009E73",
+     "data": {
+      "extra_train": {
+       "source": "everyday_pool",
+       "holdout_dev": 300,
+       "copies": 5,
+       "shuffled_copies": 4,
+       "noise_file": "everyday_pool_noisy_v2.csv",
+       "noisy_copies": 5,
+       "noisy_shuffled_copies": 4
+      }
+     }
+    }
+   },
+   "runs": [
+    {
+     "name": "bart_shuffle_s0",
+     "system": "bart_shuffle",
+     "seed": 0
+    },
+    {
+     "name": "bart_noise_v1_s0",
+     "system": "bart_noise_v1",
+     "seed": 0
+    },
+    {
+     "name": "bart_mix_s0",
+     "system": "bart_mix",
+     "seed": 0
+    },
+    {
+     "name": "bart_shuffle_s1",
+     "system": "bart_shuffle",
+     "seed": 1
+    },
+    {
+     "name": "bart_shuffle_s2",
+     "system": "bart_shuffle",
+     "seed": 2
+    },
+    {
+     "name": "bart_noise_v1_s1",
+     "system": "bart_noise_v1",
+     "seed": 1
+    },
+    {
+     "name": "bart_noise_v1_s2",
+     "system": "bart_noise_v1",
+     "seed": 2
+    },
+    {
+     "name": "bart_mix_s1",
+     "system": "bart_mix",
+     "seed": 1
+    },
+    {
+     "name": "bart_mix_s2",
+     "system": "bart_mix",
+     "seed": 2
+    }
+   ]
+  },
+  "seed": null,
+  "libraries": {
+   "python": "3.13.16",
+   "torch": "2.11.0+cu130",
+   "transformers": "5.23.0",
+   "accelerate": "1.16.0",
+   "sacrebleu": "2.6.0",
+   "rouge_score": "?",
+   "nltk": "3.9.1",
+   "pandas": "2.3.3",
+   "numpy": "2.1.3",
+   "pyarrow": "23.0.1",
+   "onnx": "1.23.2",
+   "onnxruntime": null
+  },
+  "gpu": {
+   "cuda": true,
+   "name": "Tesla T4",
+   "total_gb": 15.64,
+   "free_gb": 15.53,
+   "capability": "7.5",
+   "bf16_native": false,
+   "bf16_reported_by_torch": true
+  },
+  "hostname": "2b6e6eb2826b",
+  "common_version": "v4",
+  "inputs_sha256": {
+   "step07_lattices_v2.jsonl": "8ce92ee7d1b7c146cc8205215f8b116048c3e5965b7940396285ffa195ceb921"
+  },
+  "time": "2026-11-20 14:21:33"
+ }
+}
