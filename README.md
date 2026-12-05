@@ -7,6 +7,8 @@ project at ULAB (Fall 2026, course teacher Raihan Kibria).
 - **Models:** https://huggingface.co/saika105/asl-sign-to-english-assets
 - **Full report:** [`GlossFlow_Report_v11.md`](GlossFlow_Report_v11.md) (start here)
 
+**Navigation:** [`NAVIGATION_v1.md`](NAVIGATION_v1.md): which notebook made which tables, figures and results.
+
 ## What is where
 | Folder / file | What |
 |---|---|
