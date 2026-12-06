@@ -14,7 +14,7 @@ Team: Saika Mehnaz Khan, Jeem, Mayesha *(add full names and IDs)*
 > Every number comes from our own measured result files; the file it comes from is named next to it.
 > **This file is also the slide guide.** Wherever a slide belongs, a block **🎞 Slide N** shows exactly what goes on
 > it: the goal, the text, the figure (shown as it will look), what the presenter says, and a design tip.
-> 18 slides + 1 backup, about 15–17 minutes. Appendix A has answers for likely questions.
+> 19 slides + 1 backup, about 16–18 minutes. Appendix A has answers for likely presentation questions; Appendix B has viva answers on metrics and datasets.
 > Section 13 lists every figure and table in one place, with its file path and where to use it.
 > The figures from the notebooks are shown inside the report (Figures 1–9); they load from `results/figures/`.
 
@@ -32,13 +32,14 @@ Team: Saika Mehnaz Khan, Jeem, Mayesha *(add full names and IDs)*
 | 9 | Method 3: recogniser + language model | Architecture + LM tuning | 1:15 |
 | 10 | Evaluation metrics | — | 0:45 |
 | 11 | Results 1: domain gap closed | Step 4 + Step 5 figures | 1:00 |
-| 12 | Results 2: recogniser + LM | Translation (Step 7) | 1:00 |
-| 13 | Results 3: what the LM does | Examples table | 0:45 |
-| 14 | Results 4: training and validation curves | Step 4, 5, 6 training curves | 1:00 |
-| 15 | Live demo | Jeem's video | 2:00 |
-| 16 | Conclusion | — | 0:45 |
-| 17 | Limitations and suggestions | — | 0:45 |
-| 18 | Use cases and benefit to society | Use case diagram | 0:45 |
+| 12 | Results 2: recogniser precision, recall, F1 | Confusion matrix + precision/recall | 1:15 |
+| 13 | Results 3: recogniser + LM | Translation (Step 7) | 1:00 |
+| 14 | Results 4: what the LM does | Examples table | 0:45 |
+| 15 | Results 5: training and validation curves | Step 4, 5, 6 training curves | 1:00 |
+| 16 | Live demo | Jeem's video | 2:00 |
+| 17 | Conclusion | — | 0:45 |
+| 18 | Limitations and suggestions | — | 0:45 |
+| 19 | Use cases and benefit to society | Use case diagram | 0:45 |
 | B | Backup: connection to NLP topics | — | if asked |
 
 Still to add (marked 📌 where they go): the system architecture diagram, the use case diagram, a screenshot of the app, and a screenshot of the labelling page.
@@ -184,7 +185,7 @@ situations."
 
 
 ![Figure 1. BLEU-4 on formal ASLG-PC12 vs everyday sentences, per system (Step 4)](results/figures/step04_fig1_domain_gap_v2.png)
-*Figure 1 (also in section 8.1): the domain gap we measured.*
+*Figure 1. The domain gap (Step 4).* Each colour is one system: **orange-red** = Transformer trained from scratch, **blue** = BART-base fine-tuned, **green** = Qwen2.5-1.5B LLM with 8 examples. For each system, the **dark bar** is BLEU-4 on the formal ASLG-PC12 test set and the **light (faded) bar** is BLEU-4 on our everyday test set. The black lines on top are the standard deviation over 3 seeds (the LLM ran once). Both trained models fall sharply from the dark to the light bar (BART 89.0 → 17.4); the LLM is the only system that is better on everyday sentences (58.3 → 28.2). — `results/figures/step04_fig1_domain_gap_v2.png`
 
 
 #### 🎞 Slide 4: Status of current techniques
@@ -202,6 +203,7 @@ situations."
 **Figure:** our measurement of problem 2 (Step 4).
 
 ![BLEU-4 on formal ASLG-PC12 vs everyday sentences](results/figures/step04_fig1_domain_gap_v2.png)
+*Figure 1. The domain gap (Step 4).* Each colour is one system: **orange-red** = Transformer trained from scratch, **blue** = BART-base fine-tuned, **green** = Qwen2.5-1.5B LLM with 8 examples. For each system, the **dark bar** is BLEU-4 on the formal ASLG-PC12 test set and the **light (faded) bar** is BLEU-4 on our everyday test set. The black lines on top are the standard deviation over 3 seeds (the LLM ran once). Both trained models fall sharply from the dark to the light bar (BART 89.0 → 17.4); the LLM is the only system that is better on everyday sentences (58.3 → 28.2). — `results/figures/step04_fig1_domain_gap_v2.png`
 
 **Say:** "There are two ways to build such a system. The cascaded way, which we follow, splits the job into
 recognising signs and translating them, and it worked much better in the literature. Our base paper showed that
@@ -537,6 +539,7 @@ were wrong, mostly because of word senses no rule can see. Only the correct ones
 **Figure:** everyday BLEU-4 with English order vs shuffled order (Step 5).
 
 ![Everyday BLEU-4: English order vs shuffled order](results/figures/step05_fig1_everyday_v1.png)
+*Figure 3. Everyday BLEU-4 with signs in English order vs shuffled (Step 5).* Each colour is one system: **blue** = BART trained on ASLG only, **pink** = BART + everyday data (rules), **orange** = BART + everyday data with shuffled order (**the model used in the app**), **green** = Qwen2.5 LLM. For each system, the **solid bar** is the everyday test with signs in English order and the **faded bar** the same sentences with the signs shuffled. Black lines = standard deviation over 3 seeds. Pink is highest in English order (68.8) but collapses when the order changes (6.4); orange is the only system that stays high on shuffled signs (53.4). — `results/figures/step05_fig1_everyday_v1.png`
 
 **Say:** "We always measured before changing anything. Our first training run would have taken 30 hours, because
 the graphics card only imitated a 16-bit number format; switching formats made it ten times faster. The first fix
@@ -568,7 +571,7 @@ sign from one of the 3 unseen test signers was picked, and the recogniser's real
 sentence was done with 3 random draws (270 × 3 = 810 sentences).
 
 ![Figure 6. Dev sign error rate for each number of candidates k and LM weight λ (Step 7)](results/figures/step07_fig1_lm_tuning_v2.png)
-*Figure 6. Dev sign error rate for each number of candidates k and LM weight λ (Step 7)* — `results/figures/step07_fig1_lm_tuning_v2.png`
+*Figure 6. Choosing the language-model settings on the development set (Step 7).* The y-axis is the sign error rate on the development set (lower is better); the x-axis is the language-model weight λ. The colours are the number of recogniser candidates k: **light blue** = 3, **dark blue** = 5, **green** = 10. **Solid lines** use the discount estimated with Ney's formula, **dashed lines** the default 0.75; they are almost the same. The **grey dotted line** at the top is the recogniser alone (about 37%). The **orange dot** is the chosen setting: k = 10, λ = 1.0, Ney discount (about 27%). A small λ gives the language model too little say; a large λ lets it overrule correct signs. — `results/figures/step07_fig1_lm_tuning_v2.png`
 
 #### 🎞 Slide 9: Method 3: recogniser + language model
 **Goal:** how we made the translation robust to recognition mistakes, our main NLP contribution.
@@ -585,6 +588,7 @@ sentence was done with 3 random draws (270 × 3 = 810 sentences).
 > 📌 **Add the system architecture diagram here.** (file: `results/figures/system_architecture_v1.png`)
 
 ![Dev sign error rate for each k and λ](results/figures/step07_fig1_lm_tuning_v2.png)
+*Figure 6. Choosing the language-model settings on the development set (Step 7).* The y-axis is the sign error rate on the development set (lower is better); the x-axis is the language-model weight λ. The colours are the number of recogniser candidates k: **light blue** = 3, **dark blue** = 5, **green** = 10. **Solid lines** use the discount estimated with Ney's formula, **dashed lines** the default 0.75; they are almost the same. The **grey dotted line** at the top is the recogniser alone (about 37%). The **orange dot** is the chosen setting: k = 10, λ = 1.0, Ney discount (about 27%). A small λ gives the language model too little say; a large λ lets it overrule correct signs. — `results/figures/step07_fig1_lm_tuning_v2.png`
 
 **Say:** "The recogniser is right first time about two times in three, but its mistakes are mostly near-identical
 signs, like CAT and KITTY. The right sign is usually among its top ten guesses. So we let a language model use the
@@ -675,10 +679,10 @@ when the paired bootstrap test says it is significant, so that one lucky run can
 > Optional: `step04_fig2_by_length_v2.png`. Training curves: section 8.5.
 
 ![Figure 1. BLEU-4 on formal ASLG-PC12 vs everyday sentences, per system (Step 4)](results/figures/step04_fig1_domain_gap_v2.png)
-*Figure 1. BLEU-4 on formal ASLG-PC12 vs everyday sentences, per system (Step 4)* — `results/figures/step04_fig1_domain_gap_v2.png`
+*Figure 1. The domain gap (Step 4).* Each colour is one system: **orange-red** = Transformer trained from scratch, **blue** = BART-base fine-tuned, **green** = Qwen2.5-1.5B LLM with 8 examples. For each system, the **dark bar** is BLEU-4 on the formal ASLG-PC12 test set and the **light (faded) bar** is BLEU-4 on our everyday test set. The black lines on top are the standard deviation over 3 seeds (the LLM ran once). Both trained models fall sharply from the dark to the light bar (BART 89.0 → 17.4); the LLM is the only system that is better on everyday sentences (58.3 → 28.2). — `results/figures/step04_fig1_domain_gap_v2.png`
 
 ![Figure 2. Everyday BLEU-4 by number of signs (Step 4)](results/figures/step04_fig2_by_length_v2.png)
-*Figure 2. Everyday BLEU-4 by number of signs (Step 4)* — `results/figures/step04_fig2_by_length_v2.png`
+*Figure 2. Everyday BLEU-4 by sentence length (Step 4).* The x-axis is the number of signs in the gloss, the y-axis BLEU-4 on the everyday test set; one line per system, in the same colours as Figure 1 (orange-red = Transformer, blue = BART, green = Qwen). Error bars = standard deviation over seeds. Short glosses are the hardest for every system: all score 4 BLEU-4 or less on 2-sign items. — `results/figures/step04_fig2_by_length_v2.png`
 
 
 ### 8.2 Closing the gap with everyday data (Step 5)
@@ -705,7 +709,7 @@ when the paired bootstrap test says it is significant, so that one lucky run can
 > system). Training curves: section 8.5. Paired tests: `step05_table2_paired_v1.md`.
 
 ![Figure 3. Everyday BLEU-4 with signs in English order vs shuffled order, per system (Step 5)](results/figures/step05_fig1_everyday_v1.png)
-*Figure 3. Everyday BLEU-4 with signs in English order vs shuffled order, per system (Step 5)* — `results/figures/step05_fig1_everyday_v1.png`
+*Figure 3. Everyday BLEU-4 with signs in English order vs shuffled (Step 5).* Each colour is one system: **blue** = BART trained on ASLG only, **pink** = BART + everyday data (rules), **orange** = BART + everyday data with shuffled order (**the model used in the app**), **green** = Qwen2.5 LLM. For each system, the **solid bar** is the everyday test with signs in English order and the **faded bar** the same sentences with the signs shuffled. Black lines = standard deviation over 3 seeds. Pink is highest in English order (68.8) but collapses when the order changes (6.4); orange is the only system that stays high on shuffled signs (53.4). — `results/figures/step05_fig1_everyday_v1.png`
 
 
 #### 🎞 Slide 11: Results 1: the domain gap, and closing it
@@ -726,8 +730,10 @@ when the paired bootstrap test says it is significant, so that one lucky run can
 **Figures**
 
 ![BLEU-4 on formal vs everyday](results/figures/step04_fig1_domain_gap_v2.png)
+*Figure 1. The domain gap (Step 4).* Each colour is one system: **orange-red** = Transformer trained from scratch, **blue** = BART-base fine-tuned, **green** = Qwen2.5-1.5B LLM with 8 examples. For each system, the **dark bar** is BLEU-4 on the formal ASLG-PC12 test set and the **light (faded) bar** is BLEU-4 on our everyday test set. The black lines on top are the standard deviation over 3 seeds (the LLM ran once). Both trained models fall sharply from the dark to the light bar (BART 89.0 → 17.4); the LLM is the only system that is better on everyday sentences (58.3 → 28.2). — `results/figures/step04_fig1_domain_gap_v2.png`
 
 ![Everyday BLEU-4: English order vs shuffled order](results/figures/step05_fig1_everyday_v1.png)
+*Figure 3. Everyday BLEU-4 with signs in English order vs shuffled (Step 5).* Each colour is one system: **blue** = BART trained on ASLG only, **pink** = BART + everyday data (rules), **orange** = BART + everyday data with shuffled order (**the model used in the app**), **green** = Qwen2.5 LLM. For each system, the **solid bar** is the everyday test with signs in English order and the **faded bar** the same sentences with the signs shuffled. Black lines = standard deviation over 3 seeds. Pink is highest in English order (68.8) but collapses when the order changes (6.4); orange is the only system that stays high on shuffled signs (53.4). — `results/figures/step05_fig1_everyday_v1.png`
 
 **Say:** "Adding 2,774 everyday pairs raised the everyday score from 17 to 69 in every run, without forgetting the
 formal domain: the gap is a data problem, not a model problem. But the shuffled test showed that all models
@@ -753,8 +759,83 @@ note: 68.8 is an upper bound, because training and test sentences come from the 
 > Training curves: section 8.5.
 
 ![Figure 4. Recogniser accuracy per sign on the 3 unseen test signers (Step 6)](results/figures/step06_fig2_per_sign_v1.png)
-*Figure 4. Recogniser accuracy per sign on the 3 unseen test signers (Step 6)* — `results/figures/step06_fig2_per_sign_v1.png`
+*Figure 4. Recogniser accuracy per sign (Step 6).* **(a)** Test accuracy of all 250 signs on the 3 unseen signers, sorted from best to worst (**blue line**); the **orange dots** are the 25 signs used in our demo sentences. **(b)** The demo signs one by one (orange bars): PLEASE, STORE, DRINK and HELLO are right almost 90% of the time; CAT (34%) and GLASS-WINDOW (13%) are the weakest. (Labels as in the dataset: "minemy" = MY, "weus" = WE.) — `results/figures/step06_fig2_per_sign_v1.png`
 
+
+#### Precision, recall, F1 and the confusion matrix
+Accuracy alone hides which signs fail and how. So we also computed **precision** (when the model says a sign, how often is it right?),
+**recall** (of all clips of a sign, how many did it find?) and their balance **F1**, for every one of the 250 signs, from the saved test
+confusion matrices. **Macro** averages count every sign equally; **weighted** averages count each sign by its number of test clips.
+
+**Table 3b: precision, recall and F1 (%), 3 unseen test signers, 13,088 clips** — `results/tables/step06_table4_prf_v1.md`
+
+| Run | Macro precision | Macro recall | Macro F1 | Weighted precision | Weighted recall | Weighted F1 |
+|---|---|---|---|---|---|---|
+| rec_s0 | 65.36 | 63.36 | 62.91 | 65.88 | 63.68 | 63.33 |
+| rec_s1 (release) | 66.56 | 65.34 | 65.02 | 67.14 | 65.69 | 65.48 |
+| rec_s2 | 65.27 | 63.28 | 62.86 | 65.67 | 63.63 | 63.22 |
+| **Mean ± std** | **65.73 ± 0.72** | **63.99 ± 1.17** | **63.60 ± 1.23** | **66.23 ± 0.79** | **64.33 ± 1.17** | **64.01 ± 1.28** |
+
+**Table 3c: best and worst signs (release model rec_s1)** — `results/tables/step06_table5_prf_signs_v1.md` (all 250 signs: `results/figures/step06_prf_per_sign_v1.csv`)
+
+| | Sign | Precision | Recall | F1 | Most often confused with |
+|---|---|---|---|---|---|
+| best | AIRPLANE | 93.4 | 98.3 | 95.8 | READ (2%) |
+| best | FLOWER | 86.9 | 96.4 | 91.4 | FOOD (2%) |
+| best | CALL-ON-PHONE | 95.7 | 84.9 | 90.0 | YELLOW (8%) |
+| best | COW | 86.9 | 93.0 | 89.8 | CLOUD (2%) |
+| best | CLOWN | 85.5 | 94.0 | 89.5 | FLOWER (2%) |
+| worst | GLASS-WINDOW | 35.3 | 13.0 | 19.0 | TOOTH (37%) |
+| worst | CHIN | 19.1 | 23.1 | 20.9 | SAY (38%) |
+| worst | GIVE | 23.1 | 20.0 | 21.4 | MANY (9%) |
+| worst | SUN | 50.0 | 19.2 | 27.8 | HELLO (21%) |
+| worst | INTO | 25.0 | 31.4 | 27.8 | ELEPHANT (8%) |
+
+- **Precision is about 1.7 points higher than recall** (macro 65.7 vs 64.0): a few "magnet" signs are predicted too often, which lowers
+  their precision and steals recall from the signs they swallow.
+- **Weighted recall equals top-1 accuracy** (64.33), as it must; the macro and weighted values are close because every sign has a similar
+  number of test clips (39–62).
+- **The confusion matrix shows mostly look-alike or mean-alike pairs** (Figure 10): CAT/KITTY, AWAKE/WAKE, LISTEN/HEAR, GOOSE/BIRD,
+  PUPPY/DOG. These are exactly the mistakes the language model in Step 7 can fix from context.
+- **SUN → HELLO (21%)** is the same mistake the app made in Saika's first live test.
+- How it was computed: `src/sign_rec/report_confusion.py` reads `results/step06/rec_s*_test_confusion_v1.npy`; no new training. Its macro
+  values equal those from the Step 6 log exactly.
+
+![Figure 10. Confusion matrix of the sign recogniser](results/figures/step06_fig3_confusion_v1.png)
+*Figure 10. Confusion matrix of the sign recogniser (release model rec_s1, 3 unseen test signers, 13,088 clips).* Each row is the **true sign**, each column the **sign the model predicted**; a cell's colour is the share of that true sign's test clips (white = 0%, dark blue = 100%). **(a)** All 250 signs: the dark **diagonal** line is the correct predictions; the faint dots away from it are mistakes, spread thinly over many signs. **(b)** Zoom on the 20 signs involved in the most frequent mistakes (alphabetical; numbers = % of the row's clips, shown when ≥ 10%). Diagonal cells are correct answers; off-diagonal cells are confusions, e.g. **CAT → KITTY 57%**, **WOLF → SLEEPY 53%**, **AWAKE → WAKE 48%**, **GOOSE → BIRD 41%**, **CHIN → SAY 38%**, **LISTEN → HEAR 38%**: mostly signs that look almost the same or mean almost the same. — `results/figures/step06_fig3_confusion_v1.png`
+
+![Figure 11. Precision vs recall for each sign](results/figures/step06_fig4_prf_v1.png)
+*Figure 11. Precision vs recall for each of the 250 signs (release model rec_s1).* Each **dot is one sign**: its **recall** (x-axis: of all clips of this sign, the % the model got right) against its **precision** (y-axis: of all the times the model said this sign, the % that were right). The **colour** is the sign's F1 (dark purple = low, yellow = high). The **orange dashed lines** are the macro averages (recall 65.3%, precision 66.6%), and the **grey dotted diagonal** is where precision = recall. Top right = reliable signs (AIRPLANE, FLOWER, CALL-ON-PHONE, F1 ≈ 90–96%); bottom left = weak signs (GLASS-WINDOW, CHIN, GIVE, F1 ≈ 19–21%). A dot far above the diagonal (e.g. SUN: precision 50%, recall 19%) means the model rarely says that sign but is often right when it does; a dot below it means the model says the sign too often. — `results/figures/step06_fig4_prf_v1.png`
+
+#### 🎞 Slide 12: Results 2: recogniser precision, recall, F1 and confusion matrix
+**Goal:** show how good the recogniser is per sign, and what kind of mistakes it makes.
+
+**On the slide**
+- 3 unseen signers, 13,088 clips, 250 signs
+- **Macro precision 65.7%, macro recall 64.0%, macro F1 63.6%** (mean of 3 seeds)
+- Best signs: AIRPLANE (F1 96%), FLOWER (91%) · Worst: GLASS-WINDOW (19%), CHIN (21%)
+- Mistakes are look-alike signs: **CAT → KITTY 57%**, WOLF → SLEEPY 53%, AWAKE → WAKE 48%, LISTEN → HEAR 38%
+
+| | Precision | Recall | F1 |
+|---|---|---|---|
+| Macro (mean ± std, 3 seeds) | 65.73 ± 0.72 | 63.99 ± 1.17 | 63.60 ± 1.23 |
+| Weighted | 66.23 ± 0.79 | 64.33 ± 1.17 | 64.01 ± 1.28 |
+
+**Figures**
+
+![Figure 10. Confusion matrix of the sign recogniser](results/figures/step06_fig3_confusion_v1.png)
+*Figure 10. Confusion matrix of the sign recogniser (release model rec_s1, 3 unseen test signers, 13,088 clips).* Each row is the **true sign**, each column the **sign the model predicted**; a cell's colour is the share of that true sign's test clips (white = 0%, dark blue = 100%). **(a)** All 250 signs: the dark **diagonal** line is the correct predictions; the faint dots away from it are mistakes, spread thinly over many signs. **(b)** Zoom on the 20 signs involved in the most frequent mistakes (alphabetical; numbers = % of the row's clips, shown when ≥ 10%). Diagonal cells are correct answers; off-diagonal cells are confusions, e.g. **CAT → KITTY 57%**, **WOLF → SLEEPY 53%**, **AWAKE → WAKE 48%**, **GOOSE → BIRD 41%**, **CHIN → SAY 38%**, **LISTEN → HEAR 38%**: mostly signs that look almost the same or mean almost the same. — `results/figures/step06_fig3_confusion_v1.png`
+
+![Figure 11. Precision vs recall for each sign](results/figures/step06_fig4_prf_v1.png)
+*Figure 11. Precision vs recall for each of the 250 signs (release model rec_s1).* Each **dot is one sign**: its **recall** (x-axis: of all clips of this sign, the % the model got right) against its **precision** (y-axis: of all the times the model said this sign, the % that were right). The **colour** is the sign's F1 (dark purple = low, yellow = high). The **orange dashed lines** are the macro averages (recall 65.3%, precision 66.6%), and the **grey dotted diagonal** is where precision = recall. Top right = reliable signs (AIRPLANE, FLOWER, CALL-ON-PHONE, F1 ≈ 90–96%); bottom left = weak signs (GLASS-WINDOW, CHIN, GIVE, F1 ≈ 19–21%). A dot far above the diagonal (e.g. SUN: precision 50%, recall 19%) means the model rarely says that sign but is often right when it does; a dot below it means the model says the sign too often. — `results/figures/step06_fig4_prf_v1.png`
+
+**Say:** "Here is the recogniser per sign. Precision asks: when it says CAT, is it right? Recall asks: of all CAT clips, how many did it
+find? Averaged over the 250 signs, both are about 64 to 66%. The confusion matrix shows where the errors go: almost all mistakes are
+between signs that look or mean almost the same, like CAT and KITTY or LISTEN and HEAR. That is why a language model, which knows which
+word fits the sentence, can fix them, which is the next slide."
+
+**Design tip:** confusion matrix (panel b, the zoom) large on the left; the small table and the precision/recall plot on the right.
+Panel (a) can be left out of the slide if space is short.
 
 ### 8.4 Robustness to recogniser mistakes: our main NLP contribution (Step 7)
 **Table 4: signs** — `results/tables/step07_table1_signs_v2.md`
@@ -795,10 +876,10 @@ note: 68.8 is an upper bound, because training and test sentences come from the 
 > `step07_fig1_lm_tuning_v2.png`.
 
 ![Figure 5. BLEU-4 / chrF with correct signs, recogniser top-1, and top-10 + n-gram LM (Step 7)](results/figures/step07_fig2_translation_v2.png)
-*Figure 5. BLEU-4 / chrF with correct signs, recogniser top-1, and top-10 + n-gram LM (Step 7)* — `results/figures/step07_fig2_translation_v2.png`
+*Figure 5. Translation quality with correct signs, recogniser output, and recogniser + language model (Step 7).* The three groups on the x-axis are three kinds of input to BART: **correct signs** (the best possible case), the **recogniser's first guess** (top-1), and the **recogniser's top 10 candidates corrected by the n-gram language model**. The colours are three BART versions: **yellow-orange** = trained on clean data only (Step 5, **used in the app**), **dark orange** = trained on all-noisy glosses (Step 7 v1), **green** = trained on clean + noisy copies (Step 7 v2). Black lines = standard deviation over 3 seeds. Recognition mistakes drop every model from about 52–57 to 21–24 BLEU-4; the language model brings all of them back to about 30–31. — `results/figures/step07_fig2_translation_v2.png`
 
 
-#### 🎞 Slide 12: Results 2: recogniser and language model
+#### 🎞 Slide 13: Results 3: recogniser and language model
 **Goal:** our main robustness result.
 
 **On the slide**
@@ -817,6 +898,7 @@ note: 68.8 is an upper bound, because training and test sentences come from the 
 **Figure:** translation quality for the three inputs (Step 7).
 
 ![BLEU-4 / chrF: correct signs, recogniser, recogniser + LM](results/figures/step07_fig2_translation_v2.png)
+*Figure 5. Translation quality with correct signs, recogniser output, and recogniser + language model (Step 7).* The three groups on the x-axis are three kinds of input to BART: **correct signs** (the best possible case), the **recogniser's first guess** (top-1), and the **recogniser's top 10 candidates corrected by the n-gram language model**. The colours are three BART versions: **yellow-orange** = trained on clean data only (Step 5, **used in the app**), **dark orange** = trained on all-noisy glosses (Step 7 v1), **green** = trained on clean + noisy copies (Step 7 v2). Black lines = standard deviation over 3 seeds. Recognition mistakes drop every model from about 52–57 to 21–24 BLEU-4; the language model brings all of them back to about 30–31. — `results/figures/step07_fig2_translation_v2.png`
 
 **Say:** "Recognition mistakes are the real bottleneck: they drop the score from 57 to 21. The language model wins
 back 9 BLEU points and 8 chrF points, in every run, without retraining anything. We also tried the direction
@@ -826,7 +908,7 @@ report honestly."
 **Design tip:** figure on the left, the small table on the right; highlight the "+ language model" row.
 
 
-#### 🎞 Slide 13: Results 3: what the language model does
+#### 🎞 Slide 14: Results 4: what the language model does
 **Goal:** make the numbers concrete with real examples.
 
 **On the slide** (from `results/tables/step07_table4_examples_v2.md`)
@@ -861,7 +943,7 @@ about 14–16 of its 20 epochs. The training loss levels off at about 1.5, which
 keeps the loss from reaching zero. **No overfitting.**
 
 ![Figure 7. Step 4: (a) development BLEU per epoch, (b) training loss; one line per seed](results/figures/step04_fig3_training_curves_v2.png)
-*Figure 7. Step 4: (a) development BLEU per epoch, (b) training loss; one line per seed* — `results/figures/step04_fig3_training_curves_v2.png`
+*Figure 7. Training curves of the Step 4 translators.* **(a)** BLEU on the ASLG development subset after each epoch; **(b)** training loss after each epoch. One line per seed: **orange-red** = Transformer from scratch, **blue** = BART-base (the LLM is not trained, so it has no curve). Development BLEU rises and then levels off; it never falls, so the models did not overfit. The loss stops near 1.5 because label smoothing keeps it from reaching zero. — `results/figures/step04_fig3_training_curves_v2.png`
 
 **Translator with everyday data, Step 5 (Figure 8).** The formal (ASLG) development score rises to about 88.5–89.1
 for both new models, the same as in Step 4, so adding everyday data did not make the model forget the formal
@@ -870,44 +952,42 @@ the rules model, 53–56 for the shuffle model) and then stays flat: the everyda
 more epochs do not help it. **No overfitting.**
 
 ![Figure 8. Step 5: (a) ASLG development BLEU, (b) everyday development BLEU per epoch](results/figures/step05_fig2_dev_curves_v1.png)
-*Figure 8. Step 5: (a) ASLG development BLEU, (b) everyday development BLEU per epoch* — `results/figures/step05_fig2_dev_curves_v1.png`
+*Figure 8. Development curves of the Step 5 translators.* **(a)** BLEU on the formal ASLG development subset, **(b)** BLEU on the everyday development set, after each epoch; one line per seed. **Blue** = BART (ASLG only), **pink** = + everyday (rules), **orange** = + everyday (rules + shuffle). In (a) all three reach about 88.5–89, so the everyday data did not make the model forget the formal domain. In (b) the two everyday models are already near their final level after epoch 1 and then stay flat, while blue stays low: no overfitting. — `results/figures/step05_fig2_dev_curves_v1.png`
 
-**Sign recogniser, Step 6 (Figure 9).** Here we did see overfitting, to the 16 training signers. The training loss
-keeps falling, but the validation loss (on the 2 validation signers) is lowest around epoch 13 (1.72) and then
-rises to about 1.9, while validation accuracy still creeps up from about 61% to 65%. The model becomes
-over-confident: it keeps the same answers but becomes too sure of them. Accuracy on new signers stops improving
-around epoch 25, so more epochs alone would not help much; more signers in the training data would. Because the
-best checkpoint was chosen on validation accuracy, the model we tested was not the over-trained one.
+**Sign recogniser, Step 6 (Figure 9).** Here we did see overfitting, to the 16 training signers. The figure shows that the training loss keeps falling while validation accuracy rises fast for about 10 epochs and then only creeps up (from about 61% to 65%). The training log also records the validation loss (not drawn in the figure): it is lowest around epoch 13 (1.72) and then rises to about 1.9. So the model keeps the same answers but becomes too sure of them (over-confident). Because the best checkpoint was chosen on validation accuracy, the model we tested was not the over-trained one; more signers in the training data, not more epochs, would help.
 
-![Figure 9. Step 6: recogniser training loss, validation loss and validation accuracy per epoch](results/figures/step06_fig1_training_v1.png)
-*Figure 9. Step 6: recogniser training loss, validation loss and validation accuracy per epoch* — `results/figures/step06_fig1_training_v1.png`
+![Figure 9. Step 6: recogniser validation accuracy and training loss per epoch](results/figures/step06_fig1_training_v1.png)
+*Figure 9. Training curves of the Step 6 sign recogniser.* **(a)** Validation top-1 accuracy (on the 2 validation signers) after each epoch, one line per seed: **blue** = rec_s0, **orange** = rec_s1, **green** = rec_s2. The **dotted vertical lines** mark the epoch where each seed was best (s2: 26, s0: 32, s1: 50); s2 and s0 were stopped early at 38 and 44 epochs, s1 ran all 60. **(b)** Training loss, falling from about 5 to about 1 (the three seeds lie on top of each other). Accuracy rises fast in the first 10 epochs and only slowly after that. — `results/figures/step06_fig1_training_v1.png`
 
 
-#### 🎞 Slide 14: Results 4: training and validation curves
+#### 🎞 Slide 15: Results 5: training and validation curves
 **Goal:** show that the translators did not overfit, and be honest that the recogniser did (to its training signers).
 
 **On the slide**
 - **Translator (Steps 4–5):** development BLEU rises and levels off, never falls → **no overfitting**
 - Everyday style learned within **1 epoch**; formal domain not forgotten
-- **Recogniser (Step 6):** validation loss lowest at **epoch 13**, then rises → overfits to the 16 training signers
+- **Recogniser (Step 6):** accuracy flattens after ~10 epochs; validation loss (training log) lowest at **epoch 13**, then rises → overfits to the 16 training signers
 - Checkpoints always chosen on validation data, **never on the test set**
 
 **Figures:** three curves side by side.
 
 ![Figure 7. Step 4 training curves](results/figures/step04_fig3_training_curves_v2.png)
+*Figure 7. Training curves of the Step 4 translators.* **(a)** BLEU on the ASLG development subset after each epoch; **(b)** training loss after each epoch. One line per seed: **orange-red** = Transformer from scratch, **blue** = BART-base (the LLM is not trained, so it has no curve). Development BLEU rises and then levels off; it never falls, so the models did not overfit. The loss stops near 1.5 because label smoothing keeps it from reaching zero. — `results/figures/step04_fig3_training_curves_v2.png`
 
 ![Figure 8. Step 5 development curves](results/figures/step05_fig2_dev_curves_v1.png)
+*Figure 8. Development curves of the Step 5 translators.* **(a)** BLEU on the formal ASLG development subset, **(b)** BLEU on the everyday development set, after each epoch; one line per seed. **Blue** = BART (ASLG only), **pink** = + everyday (rules), **orange** = + everyday (rules + shuffle). In (a) all three reach about 88.5–89, so the everyday data did not make the model forget the formal domain. In (b) the two everyday models are already near their final level after epoch 1 and then stay flat, while blue stays low: no overfitting. — `results/figures/step05_fig2_dev_curves_v1.png`
 
 ![Figure 9. Step 6 recogniser training curves](results/figures/step06_fig1_training_v1.png)
+*Figure 9. Training curves of the Step 6 sign recogniser.* **(a)** Validation top-1 accuracy (on the 2 validation signers) after each epoch, one line per seed: **blue** = rec_s0, **orange** = rec_s1, **green** = rec_s2. The **dotted vertical lines** mark the epoch where each seed was best (s2: 26, s0: 32, s1: 50); s2 and s0 were stopped early at 38 and 44 epochs, s1 ran all 60. **(b)** Training loss, falling from about 5 to about 1 (the three seeds lie on top of each other). Accuracy rises fast in the first 10 epochs and only slowly after that. — `results/figures/step06_fig1_training_v1.png`
 
 **Say:** "Here are the training curves. For both translators, the development score rises and then stays flat; it
 never drops, so they did not overfit, and the everyday style was learned in the first epoch. The recogniser is
-different: its validation loss is lowest around epoch 13 and then rises, while training loss keeps falling. It
+different: its training loss keeps falling and its accuracy flattens, and the training log shows the validation loss is lowest around epoch 13 and then rises. It
 overfits to the 16 people it was trained on. We always kept the checkpoint that was best on validation data, and
 the real fix would be more signers, not more epochs."
 
 **Design tip:** the three figures in one row (Step 4 | Step 5 | Step 6), each with a one-line verdict under it:
-"no overfitting", "no overfitting", "overfits after epoch 13".
+"no overfitting", "no overfitting", "overfits to training signers".
 
 ### 8.6 The model in the browser (Step 8.2)
 `results/tables/step08_table1_bart_web_v1.md`, 1,890 test sentences:
@@ -937,7 +1017,7 @@ the real fix would be more signers, not more epochs."
 results computed in Step 8.5.
 
 
-#### 🎞 Slide 15: Live demo
+#### 🎞 Slide 16: Live demo
 **Goal:** prove it works.
 
 **On the slide**
@@ -969,7 +1049,7 @@ site once on the presentation laptop so the models are cached, check the light, 
 - Everything runs in the browser on a normal laptop, with no data leaving the device.
 
 
-#### 🎞 Slide 16: Conclusion
+#### 🎞 Slide 17: Conclusion
 **Goal:** the take-home message.
 
 **On the slide**
@@ -1014,7 +1094,7 @@ mistakes, better than retraining the large model."
 7. **Phones:** test the web app on Android and iPhone browsers.
 
 
-#### 🎞 Slide 17: Limitations and suggestions
+#### 🎞 Slide 18: Limitations and suggestions
 **Goal:** honesty and future work.
 
 **On the slide**
@@ -1057,7 +1137,7 @@ Sign Language."
   signs, so users can see when it is wrong.
 
 
-#### 🎞 Slide 18: Use cases and benefit to society
+#### 🎞 Slide 19: Use cases and benefit to society
 **Goal:** who benefits, and how.
 
 **On the slide**
@@ -1094,10 +1174,12 @@ rarest. Thank you."
 |---|---|---|---|---|
 | `step04_fig1_domain_gap_v2.png` | BLEU-4 drop from ASLG to everyday, per system | Status / Results 8.1 | **Must** | <img src="results/figures/step04_fig1_domain_gap_v2.png" width="220"> |
 | `step04_fig2_by_length_v2.png` | Everyday BLEU-4 by number of signs | Results 8.1 | Optional | <img src="results/figures/step04_fig2_by_length_v2.png" width="220"> |
-| `step04_fig3_training_curves_v2.png` | Dev BLEU per epoch, training loss | Results 8.5 / Slide 14 | **Must** | <img src="results/figures/step04_fig3_training_curves_v2.png" width="220"> |
+| `step04_fig3_training_curves_v2.png` | Dev BLEU per epoch, training loss | Results 8.5 / Slide 15 | **Must** | <img src="results/figures/step04_fig3_training_curves_v2.png" width="220"> |
 | `step05_fig1_everyday_v1.png` | Everyday BLEU-4, normal vs shuffled order, per system | Results 8.2 | **Must** | <img src="results/figures/step05_fig1_everyday_v1.png" width="220"> |
-| `step05_fig2_dev_curves_v1.png` | ASLG and everyday dev BLEU per epoch | Results 8.5 / Slide 14 | **Must** | <img src="results/figures/step05_fig2_dev_curves_v1.png" width="220"> |
-| `step06_fig1_training_v1.png` | Recogniser training and validation curves | Results 8.5 / Slide 14 | **Must** | <img src="results/figures/step06_fig1_training_v1.png" width="220"> |
+| `step05_fig2_dev_curves_v1.png` | ASLG and everyday dev BLEU per epoch | Results 8.5 / Slide 15 | **Must** | <img src="results/figures/step05_fig2_dev_curves_v1.png" width="220"> |
+| `step06_fig1_training_v1.png` | Recogniser validation accuracy and training loss | Results 8.5 / Slide 15 | **Must** | <img src="results/figures/step06_fig1_training_v1.png" width="220"> |
+| `step06_fig3_confusion_v1.png` | Confusion matrix: all 250 signs + zoom on the most-confused signs | Results 8.3 / Slide 12 | **Must** | <img src="results/figures/step06_fig3_confusion_v1.png" width="220"> |
+| `step06_fig4_prf_v1.png` | Precision vs recall per sign, coloured by F1 | Results 8.3 / Slide 12 | **Must** | <img src="results/figures/step06_fig4_prf_v1.png" width="220"> |
 | `step06_fig2_per_sign_v1.png` | Accuracy per sign | Results 8.3 | Recommended | <img src="results/figures/step06_fig2_per_sign_v1.png" width="220"> |
 | `step07_fig1_lm_tuning_v2.png` | Dev sign error rate for each k and λ | Method 6.6 | Recommended | <img src="results/figures/step07_fig1_lm_tuning_v2.png" width="220"> |
 | `step07_fig2_translation_v2.png` | BLEU/chrF: correct signs vs recogniser vs recogniser + LM | Results 8.4 | **Must** | <img src="results/figures/step07_fig2_translation_v2.png" width="220"> |
@@ -1108,6 +1190,7 @@ rarest. Thank you."
 | `step04_table1_baselines_v2.md` | Results 8.1 (Table 1) |
 | `step05_table1_v1.md`, `step05_table2_paired_v1.md` | Results 8.2 (Table 2, significance) |
 | `step06_table1_accuracy_v1.md`, `step06_table2_demo_signs_v1.md`, `step06_table3_confusions_v1.md` | Results 8.3 |
+| `step06_table4_prf_v1.md`, `step06_table5_prf_signs_v1.md`, `results/figures/step06_prf_per_sign_v1.csv` | Results 8.3 (Tables 3b, 3c; all 250 signs) |
 | `step07_table1_signs_v2.md`, `step07_table1b_perplexity_v2.md` | Results 8.4 (Table 4, perplexity) |
 | `step07_table2_translation_test_v2.md`, `step07_table3_paired_v2.md` | Results 8.4 (Table 5, significance) |
 | `step07_table4_examples_v2.md` | Results 8.4 (Table 6, examples) — **best for slides** |
@@ -1129,7 +1212,7 @@ LM (step07_fig2, Table 6) → Demo (Jeem's video + live) → Conclusion → Sugg
 Suggested layout, so the paths in this report work as links on GitHub:
 ```
 glossflow-research/            (public)
-├── GlossFlow_Report_v11.md     ← this file
+├── GlossFlow_Report_v14.md     ← this file
 ├── Proposal_Presentation.md
 ├── steps/                     ← Step01_… to Step08_… logs
 ├── notebooks/                 ← Step02_… to Step08_2_….ipynb
@@ -1198,8 +1281,116 @@ actually built or measured, not only mentioned.
 | Does MediaPipe work for this? | Yes: the training data itself was made with MediaPipe, and the live app uses it. |
 | Does it work on phones? | Not tested yet; possible in principle (it's a web page), but memory may be a limit. |
 | Why a 2-gram and not a 3-gram LM? | Chosen on the dev set by sign error rate. The 3-gram had slightly lower perplexity (30.8 vs 32.2) but did not give fewer sign errors. |
+| What are precision, recall and F1? | Macro precision 65.7%, recall 64.0%, F1 63.6% (3 seeds); per-sign values and the confusion matrix are on Slide 12. |
 | What about continuous signing? | Out of scope: our recogniser learned isolated signs; that needs different data and models. |
 | Why did noise training not help? | Once the LM corrects the signs, BART sees fewer mistakes; and noisy training data costs quality on correct input. |
+
+---
+
+## Appendix B: Viva questions: metrics and datasets
+Short, exact answers for the oral exam. Every number comes from our measured results.
+
+### B.1 How are precision, recall and F1 calculated?
+We start from the **confusion matrix** (Figure 10): one row per **true** sign, one column per **predicted** sign. Cell (i, j) counts the
+test clips of sign i that the model called sign j. For one sign, say CAT:
+
+| Term | Meaning | Where in the matrix |
+|---|---|---|
+| **TP** (true positives) | CAT clips the model called CAT | the diagonal cell (CAT, CAT) |
+| **FN** (false negatives) | CAT clips the model called something else | the rest of the CAT **row** |
+| **FP** (false positives) | other signs the model wrongly called CAT | the rest of the CAT **column** |
+
+- **Precision** = TP / (TP + FP): *when the model says CAT, how often is it really CAT?*
+- **Recall** = TP / (TP + FN): *of all real CAT clips, how many did the model find?*
+- **F1** = 2 × Precision × Recall / (Precision + Recall): the **harmonic mean** of the two. It is high only when **both** are high: a model
+  that says CAT for everything has recall 100% but very low precision, and its F1 stays low.
+
+**Worked example from our release model (rec_s1, 3 unseen test signers):**
+- There are **56** CAT test clips. The model got **19** right → TP = 19. The other **37** were wrong → FN = 37 (**32** of them were called KITTY).
+- The model said "CAT" **45** times in total; 19 were right, so **26** were other signs → FP = 26.
+- Precision = 19 / 45 = **42.2%**; Recall = 19 / 56 = **33.9%**; F1 = 2 × 0.422 × 0.339 / (0.422 + 0.339) = **37.6%**.
+
+**From one sign to all 250 signs:**
+- **Macro average** = the plain mean over the 250 signs (every sign counts equally). Ours: precision 65.73%, recall 63.99%, F1 63.60%
+  (mean of 3 seeds).
+- **Weighted average** = each sign weighted by its number of test clips (its "support").
+- **Top-1 accuracy** = all correct clips / all clips = sum of the diagonal / 13,088. Weighted recall is always equal to accuracy
+  (64.33%), because weighting each sign's recall by its clips just counts all correct clips once.
+- **Top-5 accuracy** = the right sign is among the model's 5 best guesses (83.33%).
+- We report the mean ± standard deviation over **3 training seeds**, so the result does not depend on one lucky run.
+
+### B.2 The other metrics, in one line each
+| Metric | How it is calculated | Used for |
+|---|---|---|
+| **BLEU-n** | Share of the output's 1- to n-word groups that also appear in the reference sentence, combined as a geometric mean, with a penalty if the output is too short. BLEU-4 uses groups of up to 4 words | Sentences |
+| **chrF** | Like BLEU but on groups of characters (up to 6), combining precision and recall (F-score); gives partial credit for *drink* vs *drinks* | Sentences |
+| **ROUGE-L** | Length of the longest common word sequence between output and reference, as an F-score | Sentences |
+| **METEOR** | Word matching that also accepts the same stem or a synonym, with a penalty for wrong word order | Sentences |
+| **Sign error rate** | (substituted + deleted + inserted signs) / number of signs in the correct sentence: the edit distance, like word error rate in speech | Recogniser + LM |
+| **Perplexity** | 2 to the power of the average negative log2 probability the LM gives each sign of new sentences; lower = the LM is less surprised | Language model |
+| **Paired bootstrap test** | Resample the test sentences 1,000 times with replacement, compare two systems on each sample; p = share of samples where the "better" system is not better | Significance |
+| **Cohen's kappa** | (observed agreement − agreement expected by chance) / (1 − chance agreement); used for Saika's repeated labels (0.687) | Labelling consistency |
+
+### B.3 Which datasets, under what conditions, and how did we clean them?
+
+**1. ASLG-PC12 (gloss ↔ English), used to train and test the translator**
+- **What:** 87,710 ASL gloss–English sentence pairs (Othman & Jemni, 2012), downloaded from Hugging Face (`achrafothman/aslg_pc12`).
+  Licence CC BY-NC 4.0 (non-commercial).
+- **Conditions:** the glosses were **made by rules** from English **European Parliament** text, not written by Deaf signers. So the
+  language is formal ("commission", "treaty"), sentences are long (about 14 words), 92.3% of rows contain gloss prefixes like `DESC-`
+  and `X-`, and the English side is lower-cased with spaces around punctuation.
+- **Cleaning:**
+  1. Removed line breaks, extra spaces and empty rows (0 empty rows found).
+  2. Removed an invisible byte-order-mark character at the start of the file.
+  3. Removed **6,618 exact duplicate pairs** (7.5%) → **81,092 pairs**.
+  4. Removed the `DESC-` / `X-` prefixes from the glosses (as Yin & Read 2020 do), because everyday glosses have none.
+  5. Lower-cased glosses for BART (its tokenizer splits upper-case words into many pieces).
+  6. Normalised the English the same way for training and for scoring, so BLEU is fair.
+- **Split:** **by gloss** (seed 42), so the same gloss never appears in two splits: 76,085 train / 2,006 dev / 3,001 test. A random
+  split would have put repeated sentences in both training and test.
+
+**2. Google ASL Signs / PopSign ASL v1.0, used to train and test the sign recogniser**
+- **What:** the Kaggle "Isolated Sign Language Recognition" data: **94,477 clips of 250 signs by 21 Deaf signers**. Licence CC BY 4.0.
+- **Conditions:** recorded on **phone selfie cameras** inside a game app, in everyday places, **one sign per clip** (isolated signs, no
+  sentences). The data has **no video**, only the **543 MediaPipe Holistic points** per frame (face, body, both hands; x, y, z). Points are
+  missing when MediaPipe did not find a hand.
+- **Cleaning / preparation:**
+  1. Read all 94,477 clips (0 read errors).
+  2. Kept **95 of the 543 points**: both hands (21 + 21), 13 upper-body points, 40 lip points; only **x and y** (the depth value is
+     noisy, and a webcam is 2-D anyway).
+  3. Kept missing points as "missing" (the model ignores them) instead of guessing them.
+  4. Shortened long clips by taking frames evenly (to at most 64 frames for the model).
+  5. Normalised positions and scale **inside the model**, so the app cannot prepare data differently from training.
+- **Split:** **by signer** (seed 42): 16 signers for training, 2 for validation, **3 only for testing** (13,088 test clips). A clip
+  split would put the same person in training and test and overstate accuracy on new users.
+- **Augmentation (training only):** speed 0.8–1.25×, left-right flip (p = 0.5), rotation ±15°, scale 0.85–1.15, shear ±0.1.
+
+**3. Tatoeba, the source of our everyday sentences**
+- **What:** 2,041,097 English sentences written by volunteers. Licence CC BY 2.0 FR.
+- **Conditions:** everyday language, short (about 8 words), but plain English: it has no glosses.
+- **Cleaning and filtering:**
+  1. Kept sentences of 3–8 words, plain letters only (no digits or quotes), duplicates removed, and every word either has one of the
+     250 signs or is a small function word (*the, is, to*) → **29,635 sentences**.
+  2. Parsed them with spaCy (base forms, parts of speech, sentence structure) and turned each into a gloss with grammar rules.
+  3. Strict rules rejected sentences whose meaning would be lost: a pronoun with no sign (17,311), a meaning word with no sign (3,973),
+     another word with no sign (390), names (11). Kept sentences with 2–6 signs and removed glosses shared by several sentences
+     → **3,474 pairs**.
+
+**4. Our everyday test set (built in Step 3)**
+- 400 of the 3,474 pairs were **checked by hand by Saika** on a click-to-label page; 40 hidden repeats measured her consistency
+  (85% same answer, kappa 0.687).
+- Result: 69.0% OK, **24.0% gloss wrong**, 7.0% bad sentence. Only pairs marked OK (both times, if repeated) were kept: **270 pairs**.
+- **Condition:** checked by one hearing person, not by Deaf signers (stated as a limitation).
+
+**5. Our everyday training pool**
+- The other 2,774 pairs (+ 300 for development), **not** hand-checked. All 400 checked sentences were removed from it, so no test
+  sentence can leak into training. From the hand check, we expect about a quarter of these glosses to be wrong; training still worked
+  (everyday BLEU-4 17.4 → 68.8).
+
+### B.4 Why did we split the data this way?
+To avoid **data leakage**: the test must contain only things the model has never seen. ASLG-PC12 repeats sentences, so we split by
+gloss; the same signer appears in many clips, so we split by signer; and the hand-checked test sentences were removed from the everyday
+training pool. Settings were always chosen on development or validation data, and each test set was used once at the end.
 
 ---
 

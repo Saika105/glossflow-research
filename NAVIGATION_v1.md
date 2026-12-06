@@ -4,7 +4,7 @@ Which notebook made which results, figures and tables, step by step, in the orde
 All paths are relative to this repository and clickable on GitHub. **★ = final version** (use this one); older
 versions are kept for the history and marked **old, do not use for the report**.
 
-**Start here:** [`GlossFlow_Report_v11.md`](GlossFlow_Report_v11.md) is the full report and slide guide.
+**Start here:** [`GlossFlow_Report_v14.md`](GlossFlow_Report_v14.md) is the full report and slide guide.
 The app's code is in the separate repo **`glossflow`**; the live app is https://glossflow.vercel.app/.
 
 | Folder | What is in it |
@@ -83,6 +83,7 @@ The app's code is in the separate repo **`glossflow`**; the live app is https://
 | Figures | [`step06_fig1_training_v1.png`](results/figures/step06_fig1_training_v1.png) (training/validation curves; numbers: [`.csv`](results/figures/step06_fig1_training_v1.csv)) · [`step06_fig2_per_sign_v1.png`](results/figures/step06_fig2_per_sign_v1.png) (accuracy per sign; [`.csv`](results/figures/step06_fig2_per_sign_v1.csv)) |
 | Raw results | [`results/step06/`](results/step06/): `summary_v1.json`, `rec_s0/s1/s2_v1.json` (per seed), `*_test_confusion_v1.npy` (confusion matrices, used for macro precision/recall), `*_test_top10_v1.csv.gz` (top-10 predictions per clip), `prep_summary_v1.json` |
 | Logs | [`logs/step06/`](logs/step06/) |
+| Precision / recall / F1 | [`step06_table4_prf_v1.md`](results/tables/step06_table4_prf_v1.md) (macro + weighted) · [`step06_table5_prf_signs_v1.md`](results/tables/step06_table5_prf_signs_v1.md) (best/worst signs) · [`step06_prf_per_sign_v1.csv`](results/figures/step06_prf_per_sign_v1.csv) (all 250 signs) · [`step06_fig3_confusion_v1.png`](results/figures/step06_fig3_confusion_v1.png) (confusion matrix) · [`step06_fig4_prf_v1.png`](results/figures/step06_fig4_prf_v1.png) (precision vs recall) · made by [`src/sign_rec/report_confusion.py`](src/sign_rec/report_confusion.py) |
 | Release model | rec_s1 (best on validation) |
 | In the report | Sections 8.3, 8.5; Slides 9, 12, 14 |
 
@@ -121,7 +122,7 @@ The app's code is in the separate repo **`glossflow`**; the live app is https://
 ## Report and other files
 | File | What |
 |---|---|
-| [`GlossFlow_Report_v11.md`](GlossFlow_Report_v11.md) | Full report + slide guide (section 13 = figure guide) |
+| [`GlossFlow_Report_v14.md`](GlossFlow_Report_v14.md) | Full report + slide guide (section 13 = figure guide) |
 | [`GlossFlow_Practice_Sentences_v1.md`](GlossFlow_Practice_Sentences_v1.md) | 80 practice sentences for the app |
 | [`Proposal_Presentation.md`](Proposal_Presentation.md) | Proposal |
 | [`handover/`](handover/) | Jeem's test handover |

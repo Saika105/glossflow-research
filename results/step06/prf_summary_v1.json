@@ -1,0 +1,32 @@
+{
+ "rec_s0": {
+  "macro_p": 65.36,
+  "macro_r": 63.36,
+  "macro_f": 62.91,
+  "weighted_p": 65.88,
+  "weighted_r": 63.68,
+  "weighted_f": 63.33,
+  "accuracy": 63.68,
+  "n": 13088
+ },
+ "rec_s1": {
+  "macro_p": 66.56,
+  "macro_r": 65.34,
+  "macro_f": 65.02,
+  "weighted_p": 67.14,
+  "weighted_r": 65.69,
+  "weighted_f": 65.48,
+  "accuracy": 65.69,
+  "n": 13088
+ },
+ "rec_s2": {
+  "macro_p": 65.27,
+  "macro_r": 63.28,
+  "macro_f": 62.86,
+  "weighted_p": 65.67,
+  "weighted_r": 63.63,
+  "weighted_f": 63.22,
+  "accuracy": 63.63,
+  "n": 13088
+ }
+}
